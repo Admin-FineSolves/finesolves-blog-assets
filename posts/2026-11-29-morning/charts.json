@@ -1,0 +1,70 @@
+[
+ {
+  "type": "bar",
+  "title": "Few firms fully ready for geopolitics",
+  "subtitle": "Share of Indian organisations, Enterprise Risk Perception Survey 2026 (253 firms)",
+  "unit": "%",
+  "data": [
+   [
+    "Mixed insurance + other tools",
+    34.6
+   ],
+   [
+    "Ready for trade realignment",
+    31
+   ],
+   [
+    "Ready for geopolitical risk",
+    29
+   ],
+   [
+    "No plan for trade war",
+    25.3
+   ],
+   [
+    "No plan for climate change",
+    21.7
+   ],
+   [
+    "No risk solution at all",
+    16.1
+   ]
+  ],
+  "highlight": "No risk solution at all",
+  "source": "Source: IRM India Affiliate & ICICI Lombard, India Risk Report (4th ed.), Nov 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Talent and AI sit beside cyber",
+  "subtitle": "Share of Indian leaders flagging each risk, FICCI-EY Risk Survey 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Regulatory change needs action",
+    67
+   ],
+   [
+    "Talent shortages, skill gaps",
+    64
+   ],
+   [
+    "Cyber-attacks, data breaches",
+    61
+   ],
+   [
+    "Slow AI adoption hurts ops",
+    60
+   ],
+   [
+    "AI risks not managed well",
+    54
+   ],
+   [
+    "Hard to counter cyber threats",
+    47
+   ]
+  ],
+  "highlight": "AI risks not managed well",
+  "source": "Source: FICCI-EY Risk Survey 2026, EY India, Feb 2026"
+ }
+]
