@@ -439,6 +439,9 @@ body{font-family:IN,sans-serif;-webkit-font-smoothing:antialiased}
 .mframe{position:absolute;inset:0;border-radius:34px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.22);opacity:0}
 .mtop{display:flex;align-items:center;justify-content:space-between;padding:24px 30px;font-family:SG;font-weight:700;font-size:34px;color:#fff}
 .mtop span{font-family:DM;font-weight:500;font-size:22px;letter-spacing:.14em;color:#2DE2C5}
+.bg-cream .mframe{background:rgba(9,32,64,.03);border-color:rgba(9,32,64,.12)}
+.bg-cream .mtop{color:#092040}
+.bg-cream .mtop span{color:#09A9A5}
 .tgrid{position:absolute;left:30px;right:30px;top:100px;bottom:30px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .tile{position:relative;background:#fff;border-radius:26px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;color:#092040;
   box-shadow:0 24px 50px rgba(0,0,0,.25)}

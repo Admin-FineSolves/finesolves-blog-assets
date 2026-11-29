@@ -1,0 +1,207 @@
+{
+ "version": 2,
+ "id": "2026-11-29",
+ "brand": "finehr",
+ "music": "pulse",
+ "scenes": [
+  {
+   "type": "phone",
+   "bg": "navy",
+   "mode": "chat",
+   "contact": "Floor supervisor",
+   "eyebrow": "PLANT OWNERS · PAYDAY",
+   "headline": "Salary day.\nThen this.",
+   "highlight": "this",
+   "items": [
+    {
+     "from": "them",
+     "text": "Sir, Ramesh is at the gate"
+    },
+    {
+     "from": "them",
+     "text": "Says his salary is short"
+    },
+    {
+     "from": "me",
+     "text": "Short by how much?"
+    },
+    {
+     "from": "them",
+     "text": "Two days, he says"
+    }
+   ],
+   "vo": "Plant owners. Salary day. And a worker says his salary is short.",
+   "dur": 3.6
+  },
+  {
+   "type": "sheet",
+   "bg": "navy",
+   "title": "gate_register_nov_scan.xlsx",
+   "headline": "Check the\nregister.",
+   "highlight": "register",
+   "cols": [
+    "Name",
+    "Shift",
+    "Days",
+    "Paid for"
+   ],
+   "rows": [
+    [
+     "Ramesh P.",
+     "B",
+     "?",
+     "24"
+    ],
+    [
+     "Sunil K.",
+     "A",
+     "25",
+     "25"
+    ],
+    [
+     "Deepa M.",
+     "Night",
+     "?",
+     "23"
+    ],
+    [
+     "Imran S.",
+     "B",
+     "26",
+     "26"
+    ],
+    [
+     "Kavita R.",
+     "A",
+     "?",
+     "24"
+    ]
+   ],
+   "flags": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "note": "Page for week 3 is torn",
+   "vo": "So you check the gate register. Two pages are smudged. One is torn. Nobody can prove the days.",
+   "dur": 4.0
+  },
+  {
+   "type": "phone",
+   "bg": "navy",
+   "mode": "notifs",
+   "clock": "11:40",
+   "headline": "Now everyone\nis asking.",
+   "highlight": "everyone",
+   "items": [
+    {
+     "app": "Messages",
+     "title": "Floor supervisor",
+     "body": "Deepa is asking too"
+    },
+    {
+     "app": "Mail",
+     "title": "Accounts",
+     "body": "Which register is final?"
+    },
+    {
+     "app": "Messages",
+     "title": "Contractor",
+     "body": "My team wants to check days"
+    },
+    {
+     "app": "Messages",
+     "title": "Floor supervisor",
+     "body": "Line is waiting, sir"
+    }
+   ],
+   "vo": "By lunch, more are asking. The line waits. And you're arguing over handwriting.",
+   "dur": 3.6
+  },
+  {
+   "type": "statement",
+   "bg": "teal",
+   "trans": "wipe",
+   "headline": "Open the record.\nNot the\nregister.",
+   "highlight": "record",
+   "vo": "With FineHR, you open the record. Not the register.",
+   "dur": 2.8
+  },
+  {
+   "type": "app",
+   "bg": "cream",
+   "trans": "zoom",
+   "product": "FineHR",
+   "headline": "Every day.\nOn record.",
+   "highlight": "record",
+   "nav": [
+    "Attendance",
+    "Leave",
+    "Payroll",
+    "AI interviewer"
+   ],
+   "active": 0,
+   "title": "Ramesh P. · November",
+   "rows": [
+    {
+     "name": "Attendance",
+     "sub": "Every day marked",
+     "from": "OPEN",
+     "to": "CHECKED"
+    },
+    {
+     "name": "Leave",
+     "sub": "Approved leave",
+     "from": "OPEN",
+     "to": "CHECKED"
+    },
+    {
+     "name": "Payroll",
+     "sub": "Paid from the same days",
+     "from": "OPEN",
+     "to": "MATCHED"
+    }
+   ],
+   "button": "Show record",
+   "toast": "Days match payroll",
+   "vo": "Attendance, leave and payroll sit in one system. So his pay comes from the same days you can show him.",
+   "dur": 4.8
+  },
+  {
+   "type": "modules",
+   "bg": "cream",
+   "title": "FineHR",
+   "headline": "One record.\nEvery worker.",
+   "highlight": "One record",
+   "modules": [
+    "Attendance",
+    "Leave",
+    "Payroll",
+    "AI interviewer"
+   ],
+   "vo": "One record for every worker. The answer takes a minute. Not a morning at the gate.",
+   "dur": 3.6
+  },
+  {
+   "type": "end",
+   "bg": "cream",
+   "trans": "zoom",
+   "line": "FineHR by Fine Solves",
+   "tag": "HRMS · ATTENDANCE · PAYROLL",
+   "cta": "Book a demo",
+   "vo": "FineHR, by Fine Solves. Book a demo at finesolves dot com.",
+   "dur": 3.6
+  }
+ ],
+ "vo_speed": 1.0,
+ "vo_voice": "Sarah"
+}
