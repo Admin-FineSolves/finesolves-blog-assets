@@ -1,0 +1,14 @@
+{
+ "eyebrow": "AI PLAYBOOKS",
+ "title": "AI hallucination rate: from 1.8% to 94%, by task",
+ "highlight": "1.8% to 94%",
+ "takeaways_title": "5 hallucination benchmarks",
+ "takeaways": [
+  "1.8% to 24.2% hallucination when summarising documents, Vectara Nov 2026",
+  "9.6% median across 117 models on the same test",
+  "22% to 94% on open recall questions, AI Index 2026",
+  "A model that abstains more: 26% errors vs 75%",
+  "56% of Indian firms have hit hallucinations, NASSCOM"
+ ],
+ "source_note": "Sources: Vectara 2026; Stanford HAI 2026; OpenAI 2025; NASSCOM 2026"
+}

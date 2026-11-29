@@ -1,0 +1,230 @@
+[
+ {
+  "value": "1.8%",
+  "claim": "Lowest summarization hallucination rate (antgroup finix_s1_32b)",
+  "source": "Vectara Hallucination Leaderboard (HHEM-2.3), updated 24 Nov 2026",
+  "url": "https://github.com/vectara/hallucination-leaderboard"
+ },
+ {
+  "value": "3.1%",
+  "claim": "GPT-5.4 nano hallucination rate",
+  "source": "Vectara Hallucination Leaderboard (HHEM-2.3), updated 24 Nov 2026",
+  "url": "https://github.com/vectara/hallucination-leaderboard"
+ },
+ {
+  "value": "3.3%",
+  "claim": "Gemini 2.5 Flash-Lite hallucination rate",
+  "source": "Vectara Hallucination Leaderboard (HHEM-2.3), updated 24 Nov 2026",
+  "url": "https://github.com/vectara/hallucination-leaderboard"
+ },
+ {
+  "value": "4.1%",
+  "claim": "Llama 3.3 70B hallucination rate",
+  "source": "Vectara Hallucination Leaderboard (HHEM-2.3), updated 24 Nov 2026",
+  "url": "https://github.com/vectara/hallucination-leaderboard"
+ },
+ {
+  "value": "9.3%",
+  "claim": "GPT-5.5 hallucination rate",
+  "source": "Vectara Hallucination Leaderboard (HHEM-2.3), updated 24 Nov 2026",
+  "url": "https://github.com/vectara/hallucination-leaderboard"
+ },
+ {
+  "value": "9.9%",
+  "claim": "Claude Opus 5.5 hallucination rate",
+  "source": "Vectara Hallucination Leaderboard (HHEM-2.3), updated 24 Nov 2026",
+  "url": "https://github.com/vectara/hallucination-leaderboard"
+ },
+ {
+  "value": "10.4%",
+  "claim": "Gemini 3.1 Pro preview hallucination rate",
+  "source": "Vectara Hallucination Leaderboard (HHEM-2.3), updated 24 Nov 2026",
+  "url": "https://github.com/vectara/hallucination-leaderboard"
+ },
+ {
+  "value": "23.3%",
+  "claim": "OpenAI o3-pro hallucination rate",
+  "source": "Vectara Hallucination Leaderboard (HHEM-2.3), updated 24 Nov 2026",
+  "url": "https://github.com/vectara/hallucination-leaderboard"
+ },
+ {
+  "value": "24.2%",
+  "claim": "Highest rate on the board (Ministral 3 3B)",
+  "source": "Vectara Hallucination Leaderboard (HHEM-2.3), updated 24 Nov 2026",
+  "url": "https://github.com/vectara/hallucination-leaderboard"
+ },
+ {
+  "value": "9.6%",
+  "claim": "Median hallucination rate across the 117 listed models (Fine Solves count of the leaderboard table)",
+  "source": "Vectara Hallucination Leaderboard (HHEM-2.3), updated 24 Nov 2026",
+  "url": "https://github.com/vectara/hallucination-leaderboard"
+ },
+ {
+  "value": "22%",
+  "claim": "Lowest AA-Omniscience hallucination rate (Grok 4.20 Beta)",
+  "source": "Stanford HAI, 2026 AI Index Report — Responsible AI",
+  "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/responsible-ai"
+ },
+ {
+  "value": "94%",
+  "claim": "Highest AA-Omniscience hallucination rate (gpt-oss-20B high)",
+  "source": "Stanford HAI, 2026 AI Index Report — Responsible AI",
+  "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/responsible-ai"
+ },
+ {
+  "value": "52%",
+  "claim": "gpt-5-thinking-mini abstention rate on SimpleQA",
+  "source": "OpenAI, Why language models hallucinate (Sep 2025)",
+  "url": "https://openai.com/index/why-language-models-hallucinate/"
+ },
+ {
+  "value": "1%",
+  "claim": "o4-mini abstention rate on SimpleQA",
+  "source": "OpenAI, Why language models hallucinate (Sep 2025)",
+  "url": "https://openai.com/index/why-language-models-hallucinate/"
+ },
+ {
+  "value": "26%",
+  "claim": "gpt-5-thinking-mini error rate on SimpleQA",
+  "source": "OpenAI, Why language models hallucinate (Sep 2025)",
+  "url": "https://openai.com/index/why-language-models-hallucinate/"
+ },
+ {
+  "value": "75%",
+  "claim": "o4-mini error rate on SimpleQA",
+  "source": "OpenAI, Why language models hallucinate (Sep 2025)",
+  "url": "https://openai.com/index/why-language-models-hallucinate/"
+ },
+ {
+  "value": "24%",
+  "claim": "o4-mini accuracy on SimpleQA",
+  "source": "OpenAI, Why language models hallucinate (Sep 2025)",
+  "url": "https://openai.com/index/why-language-models-hallucinate/"
+ },
+ {
+  "value": "17%",
+  "claim": "Lexis+ AI and Ask Practical Law AI incorrect more than 17% of the time",
+  "source": "Stanford HAI, AI on Trial (2024)",
+  "url": "https://hai.stanford.edu/news/ai-trial-legal-models-hallucinate-1-out-6-or-more-benchmarking-queries"
+ },
+ {
+  "value": "34%",
+  "claim": "Westlaw AI-Assisted Research hallucinated more than 34% of the time",
+  "source": "Stanford HAI, AI on Trial (2024)",
+  "url": "https://hai.stanford.edu/news/ai-trial-legal-models-hallucinate-1-out-6-or-more-benchmarking-queries"
+ },
+ {
+  "value": "58%",
+  "claim": "General-purpose chatbots hallucinated between 58% and 82% on legal queries (low end)",
+  "source": "Stanford HAI, AI on Trial (2024)",
+  "url": "https://hai.stanford.edu/news/ai-trial-legal-models-hallucinate-1-out-6-or-more-benchmarking-queries"
+ },
+ {
+  "value": "82%",
+  "claim": "General-purpose chatbots hallucinated between 58% and 82% on legal queries (high end)",
+  "source": "Stanford HAI, AI on Trial (2024)",
+  "url": "https://hai.stanford.edu/news/ai-trial-legal-models-hallucinate-1-out-6-or-more-benchmarking-queries"
+ },
+ {
+  "value": "56%",
+  "claim": "Hallucinations most experienced AI risk among Indian firms",
+  "source": "NASSCOM State of Responsible AI in India 2025, via Analytics India Magazine (Jan 2026)",
+  "url": "https://analyticsindiamag.com/ai-news-updates/60-ai-ready-firms-mature-on-responsible-ai-gaps-persist-nasscom-report"
+ },
+ {
+  "value": "36%",
+  "claim": "Privacy violations experienced",
+  "source": "NASSCOM State of Responsible AI in India 2025, via Analytics India Magazine (Jan 2026)",
+  "url": "https://analyticsindiamag.com/ai-news-updates/60-ai-ready-firms-mature-on-responsible-ai-gaps-persist-nasscom-report"
+ },
+ {
+  "value": "35%",
+  "claim": "Lack of explainability experienced",
+  "source": "NASSCOM State of Responsible AI in India 2025, via Analytics India Magazine (Jan 2026)",
+  "url": "https://analyticsindiamag.com/ai-news-updates/60-ai-ready-firms-mature-on-responsible-ai-gaps-persist-nasscom-report"
+ },
+ {
+  "value": "29%",
+  "claim": "Unintended bias experienced",
+  "source": "NASSCOM State of Responsible AI in India 2025, via Analytics India Magazine (Jan 2026)",
+  "url": "https://analyticsindiamag.com/ai-news-updates/60-ai-ready-firms-mature-on-responsible-ai-gaps-persist-nasscom-report"
+ },
+ {
+  "value": "30%",
+  "claim": "Indian businesses with mature responsible AI practices",
+  "source": "NASSCOM State of Responsible AI in India 2025, via Analytics India Magazine (Jan 2026)",
+  "url": "https://analyticsindiamag.com/ai-news-updates/60-ai-ready-firms-mature-on-responsible-ai-gaps-persist-nasscom-report"
+ },
+ {
+  "value": "20%",
+  "claim": "SMEs with mature RAI practices",
+  "source": "NASSCOM State of Responsible AI in India 2025, via Analytics India Magazine (Jan 2026)",
+  "url": "https://analyticsindiamag.com/ai-news-updates/60-ai-ready-firms-mature-on-responsible-ai-gaps-persist-nasscom-report"
+ },
+ {
+  "value": "46%",
+  "claim": "Large enterprises with mature RAI practices",
+  "source": "NASSCOM State of Responsible AI in India 2025, via Analytics India Magazine (Jan 2026)",
+  "url": "https://analyticsindiamag.com/ai-news-updates/60-ai-ready-firms-mature-on-responsible-ai-gaps-persist-nasscom-report"
+ },
+ {
+  "value": "43%",
+  "claim": "Lack of high-quality data as top barrier",
+  "source": "NASSCOM State of Responsible AI in India 2025, via Analytics India Magazine (Jan 2026)",
+  "url": "https://analyticsindiamag.com/ai-news-updates/60-ai-ready-firms-mature-on-responsible-ai-gaps-persist-nasscom-report"
+ },
+ {
+  "value": "70%",
+  "claim": "Respondents whose enterprise AI app produced a materially wrong answer or action at least monthly",
+  "source": "Paligo survey of 411 business leaders (Nov 2026)",
+  "url": "https://www.generation-nt.com/communiques-presse/ai-errors-hitting-business-finances-and-delaying-projects-globally-2084389"
+ },
+ {
+  "value": "14%",
+  "claim": "Direct financial loss or revenue impact from incorrect AI outputs",
+  "source": "Paligo survey of 411 business leaders (Nov 2026)",
+  "url": "https://www.generation-nt.com/communiques-presse/ai-errors-hitting-business-finances-and-delaying-projects-globally-2084389"
+ },
+ {
+  "value": "83%",
+  "claim": "Check AI outputs against original sources frequently or occasionally",
+  "source": "Paligo survey of 411 business leaders (Nov 2026)",
+  "url": "https://www.generation-nt.com/communiques-presse/ai-errors-hitting-business-finances-and-delaying-projects-globally-2084389"
+ },
+ {
+  "value": "27%",
+  "claim": "Measure time spent on verification",
+  "source": "Paligo survey of 411 business leaders (Nov 2026)",
+  "url": "https://www.generation-nt.com/communiques-presse/ai-errors-hitting-business-finances-and-delaying-projects-globally-2084389"
+ },
+ {
+  "value": "68%",
+  "claim": "IT pros who personally saw AI hallucinations with potential operational impact",
+  "source": "Ivanti 2026 AI Maturity Report, via Help Net Security (Jun 2026)",
+  "url": "https://www.helpnetsecurity.com/2026/06/05/ai-hallucinations-it-operations-research/"
+ },
+ {
+  "value": "16%",
+  "claim": "Errors slipped through to production",
+  "source": "Ivanti 2026 AI Maturity Report, via Help Net Security (Jun 2026)",
+  "url": "https://www.helpnetsecurity.com/2026/06/05/ai-hallucinations-it-operations-research/"
+ },
+ {
+  "value": "87%",
+  "claim": "Teams regularly re-verify AI agent context",
+  "source": "Collibra / Harris Poll, 2026 Hallucination Tax Report (Sep 2026)",
+  "url": "https://www.collibra.com/company/newsroom/press-releases/new-survey-from-collibra-by-the-harris-poll-finds-72-of-tech-decision-makers-feel-ai-initiatives"
+ },
+ {
+  "value": "51%",
+  "claim": "Spend significant staff hours manually reviewing agent outputs",
+  "source": "Collibra / Harris Poll, 2026 Hallucination Tax Report (Sep 2026)",
+  "url": "https://www.collibra.com/company/newsroom/press-releases/new-survey-from-collibra-by-the-harris-poll-finds-72-of-tech-decision-makers-feel-ai-initiatives"
+ },
+ {
+  "value": "33%",
+  "claim": "Organisations concerned about AI hallucinations",
+  "source": "insightsoftware 2026 AI survey (Jun 2026)",
+  "url": "https://www.insightsoftware.com/blog/why-dont-data-leaders-trust-ai-and-other-insights-from-our-2026-ai-survey/"
+ }
+]

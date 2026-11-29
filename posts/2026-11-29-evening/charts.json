@@ -1,0 +1,102 @@
+[
+ {
+  "type": "bar",
+  "title": "Best model invents facts in 1.8% of summaries",
+  "subtitle": "Summarisation hallucination rate, selected models, Nov 2026",
+  "unit": "%",
+  "data": [
+   [
+    "antgroup finix_s1_32b",
+    1.8
+   ],
+   [
+    "GPT-5.4 nano",
+    3.1
+   ],
+   [
+    "Gemini 2.5 Flash-Lite",
+    3.3
+   ],
+   [
+    "Llama 3.3 70B",
+    4.1
+   ],
+   [
+    "GPT-5.5",
+    9.3
+   ],
+   [
+    "Claude Opus 5.5",
+    9.9
+   ],
+   [
+    "Gemini 3.1 Pro (preview)",
+    10.4
+   ],
+   [
+    "OpenAI o3-pro",
+    23.3
+   ],
+   [
+    "Ministral 3 3B",
+    24.2
+   ]
+  ],
+  "highlight": "antgroup finix_s1_32b",
+  "source": "Source: Vectara Hallucination Leaderboard (HHEM-2.3), updated 24 November 2026"
+ },
+ {
+  "type": "column",
+  "title": "Model that abstains errs 26%, not 75%",
+  "subtitle": "SimpleQA results, share of questions, two OpenAI models",
+  "unit": "%",
+  "series": [
+   "gpt-5-thinking-mini",
+   "o4-mini"
+  ],
+  "data": [
+   [
+    "Abstained",
+    52,
+    1
+   ],
+   [
+    "Correct",
+    22,
+    24
+   ],
+   [
+    "Wrong (hallucinated)",
+    26,
+    75
+   ]
+  ],
+  "source": "Source: OpenAI, Why language models hallucinate, September 2025"
+ },
+ {
+  "type": "bar",
+  "title": "Hallucination is Indian firms' top AI risk",
+  "subtitle": "AI risks experienced, share of 574 Indian executives surveyed, Oct–Nov 2025",
+  "unit": "%",
+  "data": [
+   [
+    "Hallucinations",
+    56
+   ],
+   [
+    "Privacy violations",
+    36
+   ],
+   [
+    "Lack of explainability",
+    35
+   ],
+   [
+    "Unintended bias",
+    29
+   ]
+  ],
+  "highlight": "Hallucinations",
+  "source": "Source: NASSCOM, State of Responsible AI in India 2025 (via Analytics India Magazine)"
+ }
+]
