@@ -1,0 +1,8 @@
+[
+ {"type":"column","title":"Market to more than double","subtitle":"India construction & infrastructure equipment market, ₹ crore","unit":"₹ cr",
+  "data":[["FY2024-25",97500],["FY2029-30 (projected)",228100]],
+  "source":"Source: Cabinet release on CIE scheme, PMINDIA, 25 Nov 2026"},
+ {"type":"bar","title":"Earthmoving is 71% of equipment sales","subtitle":"Construction equipment units sold in India by segment, FY26 (total 1,36,995)","unit":"",
+  "data":[["Earthmoving",97236],["Material handling",15290],["Concrete",14486],["Road construction",7445],["Material processing",2538]],
+  "highlight":"Earthmoving","source":"Source: ICEMA FY26 sales data via Outlook Business (PTI), May 2026"}
+]
