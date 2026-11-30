@@ -1,0 +1,11 @@
+[
+ {"type":"bar","title":"98% of FinOps teams now manage AI spend","subtitle":"Share of FinOps practitioners managing each spend area, 2026 (n=1,192)","unit":"%",
+  "data":[["AI spend",98],["SaaS",90],["Licensing",64],["Private cloud",57],["Data centres",48]],"highlight":"AI spend",
+  "source":"Source: FinOps Foundation, State of FinOps 2026 (Linux Foundation, Feb 2026)"},
+ {"type":"column","title":"India IaaS spend jumps 40% in 2026","subtitle":"India end-user public cloud spending by segment, US$ million, 2025 vs 2026","unit":"","series":["2025","2026"],
+  "data":[["PaaS",5114,6414],["IaaS",4470,6259],["SaaS",3901,4637],["DaaS",171,176]],
+  "source":"Source: Gartner, India public cloud forecast, June 2026"},
+ {"type":"column","title":"Cost discipline and AI use both rising","subtitle":"Share of organisations, 2025 vs 2026","unit":"%","series":["2025","2026"],
+  "data":[["Use unit economics",40,49],["Use GenAI extensively",36,45],["Use cloud GenAI services",50,58],["SMB public-cloud workloads",55,63]],
+  "source":"Source: Flexera 2026 State of the Cloud Report"}
+]
