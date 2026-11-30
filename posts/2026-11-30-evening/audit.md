@@ -8,7 +8,7 @@
 | SEO | Primary keyword in title * | ✅ | cloud cost optimization |
 | SEO | Primary keyword in first 100 words * | ✅ |  |
 | SEO | Primary keyword (or its words) in an H2 | ✅ |  |
-| SEO | Word count 1,400–2,400 * | ✅ | 1878 words |
+| SEO | Word count 1,400–2,400 * | ✅ | 1877 words |
 | SEO | At least 6 H2 sections * | ✅ | 11 H2 |
 | SEO | Every image has descriptive alt (≥20 chars) * | ✅ | 5 images |
 | SEO | Internal link to finesolves.com * | ✅ |  |
@@ -30,7 +30,7 @@
 | DATA | ≥1 HTML table (header row + ≥3 data rows) * | ✅ | 2 tables |
 | DATA | ≥2 charts embedded * | ✅ | 3 |
 | DATA | Infographic embedded * | ✅ |  |
-| DATA | ≥15 quantified facts in text * | ✅ | 107 |
+| DATA | ≥15 quantified facts in text * | ✅ | 108 |
 | DATA | Every statistic traced to claims.json * | ✅ |  |
 | DATA | Every claim source is linked in the post * | ✅ |  |
 
