@@ -1,0 +1,162 @@
+# Reel audit: PASS (100/100)
+
+## Passed
+- ✅ brand is valid: finesolves or finehr; FineHealth is paused (finehr)
+- ✅ last scene is the end card
+- ✅ total length 18–40s (38.8s)
+- ✅ 6–10 scenes (7)
+- ✅ at least 3 prop scenes (phone, calendar, calls, app, modules, sheet)
+- ✅ shows the product (an app or modules scene)
+- ✅ uses navy, cream and teal backgrounds (problem → turn → fix)
+- ✅ has one wipe transition into the turn
+- ✅ scene 1 has a headline
+- ✅ scene 1 headline ≤3 lines
+- ✅ scene 1 headline line ≤18 chars: “Three files.” (12)
+- ✅ scene 1 headline line ≤18 chars: “One payroll.” (12)
+- ✅ scene 1 VO ≤22 words (17)
+- ✅ scene 1 prop text ≤32 chars: “HR TEAMS · MONTH-END”
+- ✅ scene 1 prop text ≤32 chars: “Mail”
+- ✅ scene 1 prop text ≤32 chars: “Accounts”
+- ✅ scene 1 prop text ≤32 chars: “Payroll sheet by 4 pm?”
+- ✅ scene 1 prop text ≤32 chars: “Messages”
+- ✅ scene 1 prop text ≤32 chars: “Shift supervisor”
+- ✅ scene 1 prop text ≤32 chars: “Sending updated attendance”
+- ✅ scene 1 prop text ≤32 chars: “Mail”
+- ✅ scene 1 prop text ≤32 chars: “Neha K.”
+- ✅ scene 1 prop text ≤32 chars: “My leave isn't showing”
+- ✅ scene 1 prop text ≤32 chars: “Messages”
+- ✅ scene 1 prop text ≤32 chars: “Plant manager”
+- ✅ scene 1 prop text ≤32 chars: “Use my sheet, not his”
+- ✅ scene 2 has a headline
+- ✅ scene 2 headline ≤3 lines
+- ✅ scene 2 headline line ≤18 chars: “None of them” (12)
+- ✅ scene 2 headline line ≤18 chars: “match.” (6)
+- ✅ scene 2 VO ≤22 words (16)
+- ✅ scene 2 prop text ≤32 chars: “payroll_dec_FINAL_v4.xlsx”
+- ✅ scene 2 prop text ≤32 chars: “Leave file says two. Sheet: none”
+- ✅ scene 2 prop text ≤32 chars: “Name”
+- ✅ scene 2 prop text ≤32 chars: “Present”
+- ✅ scene 2 prop text ≤32 chars: “Leave”
+- ✅ scene 2 prop text ≤32 chars: “Paid days”
+- ✅ scene 2 prop text ≤32 chars: “Neha K.”
+- ✅ scene 2 prop text ≤32 chars: “22”
+- ✅ scene 2 prop text ≤32 chars: “?”
+- ✅ scene 2 prop text ≤32 chars: “22”
+- ✅ scene 2 prop text ≤32 chars: “Arjun T.”
+- ✅ scene 2 prop text ≤32 chars: “24”
+- ✅ scene 2 prop text ≤32 chars: “02”
+- ✅ scene 2 prop text ≤32 chars: “24”
+- ✅ scene 2 prop text ≤32 chars: “Pooja S.”
+- ✅ scene 2 prop text ≤32 chars: “?”
+- ✅ scene 2 prop text ≤32 chars: “01”
+- ✅ scene 2 prop text ≤32 chars: “25”
+- ✅ scene 2 prop text ≤32 chars: “Vikram D.”
+- ✅ scene 2 prop text ≤32 chars: “23”
+- ✅ scene 2 prop text ≤32 chars: “?”
+- ✅ scene 2 prop text ≤32 chars: “23”
+- ✅ scene 2 prop text ≤32 chars: “Sana R.”
+- ✅ scene 2 prop text ≤32 chars: “25”
+- ✅ scene 2 prop text ≤32 chars: “00”
+- ✅ scene 2 prop text ≤32 chars: “25”
+- ✅ scene 3 has a headline
+- ✅ scene 3 headline ≤3 lines
+- ✅ scene 3 headline line ≤18 chars: “Cell by cell.” (13)
+- ✅ scene 3 headline line ≤18 chars: “All week.” (9)
+- ✅ scene 3 VO ≤22 words (12)
+- ✅ scene 3 prop text ≤32 chars: “Check files”
+- ✅ scene 3 prop text ≤32 chars: “SALARIES WAIT”
+- ✅ scene 4 has a headline
+- ✅ scene 4 headline ≤3 lines
+- ✅ scene 4 headline line ≤18 chars: “One system.” (11)
+- ✅ scene 4 headline line ≤18 chars: “Not three” (9)
+- ✅ scene 4 headline line ≤18 chars: “files.” (6)
+- ✅ scene 4 VO ≤22 words (10)
+- ✅ scene 5 has a headline
+- ✅ scene 5 headline ≤3 lines
+- ✅ scene 5 headline line ≤18 chars: “Same days.” (10)
+- ✅ scene 5 headline line ≤18 chars: “Same record.” (12)
+- ✅ scene 5 VO ≤22 words (15)
+- ✅ scene 5 prop text ≤32 chars: “Payroll · December”
+- ✅ scene 5 prop text ≤32 chars: “Review payroll”
+- ✅ scene 5 prop text ≤32 chars: “Payroll ready to review”
+- ✅ scene 5 prop text ≤32 chars: “FineHR”
+- ✅ scene 5 prop text ≤32 chars: “Attendance”
+- ✅ scene 5 prop text ≤32 chars: “Leave”
+- ✅ scene 5 prop text ≤32 chars: “Payroll”
+- ✅ scene 5 prop text ≤32 chars: “AI interviewer”
+- ✅ scene 5 prop text ≤32 chars: “Attendance”
+- ✅ scene 5 prop text ≤32 chars: “Days marked”
+- ✅ scene 5 prop text ≤32 chars: “OPEN”
+- ✅ scene 5 prop text ≤32 chars: “CHECKED”
+- ✅ scene 5 prop text ≤32 chars: “Leave”
+- ✅ scene 5 prop text ≤32 chars: “Approved leave”
+- ✅ scene 5 prop text ≤32 chars: “OPEN”
+- ✅ scene 5 prop text ≤32 chars: “CHECKED”
+- ✅ scene 5 prop text ≤32 chars: “Payroll”
+- ✅ scene 5 prop text ≤32 chars: “From the same record”
+- ✅ scene 5 prop text ≤32 chars: “DRAFT”
+- ✅ scene 5 prop text ≤32 chars: “READY”
+- ✅ scene 6 has a headline
+- ✅ scene 6 headline ≤3 lines
+- ✅ scene 6 headline line ≤18 chars: “Your week,” (10)
+- ✅ scene 6 headline line ≤18 chars: “back.” (5)
+- ✅ scene 6 VO ≤22 words (13)
+- ✅ scene 6 prop text ≤32 chars: “Check files”
+- ✅ scene 6 prop text ≤32 chars: “ON TIME”
+- ✅ scene 6 prop text ≤32 chars: “Hiring plan”
+- ✅ scene 6 prop text ≤32 chars: “Team 1:1s”
+- ✅ scene 7 headline ≤3 lines
+- ✅ scene 7 headline line ≤18 chars: “” (0)
+- ✅ scene 7 VO ≤22 words (11)
+- ✅ scene 7 prop text ≤32 chars: “FineHR by Fine Solves”
+- ✅ scene 7 prop text ≤32 chars: “ONE SYSTEM FOR HR”
+- ✅ scene 7 prop text ≤32 chars: “Book a demo”
+- ✅ end card has a CTA button
+- ✅ has an ElevenLabs voiceover (vo/NN.mp3)
+- ✅ one VO clip per scene with a vo line
+- ✅ still-01.png: frame isn't mostly empty (33% plain background)
+- ✅ still-02.png: frame isn't mostly empty (22% plain background)
+- ✅ still-03.png: frame isn't mostly empty (1% plain background)
+- ✅ still-04.png: frame isn't mostly empty (65% plain background)
+- ✅ still-05.png: frame isn't mostly empty (50% plain background)
+- ✅ still-06.png: frame isn't mostly empty (69% plain background)
+- ✅ FineHR end card reads 'FineHR by Fine Solves'
+- ✅ no banned words 
+- ✅ says 'products', not 'software' (hashtags excepted)
+- ✅ brand names spelled Fine Solves / FineHealth / FineHR 
+- ✅ no [CONFIRM] items
+- ✅ no pricing
+- ✅ no medical / patient-outcome claims
+- ✅ no invented clients or testimonials
+- ✅ FineHR claims only attendance, leave, payroll, AI interviewer 
+- ✅ instagram: first line contains the keyword “hrms india”
+- ✅ instagram: asks the reader one question
+- ✅ instagram: has the finesolves.com CTA
+- ✅ instagram: 3–6 hashtags (5)
+- ✅ instagram: no generic hashtags 
+- ✅ linkedin: first line contains the keyword “hrms india”
+- ✅ linkedin: asks the reader one question
+- ✅ linkedin: has the finesolves.com CTA
+- ✅ linkedin: 3–6 hashtags (5)
+- ✅ linkedin: no generic hashtags 
+- ✅ instagram ≤2,200 chars (666)
+- ✅ linkedin ≤2,800 chars (666)
+- ✅ linkedin: no brackets or parentheses
+- ✅ CTA is “Book a demo → finesolves.com”
+- ✅ youtube title ≤100 chars with #Shorts (80)
+- ✅ youtube title carries the keyword
+- ✅ youtube description present with finesolves.com
+- ✅ youtube text has no < or >
+- ✅ alt text is one descriptive sentence
+- ✅ brand differs from the previous reel (finesolves)
+- ✅ primary keyword not used in the last 21 reels
+- ✅ topic not used before
+- ✅ reel.mp4 exists
+- ✅ video is 1080×1920
+- ✅ video is H.264 yuv420p
+- ✅ frame rate 24/30 (30/1)
+- ✅ has an audio track
+- ✅ duration matches script (38.8s)
+- ✅ file under 20 MB (CDN limit)
+- ✅ cover.jpg exists
+- ✅ one review still per scene
