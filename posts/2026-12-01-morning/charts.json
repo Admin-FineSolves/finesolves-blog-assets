@@ -1,0 +1,107 @@
+[
+ {
+  "type": "bar",
+  "title": "Finance, utilities and construction led growth",
+  "subtitle": "Real GVA growth by sector, India, Q2 FY27 (Jul–Sep 2026)",
+  "unit": "%",
+  "data": [
+   [
+    "Financial, real estate & IT",
+    11.8
+   ],
+   [
+    "Electricity & utilities",
+    10.8
+   ],
+   [
+    "Construction",
+    9.8
+   ],
+   [
+    "Manufacturing",
+    9.3
+   ],
+   [
+    "Trade, transport & hotels",
+    6.9
+   ],
+   [
+    "Public admin & other",
+    4.5
+   ],
+   [
+    "Agriculture",
+    2.1
+   ]
+  ],
+  "highlight": "Manufacturing",
+  "source": "Source: MoSPI Press Note on Q2 2026-27 GDP estimates, 30 Nov 2026. Mining (-5.2%) not shown."
+ },
+ {
+  "type": "column",
+  "title": "Investment and exports outpaced consumption",
+  "subtitle": "Real growth by demand component, India, Q2 FY26 vs Q2 FY27",
+  "unit": "%",
+  "series": [
+   "Q2 FY26",
+   "Q2 FY27"
+  ],
+  "data": [
+   [
+    "Consumption (PFCE)",
+    6.4,
+    7.1
+   ],
+   [
+    "Investment (GFCF)",
+    7.2,
+    10.4
+   ],
+   [
+    "Exports",
+    9.7,
+    15.3
+   ],
+   [
+    "Imports",
+    5.0,
+    1.6
+   ]
+  ],
+  "source": "Source: MoSPI Press Note on Q2 2026-27 GDP estimates, 30 Nov 2026"
+ },
+ {
+  "type": "bar",
+  "title": "7.9% came in above most forecasts",
+  "subtitle": "Q2 FY27 real GDP growth forecasts vs MoSPI actual, India",
+  "unit": "%",
+  "data": [
+   [
+    "Actual (MoSPI)",
+    7.9
+   ],
+   [
+    "SBI Research",
+    7.8
+   ],
+   [
+    "11-agency median",
+    7.7
+   ],
+   [
+    "PHDCCI",
+    7.5
+   ],
+   [
+    "Bank of Baroda",
+    7.4
+   ],
+   [
+    "Finance Ministry",
+    7.35
+   ]
+  ],
+  "highlight": "Actual (MoSPI)",
+  "source": "Source: MoSPI; Industry Wired; Business Today; Outlook India; Devdiscourse (ANI), Nov 2026"
+ }
+]
