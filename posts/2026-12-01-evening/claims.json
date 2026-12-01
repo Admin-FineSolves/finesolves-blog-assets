@@ -1,0 +1,284 @@
+[
+ {
+  "value": "$1.4 trillion",
+  "claim": "World's 500 biggest companies lose this annually to unplanned downtime",
+  "source": "Siemens, The True Cost of Downtime 2024",
+  "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:1b43afb5-2d07-47f7-9eb7-893fe7d0bc59/TCOD-2024_original.pdf"
+ },
+ {
+  "value": "11%",
+  "claim": "Unplanned downtime losses equal to 11% of revenues of the 500 biggest companies",
+  "source": "Siemens, The True Cost of Downtime 2024",
+  "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:1b43afb5-2d07-47f7-9eb7-893fe7d0bc59/TCOD-2024_original.pdf"
+ },
+ {
+  "value": "$2.3 million",
+  "claim": "Cost of one hour of downtime in automotive",
+  "source": "Siemens, The True Cost of Downtime 2024",
+  "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:1b43afb5-2d07-47f7-9eb7-893fe7d0bc59/TCOD-2024_original.pdf"
+ },
+ {
+  "value": "$36,000",
+  "claim": "Cost of a lost hour in FMCG, the lowest sector",
+  "source": "Siemens, The True Cost of Downtime 2024",
+  "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:1b43afb5-2d07-47f7-9eb7-893fe7d0bc59/TCOD-2024_original.pdf"
+ },
+ {
+  "value": "$150,000",
+  "claim": "Hourly downtime cost for SMEs at the top end",
+  "source": "Siemens, The True Cost of Downtime 2024",
+  "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:1b43afb5-2d07-47f7-9eb7-893fe7d0bc59/TCOD-2024_original.pdf"
+ },
+ {
+  "value": "$253 million",
+  "claim": "Annual downtime cost of an average large plant across surveyed sectors",
+  "source": "Siemens, The True Cost of Downtime 2024",
+  "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:1b43afb5-2d07-47f7-9eb7-893fe7d0bc59/TCOD-2024_original.pdf"
+ },
+ {
+  "value": "$59 million",
+  "claim": "Annual downtime cost per heavy industry plant",
+  "source": "Siemens, The True Cost of Downtime 2024",
+  "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:1b43afb5-2d07-47f7-9eb7-893fe7d0bc59/TCOD-2024_original.pdf"
+ },
+ {
+  "value": "113%",
+  "claim": "Rise in automotive hourly downtime cost since 2019",
+  "source": "Siemens, The True Cost of Downtime 2024",
+  "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:1b43afb5-2d07-47f7-9eb7-893fe7d0bc59/TCOD-2024_original.pdf"
+ },
+ {
+  "value": "87%",
+  "claim": "Share of firms gathering data that makes predictive maintenance possible (nine in 10)",
+  "source": "Siemens, The True Cost of Downtime 2024",
+  "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:1b43afb5-2d07-47f7-9eb7-893fe7d0bc59/TCOD-2024_original.pdf"
+ },
+ {
+  "value": "6%",
+  "claim": "Fall in downtime losses since 2022",
+  "source": "Siemens, The True Cost of Downtime 2024",
+  "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:1b43afb5-2d07-47f7-9eb7-893fe7d0bc59/TCOD-2024_original.pdf"
+ },
+ {
+  "value": "25%",
+  "claim": "Predictive maintenance increases productivity by 25% on average",
+  "source": "Deloitte Analytics Institute, Predictive Maintenance Position Paper (2017)",
+  "url": "https://www.deloitte.com/content/dam/assets-zone2/de/de/docs/about/2024/Deloitte_Predictive-Maintenance_PositionPaper.pdf"
+ },
+ {
+  "value": "70%",
+  "claim": "Predictive maintenance reduces breakdowns by 70% on average",
+  "source": "Deloitte Analytics Institute, Predictive Maintenance Position Paper (2017)",
+  "url": "https://www.deloitte.com/content/dam/assets-zone2/de/de/docs/about/2024/Deloitte_Predictive-Maintenance_PositionPaper.pdf"
+ },
+ {
+  "value": "25%",
+  "claim": "Predictive maintenance lowers maintenance costs by 25% on average",
+  "source": "Deloitte Analytics Institute, Predictive Maintenance Position Paper (2017)",
+  "url": "https://www.deloitte.com/content/dam/assets-zone2/de/de/docs/about/2024/Deloitte_Predictive-Maintenance_PositionPaper.pdf"
+ },
+ {
+  "value": "20%",
+  "claim": "Equipment uptime increase of up to 20% (10 to 20%)",
+  "source": "Deloitte Analytics Institute, Predictive Maintenance Position Paper (2017)",
+  "url": "https://www.deloitte.com/content/dam/assets-zone2/de/de/docs/about/2024/Deloitte_Predictive-Maintenance_PositionPaper.pdf"
+ },
+ {
+  "value": "10%",
+  "claim": "Overall maintenance cost reduction of 5 to 10%",
+  "source": "Deloitte Analytics Institute, Predictive Maintenance Position Paper (2017)",
+  "url": "https://www.deloitte.com/content/dam/assets-zone2/de/de/docs/about/2024/Deloitte_Predictive-Maintenance_PositionPaper.pdf"
+ },
+ {
+  "value": "50%",
+  "claim": "Maintenance planning time reduced by 20 to 50%",
+  "source": "Deloitte Analytics Institute, Predictive Maintenance Position Paper (2017)",
+  "url": "https://www.deloitte.com/content/dam/assets-zone2/de/de/docs/about/2024/Deloitte_Predictive-Maintenance_PositionPaper.pdf"
+ },
+ {
+  "value": "$50 billion",
+  "claim": "Unplanned downtime costs industrial manufacturers an estimated $50 billion each year",
+  "source": "Deloitte Analytics Institute, Predictive Maintenance Position Paper (2017)",
+  "url": "https://www.deloitte.com/content/dam/assets-zone2/de/de/docs/about/2024/Deloitte_Predictive-Maintenance_PositionPaper.pdf"
+ },
+ {
+  "value": "5%",
+  "claim": "Poor maintenance can reduce plant productive capacity by 5 to 20 percent (lower bound)",
+  "source": "Deloitte Analytics Institute, Predictive Maintenance Position Paper (2017)",
+  "url": "https://www.deloitte.com/content/dam/assets-zone2/de/de/docs/about/2024/Deloitte_Predictive-Maintenance_PositionPaper.pdf"
+ },
+ {
+  "value": "15%",
+  "claim": "Digital maintenance and reliability can increase asset availability by 5 to 15 percent",
+  "source": "McKinsey & Company, Digitally enabled reliability: Beyond predictive maintenance (2018)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/digitally-enabled-reliability-beyond-predictive-maintenance"
+ },
+ {
+  "value": "5%",
+  "claim": "Asset availability increase lower bound (5 to 15 percent)",
+  "source": "McKinsey & Company, Digitally enabled reliability: Beyond predictive maintenance (2018)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/digitally-enabled-reliability-beyond-predictive-maintenance"
+ },
+ {
+  "value": "18%",
+  "claim": "Maintenance cost reduction lower bound (18 to 25 percent)",
+  "source": "McKinsey & Company, Digitally enabled reliability: Beyond predictive maintenance (2018)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/digitally-enabled-reliability-beyond-predictive-maintenance"
+ },
+ {
+  "value": "25%",
+  "claim": "Maintenance cost reduction upper bound (18 to 25 percent)",
+  "source": "McKinsey & Company, Digitally enabled reliability: Beyond predictive maintenance (2018)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/digitally-enabled-reliability-beyond-predictive-maintenance"
+ },
+ {
+  "value": "50%",
+  "claim": "Only 50 percent of maintenance managers said IT/OT architecture supports their processes",
+  "source": "McKinsey & Company, Digitally enabled reliability: Beyond predictive maintenance (2018)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/digitally-enabled-reliability-beyond-predictive-maintenance"
+ },
+ {
+  "value": "20%",
+  "claim": "Fewer than 20 percent felt maintainers have a positive user experience",
+  "source": "McKinsey & Company, Digitally enabled reliability: Beyond predictive maintenance (2018)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/digitally-enabled-reliability-beyond-predictive-maintenance"
+ },
+ {
+  "value": "88%",
+  "claim": "Indian industrial businesses experiencing an unplanned outage at least once a month (ABB survey)",
+  "source": "ANI via Asianet Newsable, AI-based predictive maintenance can unlock 1% GDP growth for India (Oct 2026), citing ABB survey and NITI Aayog",
+  "url": "https://newsable.asianetnews.com/business/ai-based-predictive-maintenance-can-unlock-1-gdp-growth-for-india-articleshow-to8uhq0"
+ },
+ {
+  "value": "69%",
+  "claim": "Global share experiencing a monthly unplanned outage (ABB survey)",
+  "source": "ANI via Asianet Newsable, AI-based predictive maintenance can unlock 1% GDP growth for India (Oct 2026), citing ABB survey and NITI Aayog",
+  "url": "https://newsable.asianetnews.com/business/ai-based-predictive-maintenance-can-unlock-1-gdp-growth-for-india-articleshow-to8uhq0"
+ },
+ {
+  "value": "₹70 lakh",
+  "claim": "Cost per hour of an outage for a typical Indian business (ABB survey)",
+  "source": "ANI via Asianet Newsable, AI-based predictive maintenance can unlock 1% GDP growth for India (Oct 2026), citing ABB survey and NITI Aayog",
+  "url": "https://newsable.asianetnews.com/business/ai-based-predictive-maintenance-can-unlock-1-gdp-growth-for-india-articleshow-to8uhq0"
+ },
+ {
+  "value": "19%",
+  "claim": "Indian respondents still relying on run-to-fail maintenance (ABB survey)",
+  "source": "ANI via Asianet Newsable, AI-based predictive maintenance can unlock 1% GDP growth for India (Oct 2026), citing ABB survey and NITI Aayog",
+  "url": "https://newsable.asianetnews.com/business/ai-based-predictive-maintenance-can-unlock-1-gdp-growth-for-india-articleshow-to8uhq0"
+ },
+ {
+  "value": "$85 billion",
+  "claim": "NITI Aayog: AI could add $85-100 billion value to Indian manufacturing by 2035 (lower bound)",
+  "source": "ANI via Asianet Newsable, AI-based predictive maintenance can unlock 1% GDP growth for India (Oct 2026), citing ABB survey and NITI Aayog",
+  "url": "https://newsable.asianetnews.com/business/ai-based-predictive-maintenance-can-unlock-1-gdp-growth-for-india-articleshow-to8uhq0"
+ },
+ {
+  "value": "$100 billion",
+  "claim": "NITI Aayog: AI could add $85-100 billion value to Indian manufacturing by 2035 (upper bound)",
+  "source": "ANI via Asianet Newsable, AI-based predictive maintenance can unlock 1% GDP growth for India (Oct 2026), citing ABB survey and NITI Aayog",
+  "url": "https://newsable.asianetnews.com/business/ai-based-predictive-maintenance-can-unlock-1-gdp-growth-for-india-articleshow-to8uhq0"
+ },
+ {
+  "value": "$558.1 million",
+  "claim": "India predictive maintenance market size 2025",
+  "source": "IMARC Group, India Predictive Maintenance Market 2026-2034 (Nov 2026)",
+  "url": "https://www.imarcgroup.com/india-predictive-maintenance-market"
+ },
+ {
+  "value": "$698.4 million",
+  "claim": "India predictive maintenance market size 2026",
+  "source": "IMARC Group, India Predictive Maintenance Market 2026-2034 (Nov 2026)",
+  "url": "https://www.imarcgroup.com/india-predictive-maintenance-market"
+ },
+ {
+  "value": "$2,922.0 million",
+  "claim": "India predictive maintenance market forecast 2034",
+  "source": "IMARC Group, India Predictive Maintenance Market 2026-2034 (Nov 2026)",
+  "url": "https://www.imarcgroup.com/india-predictive-maintenance-market"
+ },
+ {
+  "value": "19.59%",
+  "claim": "CAGR 2026-2034",
+  "source": "IMARC Group, India Predictive Maintenance Market 2026-2034 (Nov 2026)",
+  "url": "https://www.imarcgroup.com/india-predictive-maintenance-market"
+ },
+ {
+  "value": "$673.6 million",
+  "claim": "India predictive maintenance revenue 2025",
+  "source": "Grand View Research, India Predictive Maintenance Market Outlook (2026)",
+  "url": "https://www.grandviewresearch.com/horizon/outlook/predictive-maintenance-market/india"
+ },
+ {
+  "value": "$857.8 million",
+  "claim": "India predictive maintenance estimate 2026",
+  "source": "Grand View Research, India Predictive Maintenance Market Outlook (2026)",
+  "url": "https://www.grandviewresearch.com/horizon/outlook/predictive-maintenance-market/india"
+ },
+ {
+  "value": "$6,145.9 million",
+  "claim": "India predictive maintenance forecast 2033",
+  "source": "Grand View Research, India Predictive Maintenance Market Outlook (2026)",
+  "url": "https://www.grandviewresearch.com/horizon/outlook/predictive-maintenance-market/india"
+ },
+ {
+  "value": "32.5%",
+  "claim": "CAGR 2026-2033",
+  "source": "Grand View Research, India Predictive Maintenance Market Outlook (2026)",
+  "url": "https://www.grandviewresearch.com/horizon/outlook/predictive-maintenance-market/india"
+ },
+ {
+  "value": "4.7%",
+  "claim": "India's share of the global predictive maintenance market in 2025",
+  "source": "Grand View Research, India Predictive Maintenance Market Outlook (2026)",
+  "url": "https://www.grandviewresearch.com/horizon/outlook/predictive-maintenance-market/india"
+ },
+ {
+  "value": "$614.0 million",
+  "claim": "India predictive maintenance market size 2025",
+  "source": "P&S Intelligence, India Predictive Maintenance Market Report (Dec 2025)",
+  "url": "https://www.psmarketresearch.com/market-analysis/india-predictive-maintenance-market-report"
+ },
+ {
+  "value": "$798.2 million",
+  "claim": "India predictive maintenance market size 2026",
+  "source": "P&S Intelligence, India Predictive Maintenance Market Report (Dec 2025)",
+  "url": "https://www.psmarketresearch.com/market-analysis/india-predictive-maintenance-market-report"
+ },
+ {
+  "value": "$4,015.2 million",
+  "claim": "India predictive maintenance market 2032",
+  "source": "P&S Intelligence, India Predictive Maintenance Market Report (Dec 2025)",
+  "url": "https://www.psmarketresearch.com/market-analysis/india-predictive-maintenance-market-report"
+ },
+ {
+  "value": "30.8%",
+  "claim": "CAGR 2026-2032",
+  "source": "P&S Intelligence, India Predictive Maintenance Market Report (Dec 2025)",
+  "url": "https://www.psmarketresearch.com/market-analysis/india-predictive-maintenance-market-report"
+ },
+ {
+  "value": "35%",
+  "claim": "Manufacturing vertical share of the Indian market in 2025",
+  "source": "P&S Intelligence, India Predictive Maintenance Market Report (Dec 2025)",
+  "url": "https://www.psmarketresearch.com/market-analysis/india-predictive-maintenance-market-report"
+ },
+ {
+  "value": "75%",
+  "claim": "Cloud deployment share in 2025",
+  "source": "P&S Intelligence, India Predictive Maintenance Market Report (Dec 2025)",
+  "url": "https://www.psmarketresearch.com/market-analysis/india-predictive-maintenance-market-report"
+ },
+ {
+  "value": "65%",
+  "claim": "Large enterprises share of market revenue in 2025",
+  "source": "P&S Intelligence, India Predictive Maintenance Market Report (Dec 2025)",
+  "url": "https://www.psmarketresearch.com/market-analysis/india-predictive-maintenance-market-report"
+ },
+ {
+  "value": "1%",
+  "claim": "Headline: AI-based predictive maintenance can unlock 1% GDP growth for India",
+  "source": "ANI via Asianet Newsable, AI-based predictive maintenance can unlock 1% GDP growth for India (Oct 2026), citing ABB survey and NITI Aayog",
+  "url": "https://newsable.asianetnews.com/business/ai-based-predictive-maintenance-can-unlock-1-gdp-growth-for-india-articleshow-to8uhq0"
+ }
+]

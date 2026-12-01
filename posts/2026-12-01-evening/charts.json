@@ -1,0 +1,68 @@
+[
+ {
+  "type": "column",
+  "title": "Indian plants break down more often",
+  "subtitle": "Industrial businesses with an unplanned outage at least once a month, %",
+  "unit": "%",
+  "data": [
+   [
+    "India",
+    88
+   ],
+   [
+    "Global",
+    69
+   ]
+  ],
+  "highlight": "India",
+  "source": "Source: ABB survey, as reported by ANI / Asianet Newsable (Oct 2026)"
+ },
+ {
+  "type": "bar",
+  "title": "Biggest gain: 70% fewer breakdowns",
+  "subtitle": "Average predictive maintenance outcomes, % change (uptime: up to)",
+  "unit": "%",
+  "data": [
+   [
+    "Fewer breakdowns",
+    70
+   ],
+   [
+    "Higher productivity",
+    25
+   ],
+   [
+    "Lower maintenance costs",
+    25
+   ],
+   [
+    "More equipment uptime",
+    20
+   ]
+  ],
+  "highlight": "Fewer breakdowns",
+  "source": "Source: Deloitte Analytics Institute, Predictive Maintenance Position Paper (2017)"
+ },
+ {
+  "type": "bar",
+  "title": "Grand View's estimate is highest",
+  "subtitle": "India predictive maintenance market, 2026, US$ million, by analyst",
+  "unit": "",
+  "data": [
+   [
+    "Grand View Research",
+    857.8
+   ],
+   [
+    "P&S Intelligence",
+    798.2
+   ],
+   [
+    "IMARC Group",
+    698.4
+   ]
+  ],
+  "highlight": "Grand View Research",
+  "source": "Sources: IMARC Group (Nov 2026); P&S Intelligence (Dec 2025); Grand View Research (2026)"
+ }
+]
