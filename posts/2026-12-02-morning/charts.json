@@ -1,0 +1,11 @@
+[
+ {"type":"bar","title":"Four of five IT majors added staff","subtitle":"Net headcount change, Q2 FY27 (Jul–Sep 2026), top Indian IT firms","unit":"",
+  "data":[["HCLTech",6450],["Tech Mahindra",5446],["Infosys",4480],["TCS",4258]],"highlight":"HCLTech",
+  "source":"Source: Lapaas Voice citing Moneycontrol, 26 Oct 2026. Wipro (-6,716) not shown; combined net +13,918."},
+ {"type":"bar","title":"Most Indian firms are still piloting AI","subtitle":"Share of Indian businesses by AI stage, Dun & Bradstreet survey, 2026","unit":"%",
+  "data":[["Planning or piloting",44],["Scaling into production",30],["Operationalised in core processes",19],["Deploying agentic workflows",7]],"highlight":"Planning or piloting",
+  "source":"Source: Dun & Bradstreet AI Momentum Survey — India, Aug 2026"},
+ {"type":"bar","title":"AI platforms common, production rare","subtitle":"Nasscom (tech service providers) and D&B (Indian businesses), 2026","unit":"%",
+  "data":[["Providers with agentic AI platforms",85],["Businesses with measurable AI ROI",73],["Providers with AI in production",25],["Businesses with fully AI-ready data",4]],"highlight":"Providers with AI in production",
+  "source":"Source: Nasscom via Daily Excelsior, Jun 2026; Dun & Bradstreet, Aug 2026"}
+]
