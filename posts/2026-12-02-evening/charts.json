@@ -1,0 +1,87 @@
+[
+ {
+  "type": "column",
+  "title": "India has more trapped data",
+  "subtitle": "Data and analytics leaders' estimates, % — India release vs global report, 2025",
+  "unit": "%",
+  "series": [
+   "India",
+   "Global"
+  ],
+  "data": [
+   [
+    "Data siloed or unusable",
+    26,
+    19
+   ],
+   [
+    "Insights sit in that data",
+    75,
+    70
+   ],
+   [
+    "Formal data governance",
+    52,
+    43
+   ],
+   [
+    "Unsure of AI outputs",
+    39,
+    42
+   ]
+  ],
+  "source": "Source: Salesforce State of Data and Analytics — India press release (Dec 2025) and global report (Nov 2025)"
+ },
+ {
+  "type": "bar",
+  "title": "Most leaders say silos hurt",
+  "subtitle": "Share of leaders reporting each problem, %, 2025 surveys",
+  "unit": "%",
+  "data": [
+   [
+    "Silos cause problems (IT)",
+    90
+   ],
+   [
+    "Silos slow innovation (CDOs)",
+    83
+   ],
+   [
+    "Teams work in silos",
+    45
+   ],
+   [
+    "No single source of truth",
+    37
+   ],
+   [
+    "Silos block AI success",
+    29
+   ]
+  ],
+  "highlight": "Silos cause problems (IT)",
+  "source": "Sources: MuleSoft 2025; IBM IBV CDO Study 2025; Freshworks 2025; Fivetran 2025"
+ },
+ {
+  "type": "column",
+  "title": "AI-agent users run 45% more apps",
+  "subtitle": "Average number of applications per enterprise, 2025",
+  "unit": "",
+  "data": [
+   [
+    "No AI agents",
+    762
+   ],
+   [
+    "All enterprises",
+    897
+   ],
+   [
+    "Using AI agents",
+    1103
+   ]
+  ],
+  "highlight": "Using AI agents",
+  "source": "Source: MuleSoft 2025 Connectivity Benchmark Report (1,050 IT leaders)"
+ }
+]

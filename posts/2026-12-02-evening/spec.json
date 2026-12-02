@@ -1,0 +1,14 @@
+{
+ "eyebrow": "CUSTOM SOFTWARE",
+ "title": "Only 29% of enterprise apps talk to each other",
+ "highlight": "29%",
+ "takeaways_title": "5 data silo benchmarks",
+ "takeaways": [
+  "Only 29% of enterprise apps are connected; average count is 897 (MuleSoft)",
+  "IT teams spend 39% of their time building custom integrations (MuleSoft)",
+  "Indian leaders estimate 26% of data is siloed or unusable (Salesforce)",
+  "Indian firms lose 27% of AI budgets to complexity (Freshworks)",
+  "83% of CDOs say silos hinder innovation (IBM)"
+ ],
+ "source_note": "Sources: MuleSoft 2025; Salesforce 2025; Freshworks 2026; IBM IBV 2025"
+}

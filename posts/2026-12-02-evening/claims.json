@@ -1,0 +1,278 @@
+[
+ {
+  "value": "29%",
+  "claim": "Only 29% of applications are typically connected within organisations",
+  "source": "MuleSoft 2025 Connectivity Benchmark Report — Salesforce newsroom",
+  "url": "https://www.salesforce.com/news/stories/connectivity-report-announcement-2025/?bc=OTH"
+ },
+ {
+  "value": "90%",
+  "claim": "90% of IT leaders say data silos are creating business challenges",
+  "source": "MuleSoft 2025 Connectivity Benchmark Report — Salesforce newsroom",
+  "url": "https://www.salesforce.com/news/stories/connectivity-report-announcement-2025/?bc=OTH"
+ },
+ {
+  "value": "80%",
+  "claim": "80% of businesses cite data integration as a major challenge",
+  "source": "MuleSoft 2025 Connectivity Benchmark Report — Salesforce newsroom",
+  "url": "https://www.salesforce.com/news/stories/connectivity-report-announcement-2025/?bc=OTH"
+ },
+ {
+  "value": "95%",
+  "claim": "95% of respondents struggle to integrate data across systems",
+  "source": "MuleSoft 2025 Connectivity Benchmark Report — Salesforce newsroom",
+  "url": "https://www.salesforce.com/news/stories/connectivity-report-announcement-2025/?bc=OTH"
+ },
+ {
+  "value": "94%",
+  "claim": "Data silo challenge is 94% at organisations using agents",
+  "source": "MuleSoft 2025 Connectivity Benchmark Report — Salesforce newsroom",
+  "url": "https://www.salesforce.com/news/stories/connectivity-report-announcement-2025/?bc=OTH"
+ },
+ {
+  "value": "87%",
+  "claim": "vs 87% at organisations not using agents",
+  "source": "MuleSoft 2025 Connectivity Benchmark Report — Salesforce newsroom",
+  "url": "https://www.salesforce.com/news/stories/connectivity-report-announcement-2025/?bc=OTH"
+ },
+ {
+  "value": "45%",
+  "claim": "Organisations with agents use 45% more applications than those without",
+  "source": "MuleSoft 2025 Connectivity Benchmark Report — Salesforce newsroom",
+  "url": "https://www.salesforce.com/news/stories/connectivity-report-announcement-2025/?bc=OTH"
+ },
+ {
+  "value": "93%",
+  "claim": "93% of enterprise IT leaders have implemented or plan to implement AI agents in two years",
+  "source": "MuleSoft 2025 Connectivity Benchmark Report — Salesforce newsroom",
+  "url": "https://www.salesforce.com/news/stories/connectivity-report-announcement-2025/?bc=OTH"
+ },
+ {
+  "value": "39%",
+  "claim": "IT teams spend 39% of their time creating custom integrations",
+  "source": "MuleSoft Connectivity Benchmark 2025 — Salesforce blog",
+  "url": "https://www.salesforce.com/blog/mulesoft-connectivity-benchmark-2025/"
+ },
+ {
+  "value": "2%",
+  "claim": "Only 2% of organisations have more than half their applications connected",
+  "source": "MuleSoft Connectivity Benchmark 2025 — Salesforce blog",
+  "url": "https://www.salesforce.com/blog/mulesoft-connectivity-benchmark-2025/"
+ },
+ {
+  "value": "19%",
+  "claim": "D&A leaders estimate 19% of company data is siloed, inaccessible or unusable (global)",
+  "source": "State of Data and Analytics (global) — Salesforce",
+  "url": "https://www.salesforce.com/in/news/stories/data-analytics-trends-2026/"
+ },
+ {
+  "value": "70%",
+  "claim": "70% believe their most valuable insights reside in the inaccessible 19% (global)",
+  "source": "State of Data and Analytics (global) — Salesforce",
+  "url": "https://www.salesforce.com/in/news/stories/data-analytics-trends-2026/"
+ },
+ {
+  "value": "26%",
+  "claim": "D&A leaders estimate 26% of organisational data is untrustworthy (global)",
+  "source": "State of Data and Analytics (global) — Salesforce",
+  "url": "https://www.salesforce.com/in/news/stories/data-analytics-trends-2026/"
+ },
+ {
+  "value": "42%",
+  "claim": "42% lack full confidence in accuracy and relevance of AI outputs (global)",
+  "source": "State of Data and Analytics (global) — Salesforce",
+  "url": "https://www.salesforce.com/in/news/stories/data-analytics-trends-2026/"
+ },
+ {
+  "value": "43%",
+  "claim": "Only 43% have formal data governance frameworks (global)",
+  "source": "State of Data and Analytics (global) — Salesforce",
+  "url": "https://www.salesforce.com/in/news/stories/data-analytics-trends-2026/"
+ },
+ {
+  "value": "34%",
+  "claim": "Companies using zero copy are 34% more likely to succeed with AI (global)",
+  "source": "State of Data and Analytics (global) — Salesforce",
+  "url": "https://www.salesforce.com/in/news/stories/data-analytics-trends-2026/"
+ },
+ {
+  "value": "26%",
+  "claim": "India release: D&A leaders estimate 26% of company data is siloed, inaccessible or unusable",
+  "source": "89% of India's Tech Leaders Prioritise Data Modernisation for AI Success — Salesforce India",
+  "url": "https://www.salesforce.com/in/news/press-releases/2025/12/12/89-of-indias-tech-leaders-prioritise-data-modernisation-for-ai-success/"
+ },
+ {
+  "value": "75%",
+  "claim": "India release: 75% believe their most valuable insights reside in the inaccessible 26%",
+  "source": "89% of India's Tech Leaders Prioritise Data Modernisation for AI Success — Salesforce India",
+  "url": "https://www.salesforce.com/in/news/press-releases/2025/12/12/89-of-indias-tech-leaders-prioritise-data-modernisation-for-ai-success/"
+ },
+ {
+  "value": "25%",
+  "claim": "India release: 25% of organisational data is untrustworthy",
+  "source": "89% of India's Tech Leaders Prioritise Data Modernisation for AI Success — Salesforce India",
+  "url": "https://www.salesforce.com/in/news/press-releases/2025/12/12/89-of-indias-tech-leaders-prioritise-data-modernisation-for-ai-success/"
+ },
+ {
+  "value": "39%",
+  "claim": "India release: 39% lack full confidence in AI outputs",
+  "source": "89% of India's Tech Leaders Prioritise Data Modernisation for AI Success — Salesforce India",
+  "url": "https://www.salesforce.com/in/news/press-releases/2025/12/12/89-of-indias-tech-leaders-prioritise-data-modernisation-for-ai-success/"
+ },
+ {
+  "value": "52%",
+  "claim": "India release: only 52% have formal data governance frameworks",
+  "source": "89% of India's Tech Leaders Prioritise Data Modernisation for AI Success — Salesforce India",
+  "url": "https://www.salesforce.com/in/news/press-releases/2025/12/12/89-of-indias-tech-leaders-prioritise-data-modernisation-for-ai-success/"
+ },
+ {
+  "value": "89%",
+  "claim": "89% of India's data and analytics leaders say they must modernise data strategies for AI",
+  "source": "89% of India's Tech Leaders Prioritise Data Modernisation for AI Success — Salesforce India",
+  "url": "https://www.salesforce.com/in/news/press-releases/2025/12/12/89-of-indias-tech-leaders-prioritise-data-modernisation-for-ai-success/"
+ },
+ {
+  "value": "40%",
+  "claim": "Indian companies using zero copy are 40% more likely to have fully connected customer data sources",
+  "source": "89% of India's Tech Leaders Prioritise Data Modernisation for AI Success — Salesforce India",
+  "url": "https://www.salesforce.com/in/news/press-releases/2025/12/12/89-of-indias-tech-leaders-prioritise-data-modernisation-for-ai-success/"
+ },
+ {
+  "value": "22%",
+  "claim": "...and 22% more likely to succeed with AI initiatives",
+  "source": "89% of India's Tech Leaders Prioritise Data Modernisation for AI Success — Salesforce India",
+  "url": "https://www.salesforce.com/in/news/press-releases/2025/12/12/89-of-indias-tech-leaders-prioritise-data-modernisation-for-ai-success/"
+ },
+ {
+  "value": "83%",
+  "claim": "83% of CDOs say data silos hinder innovation and real-time analytics",
+  "source": "2025 Chief Data Officer Study — IBM Institute for Business Value",
+  "url": "https://www.ibm.com/think/news/what-1700-chief-data-officers-are-saying-about-data-ai"
+ },
+ {
+  "value": "26%",
+  "claim": "Only 26% of CDOs confident data capabilities can support new AI-enabled revenue streams",
+  "source": "2025 Chief Data Officer Study — IBM Institute for Business Value",
+  "url": "https://www.ibm.com/think/news/what-1700-chief-data-officers-are-saying-about-data-ai"
+ },
+ {
+  "value": "42%",
+  "claim": "42% of enterprises say more than half of their AI projects were delayed, underperformed or failed",
+  "source": "Fivetran AI and Data Readiness Survey — iTWire",
+  "url": "https://itwire.com/guest-articles/guest-research/fivetran-report-finds-nearly-half-of-enterprise-ai-projects-fail-due-to-poor-data-readiness.html"
+ },
+ {
+  "value": "68%",
+  "claim": "68% of organisations with less than half their data centralised report lost revenue tied to failed/delayed AI projects",
+  "source": "Fivetran AI and Data Readiness Survey — iTWire",
+  "url": "https://itwire.com/guest-articles/guest-research/fivetran-report-finds-nearly-half-of-enterprise-ai-projects-fail-due-to-poor-data-readiness.html"
+ },
+ {
+  "value": "29%",
+  "claim": "29% of enterprises say data silos are blocking AI success",
+  "source": "Fivetran AI and Data Readiness Survey — iTWire",
+  "url": "https://itwire.com/guest-articles/guest-research/fivetran-report-finds-nearly-half-of-enterprise-ai-projects-fail-due-to-poor-data-readiness.html"
+ },
+ {
+  "value": "74%",
+  "claim": "74% manage or plan to manage more than 500 data sources",
+  "source": "Fivetran AI and Data Readiness Survey — iTWire",
+  "url": "https://itwire.com/guest-articles/guest-research/fivetran-report-finds-nearly-half-of-enterprise-ai-projects-fail-due-to-poor-data-readiness.html"
+ },
+ {
+  "value": "65%",
+  "claim": "65% plan to invest in data integration tools as primary strategy to enable AI",
+  "source": "Fivetran AI and Data Readiness Survey — iTWire",
+  "url": "https://itwire.com/guest-articles/guest-research/fivetran-report-finds-nearly-half-of-enterprise-ai-projects-fail-due-to-poor-data-readiness.html"
+ },
+ {
+  "value": "41%",
+  "claim": "41% say lack of real-time data access prevents AI models delivering timely insights",
+  "source": "Fivetran AI and Data Readiness Survey — iTWire",
+  "url": "https://itwire.com/guest-articles/guest-research/fivetran-report-finds-nearly-half-of-enterprise-ai-projects-fail-due-to-poor-data-readiness.html"
+ },
+ {
+  "value": "35%",
+  "claim": "35% cite fragmented data management tools as a top challenge",
+  "source": "2026 State of Data Integrity and AI Readiness — Precisely / LeBow",
+  "url": "https://www.precisely.com/2026-lebow-report-infrastructure-confidence-vs-integration-reality/"
+ },
+ {
+  "value": "33%",
+  "claim": "33% cite complex data ecosystems",
+  "source": "2026 State of Data Integrity and AI Readiness — Precisely / LeBow",
+  "url": "https://www.precisely.com/2026-lebow-report-infrastructure-confidence-vs-integration-reality/"
+ },
+ {
+  "value": "38%",
+  "claim": "38% identify data integration as a key priority for data integrity in 2026",
+  "source": "2026 State of Data Integrity and AI Readiness — Precisely / LeBow",
+  "url": "https://www.precisely.com/2026-lebow-report-infrastructure-confidence-vs-integration-reality/"
+ },
+ {
+  "value": "72%",
+  "claim": "Orgs with formal data strategy and active governance report 72% high trust in data",
+  "source": "2026 State of Data Integrity and AI Readiness — Precisely / LeBow",
+  "url": "https://www.precisely.com/2026-lebow-report-infrastructure-confidence-vs-integration-reality/"
+ },
+ {
+  "value": "7%",
+  "claim": "Complexity drains an average of 7% of annual revenue",
+  "source": "The Cost of Complexity Report — Freshworks",
+  "url": "https://www.freshworks.com/pressrelease/software-budgets-wasted-on-unnecessary-business-complexity-freshworks-survey-finds/"
+ },
+ {
+  "value": "45%",
+  "claim": "45% say their team works in silos",
+  "source": "The Cost of Complexity Report — Freshworks",
+  "url": "https://www.freshworks.com/pressrelease/software-budgets-wasted-on-unnecessary-business-complexity-freshworks-survey-finds/"
+ },
+ {
+  "value": "37%",
+  "claim": "37% say their organisation lacks a single source of truth",
+  "source": "The Cost of Complexity Report — Freshworks",
+  "url": "https://www.freshworks.com/pressrelease/software-budgets-wasted-on-unnecessary-business-complexity-freshworks-survey-finds/"
+ },
+ {
+  "value": "36%",
+  "claim": "IT teams' top challenge: integrating with other systems (36%)",
+  "source": "The Cost of Complexity Report — Freshworks",
+  "url": "https://www.freshworks.com/pressrelease/software-budgets-wasted-on-unnecessary-business-complexity-freshworks-survey-finds/"
+ },
+ {
+  "value": "32%",
+  "claim": "siloed tools (32%)",
+  "source": "The Cost of Complexity Report — Freshworks",
+  "url": "https://www.freshworks.com/pressrelease/software-budgets-wasted-on-unnecessary-business-complexity-freshworks-survey-finds/"
+ },
+ {
+  "value": "27%",
+  "claim": "Indian firms lose 27% of AI budgets to complexity overheads",
+  "source": "Global Cost of Complexity Report (India findings) — YourStory",
+  "url": "https://yourstory.com/2026/05/indias-mid-market-firms-lead-ai-adoption-face-rising-complexity-costs-freshworks-report"
+ },
+ {
+  "value": "25%",
+  "claim": "Global average 25% of AI budgets lost to complexity",
+  "source": "Global Cost of Complexity Report (India findings) — YourStory",
+  "url": "https://yourstory.com/2026/05/indias-mid-market-firms-lead-ai-adoption-face-rising-complexity-costs-freshworks-report"
+ },
+ {
+  "value": "₹33,000 crore",
+  "claim": "Rs 33,000 crore in wasted AI spending annually in India",
+  "source": "Global Cost of Complexity Report (India findings) — YourStory",
+  "url": "https://yourstory.com/2026/05/indias-mid-market-firms-lead-ai-adoption-face-rising-complexity-costs-freshworks-report"
+ },
+ {
+  "value": "88%",
+  "claim": "88% of Indian IT leaders say AI complexity increased workloads",
+  "source": "Global Cost of Complexity Report (India findings) — YourStory",
+  "url": "https://yourstory.com/2026/05/indias-mid-market-firms-lead-ai-adoption-face-rising-complexity-costs-freshworks-report"
+ },
+ {
+  "value": "85%",
+  "claim": "85% of Indian IT leaders deal with inaccurate or low-quality AI outputs needing rework",
+  "source": "Global Cost of Complexity Report (India findings) — YourStory",
+  "url": "https://yourstory.com/2026/05/indias-mid-market-firms-lead-ai-adoption-face-rising-complexity-costs-freshworks-report"
+ }
+]
