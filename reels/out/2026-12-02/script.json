@@ -1,0 +1,186 @@
+{
+ "version": 2,
+ "id": "2026-12-02",
+ "brand": "finesolves",
+ "music": "pulse",
+ "scenes": [
+  {
+   "type": "phone",
+   "bg": "navy",
+   "mode": "chat",
+   "contact": "Floor supervisor",
+   "eyebrow": "PLANT OWNERS · PLANNING",
+   "headline": "Rush order\njust came in.",
+   "highlight": "Rush order",
+   "items": [
+    {
+     "from": "them",
+     "text": "Rush order from the new buyer"
+    },
+    {
+     "from": "them",
+     "text": "Which line do we stop?"
+    },
+    {
+     "from": "me",
+     "text": "Check the whiteboard"
+    },
+    {
+     "from": "them",
+     "text": "Board got wiped last night"
+    }
+   ],
+   "vo": "Plant owners. A rush order comes in. And the production plan lives on a whiteboard.",
+   "dur": 3.8
+  },
+  {
+   "type": "sheet",
+   "bg": "navy",
+   "headline": "Three versions\nof one plan.",
+   "highlight": "one plan.",
+   "title": "production_plan_v4_NEW.xlsx",
+   "cols": [
+    "Line",
+    "Job",
+    "Shift",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Line 1",
+     "Flanges",
+     "Day",
+     "Running?"
+    ],
+    [
+     "Line 2",
+     "Shafts",
+     "Night",
+     "?"
+    ],
+    [
+     "Line 3",
+     "Brackets",
+     "Day",
+     "Paused"
+    ],
+    [
+     "Line 2",
+     "Rush order",
+     "?",
+     "?"
+    ]
+   ],
+   "flags": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "note": "The board photo is newer",
+   "vo": "Then there's the sheet. And a photo of the board on WhatsApp. None of them agree.",
+   "dur": 3.8
+  },
+  {
+   "type": "calendar",
+   "bg": "navy",
+   "mode": "fill",
+   "label": "Replan",
+   "stamp": "AGAIN",
+   "headline": "Replan.\nRewrite.\nRepeat.",
+   "highlight": "Repeat.",
+   "vo": "Every change means another meeting. And the floor finds out late.",
+   "dur": 3.8
+  },
+  {
+   "type": "statement",
+   "bg": "teal",
+   "trans": "wipe",
+   "headline": "One plan.\nEvery line\nsees it.",
+   "highlight": "sees it.",
+   "vo": "What if the plan changed in one place? And every line saw it right away.",
+   "dur": 3.0
+  },
+  {
+   "type": "app",
+   "bg": "cream",
+   "trans": "zoom",
+   "product": "Your production planner",
+   "headline": "Move a job.\nEveryone knows.",
+   "highlight": "Everyone knows.",
+   "nav": [
+    "Plan",
+    "Lines",
+    "Stores",
+    "Dispatch"
+   ],
+   "active": 0,
+   "title": "Production plan · Today",
+   "rows": [
+    {
+     "name": "Rush order",
+     "sub": "Moved to Line 2",
+     "from": "NEW",
+     "to": "LINE 2"
+    },
+    {
+     "name": "Shafts",
+     "sub": "Night shift",
+     "from": "LINE 2",
+     "to": "LINE 3"
+    },
+    {
+     "name": "Flanges",
+     "sub": "Day shift",
+     "from": "QUEUED",
+     "to": "RUNNING"
+    },
+    {
+     "name": "Brackets",
+     "sub": "Material issued",
+     "from": "PAUSED",
+     "to": "RESUMED"
+    }
+   ],
+   "button": "Publish plan",
+   "toast": "Plan sent to supervisors",
+   "vo": "Fine Solves builds a planner around your plant. Move a job once. Every supervisor sees the new plan.",
+   "dur": 5.0
+  },
+  {
+   "type": "modules",
+   "bg": "cream",
+   "title": "Your plant",
+   "headline": "From order\nto dispatch.",
+   "highlight": "dispatch.",
+   "modules": [
+    "Orders",
+    "Production plan",
+    "Stores",
+    "Dispatch"
+   ],
+   "vo": "Orders, planning, stores and dispatch. All on one plan.",
+   "dur": 3.6
+  },
+  {
+   "type": "end",
+   "bg": "cream",
+   "trans": "zoom",
+   "line": "Custom products,\nlive in weeks.",
+   "tag": "CUSTOM PRODUCTS · AI",
+   "cta": "Talk to us",
+   "vo": "Fine Solves. Talk to us at finesolves dot com.",
+   "dur": 3.6
+  }
+ ],
+ "vo_speed": 1.0,
+ "vo_voice": "Sarah"
+}

@@ -1,0 +1,156 @@
+# Reel audit: PASS (100/100)
+
+## Passed
+- ✅ brand is valid: finesolves or finehr; FineHealth is paused (finesolves)
+- ✅ last scene is the end card
+- ✅ total length 18–40s (36.8s)
+- ✅ 6–10 scenes (7)
+- ✅ at least 3 prop scenes (phone, calendar, calls, app, modules, sheet)
+- ✅ shows the product (an app or modules scene)
+- ✅ uses navy, cream and teal backgrounds (problem → turn → fix)
+- ✅ has one wipe transition into the turn
+- ✅ scene 1 has a headline
+- ✅ scene 1 headline ≤3 lines
+- ✅ scene 1 headline line ≤18 chars: “Rush order” (10)
+- ✅ scene 1 headline line ≤18 chars: “just came in.” (13)
+- ✅ scene 1 VO ≤22 words (15)
+- ✅ scene 1 prop text ≤32 chars: “PLANT OWNERS · PLANNING”
+- ✅ scene 1 prop text ≤32 chars: “Floor supervisor”
+- ✅ scene 1 prop text ≤32 chars: “Rush order from the new buyer”
+- ✅ scene 1 prop text ≤32 chars: “Which line do we stop?”
+- ✅ scene 1 prop text ≤32 chars: “Check the whiteboard”
+- ✅ scene 1 prop text ≤32 chars: “Board got wiped last night”
+- ✅ scene 2 has a headline
+- ✅ scene 2 headline ≤3 lines
+- ✅ scene 2 headline line ≤18 chars: “Three versions” (14)
+- ✅ scene 2 headline line ≤18 chars: “of one plan.” (12)
+- ✅ scene 2 VO ≤22 words (16)
+- ✅ scene 2 prop text ≤32 chars: “production_plan_v4_NEW.xlsx”
+- ✅ scene 2 prop text ≤32 chars: “The board photo is newer”
+- ✅ scene 2 prop text ≤32 chars: “Line”
+- ✅ scene 2 prop text ≤32 chars: “Job”
+- ✅ scene 2 prop text ≤32 chars: “Shift”
+- ✅ scene 2 prop text ≤32 chars: “Status”
+- ✅ scene 2 prop text ≤32 chars: “Line 1”
+- ✅ scene 2 prop text ≤32 chars: “Flanges”
+- ✅ scene 2 prop text ≤32 chars: “Day”
+- ✅ scene 2 prop text ≤32 chars: “Running?”
+- ✅ scene 2 prop text ≤32 chars: “Line 2”
+- ✅ scene 2 prop text ≤32 chars: “Shafts”
+- ✅ scene 2 prop text ≤32 chars: “Night”
+- ✅ scene 2 prop text ≤32 chars: “?”
+- ✅ scene 2 prop text ≤32 chars: “Line 3”
+- ✅ scene 2 prop text ≤32 chars: “Brackets”
+- ✅ scene 2 prop text ≤32 chars: “Day”
+- ✅ scene 2 prop text ≤32 chars: “Paused”
+- ✅ scene 2 prop text ≤32 chars: “Line 2”
+- ✅ scene 2 prop text ≤32 chars: “Rush order”
+- ✅ scene 2 prop text ≤32 chars: “?”
+- ✅ scene 2 prop text ≤32 chars: “?”
+- ✅ scene 3 has a headline
+- ✅ scene 3 headline ≤3 lines
+- ✅ scene 3 headline line ≤18 chars: “Replan.” (7)
+- ✅ scene 3 headline line ≤18 chars: “Rewrite.” (8)
+- ✅ scene 3 headline line ≤18 chars: “Repeat.” (7)
+- ✅ scene 3 VO ≤22 words (11)
+- ✅ scene 3 prop text ≤32 chars: “Replan”
+- ✅ scene 3 prop text ≤32 chars: “AGAIN”
+- ✅ scene 4 has a headline
+- ✅ scene 4 headline ≤3 lines
+- ✅ scene 4 headline line ≤18 chars: “One plan.” (9)
+- ✅ scene 4 headline line ≤18 chars: “Every line” (10)
+- ✅ scene 4 headline line ≤18 chars: “sees it.” (8)
+- ✅ scene 4 VO ≤22 words (15)
+- ✅ scene 5 has a headline
+- ✅ scene 5 headline ≤3 lines
+- ✅ scene 5 headline line ≤18 chars: “Move a job.” (11)
+- ✅ scene 5 headline line ≤18 chars: “Everyone knows.” (15)
+- ✅ scene 5 VO ≤22 words (18)
+- ✅ scene 5 prop text ≤32 chars: “Production plan · Today”
+- ✅ scene 5 prop text ≤32 chars: “Publish plan”
+- ✅ scene 5 prop text ≤32 chars: “Plan sent to supervisors”
+- ✅ scene 5 prop text ≤32 chars: “Your production planner”
+- ✅ scene 5 prop text ≤32 chars: “Plan”
+- ✅ scene 5 prop text ≤32 chars: “Lines”
+- ✅ scene 5 prop text ≤32 chars: “Stores”
+- ✅ scene 5 prop text ≤32 chars: “Dispatch”
+- ✅ scene 5 prop text ≤32 chars: “Rush order”
+- ✅ scene 5 prop text ≤32 chars: “Moved to Line 2”
+- ✅ scene 5 prop text ≤32 chars: “NEW”
+- ✅ scene 5 prop text ≤32 chars: “LINE 2”
+- ✅ scene 5 prop text ≤32 chars: “Shafts”
+- ✅ scene 5 prop text ≤32 chars: “Night shift”
+- ✅ scene 5 prop text ≤32 chars: “LINE 2”
+- ✅ scene 5 prop text ≤32 chars: “LINE 3”
+- ✅ scene 5 prop text ≤32 chars: “Flanges”
+- ✅ scene 5 prop text ≤32 chars: “Day shift”
+- ✅ scene 5 prop text ≤32 chars: “QUEUED”
+- ✅ scene 5 prop text ≤32 chars: “RUNNING”
+- ✅ scene 5 prop text ≤32 chars: “Brackets”
+- ✅ scene 5 prop text ≤32 chars: “Material issued”
+- ✅ scene 5 prop text ≤32 chars: “PAUSED”
+- ✅ scene 5 prop text ≤32 chars: “RESUMED”
+- ✅ scene 6 has a headline
+- ✅ scene 6 headline ≤3 lines
+- ✅ scene 6 headline line ≤18 chars: “From order” (10)
+- ✅ scene 6 headline line ≤18 chars: “to dispatch.” (12)
+- ✅ scene 6 VO ≤22 words (9)
+- ✅ scene 6 prop text ≤32 chars: “Your plant”
+- ✅ scene 6 prop text ≤32 chars: “Orders”
+- ✅ scene 6 prop text ≤32 chars: “Production plan”
+- ✅ scene 6 prop text ≤32 chars: “Stores”
+- ✅ scene 6 prop text ≤32 chars: “Dispatch”
+- ✅ scene 7 headline ≤3 lines
+- ✅ scene 7 headline line ≤18 chars: “” (0)
+- ✅ scene 7 VO ≤22 words (9)
+- ✅ scene 7 prop text ≤32 chars: “Custom products,
+live in weeks.”
+- ✅ scene 7 prop text ≤32 chars: “CUSTOM PRODUCTS · AI”
+- ✅ scene 7 prop text ≤32 chars: “Talk to us”
+- ✅ end card has a CTA button
+- ✅ has an ElevenLabs voiceover (vo/NN.mp3)
+- ✅ one VO clip per scene with a vo line
+- ✅ still-01.png: frame isn't mostly empty (33% plain background)
+- ✅ still-02.png: frame isn't mostly empty (25% plain background)
+- ✅ still-03.png: frame isn't mostly empty (2% plain background)
+- ✅ still-04.png: frame isn't mostly empty (64% plain background)
+- ✅ still-05.png: frame isn't mostly empty (54% plain background)
+- ✅ still-06.png: frame isn't mostly empty (38% plain background)
+- ✅ no banned words 
+- ✅ says 'products', not 'software' (hashtags excepted)
+- ✅ brand names spelled Fine Solves / FineHealth / FineHR 
+- ✅ no [CONFIRM] items
+- ✅ no pricing
+- ✅ no medical / patient-outcome claims
+- ✅ no invented clients or testimonials
+- ✅ instagram: first line contains the keyword “production planning”
+- ✅ instagram: asks the reader one question
+- ✅ instagram: has the finesolves.com CTA
+- ✅ instagram: 3–6 hashtags (5)
+- ✅ instagram: no generic hashtags 
+- ✅ linkedin: first line contains the keyword “production planning”
+- ✅ linkedin: asks the reader one question
+- ✅ linkedin: has the finesolves.com CTA
+- ✅ linkedin: 3–6 hashtags (5)
+- ✅ linkedin: no generic hashtags 
+- ✅ instagram ≤2,200 chars (644)
+- ✅ linkedin ≤2,800 chars (644)
+- ✅ linkedin: no brackets or parentheses
+- ✅ CTA is “Talk to us → finesolves.com”
+- ✅ youtube title ≤100 chars with #Shorts (84)
+- ✅ youtube title carries the keyword
+- ✅ youtube description present with finesolves.com
+- ✅ youtube text has no < or >
+- ✅ alt text is one descriptive sentence
+- ✅ brand differs from the previous reel (finehr)
+- ✅ primary keyword not used in the last 21 reels
+- ✅ topic not used before
+- ✅ reel.mp4 exists
+- ✅ video is 1080×1920
+- ✅ video is H.264 yuv420p
+- ✅ frame rate 24/30 (30/1)
+- ✅ has an audio track
+- ✅ duration matches script (36.8s)
+- ✅ file under 20 MB (CDN limit)
+- ✅ cover.jpg exists
+- ✅ one review still per scene
