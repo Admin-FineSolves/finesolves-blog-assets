@@ -1,0 +1,96 @@
+[
+ {
+  "type": "column",
+  "title": "India out-spends, but lags on data",
+  "subtitle": "Share of leaders, India vs global, PwC survey 2026",
+  "unit": "%",
+  "series": [
+   "India",
+   "Global"
+  ],
+  "data": [
+   [
+    "Budget rise",
+    96,
+    84
+   ],
+   [
+    "AI top priority",
+    65,
+    58
+   ],
+   [
+    "Unready for AI attacks",
+    53,
+    50
+   ],
+   [
+    "Multi-cloud",
+    76,
+    54
+   ],
+   [
+    "Data minimised",
+    23,
+    36
+   ]
+  ],
+  "source": "Source: PwC 2027 Global Digital Trust Insights (India edition via DQ India/CIOL, Dec 2026; global release, Oct 2026)"
+ },
+ {
+  "type": "bar",
+  "title": "Automation lowers Indian breach costs",
+  "subtitle": "Average breach cost in India by security AI use, 2026",
+  "unit": "₹ cr",
+  "data": [
+   [
+    "No AI/automation",
+    31.6
+   ],
+   [
+    "India average",
+    25.5
+   ],
+   [
+    "Limited use",
+    23.1
+   ],
+   [
+    "Extensive use",
+    21.3
+   ]
+  ],
+  "highlight": "Extensive use",
+  "source": "Source: IBM Cost of a Data Breach Report 2026 — India, Aug 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Manipulation fears hold back AI agents",
+  "subtitle": "Barriers to AI agent autonomy in cyber defence, India",
+  "unit": "%",
+  "data": [
+   [
+    "Adversarial manipulation",
+    62
+   ],
+   [
+    "Reliability and maturity",
+    59
+   ],
+   [
+    "Accountability, explainability",
+    47
+   ],
+   [
+    "Organisational risk appetite",
+    42
+   ],
+   [
+    "AI oversight skills gaps",
+    41
+   ]
+  ],
+  "highlight": "Adversarial manipulation",
+  "source": "Source: PwC 2027 Global Digital Trust Insights — India edition, via DQ India, Dec 2026"
+ }
+]
