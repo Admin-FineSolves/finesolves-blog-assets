@@ -1,0 +1,11 @@
+[
+ {"type":"bar","title":"Every specialty is over 74% short","subtitle":"Specialist shortfall at rural community health centres by specialty, %, March 2023","unit":"%",
+  "data":[["Surgeons",83.3],["Physicians",81.9],["Paediatricians",80.5],["Obstetricians & gynaecologists",74.2]],
+  "highlight":"Surgeons","source":"Source: Health Dynamics of India 2022-23 (MoHFW), via ThePrint"},
+ {"type":"bar","title":"Madhya Pradesh has the widest gap","subtitle":"Rural CHC specialist shortfall by state, %, March 2023","unit":"%",
+  "data":[["Madhya Pradesh",94],["Gujarat",88.1],["Tamil Nadu",85.2],["Bihar",80.9],["Rajasthan",80.3],["Uttar Pradesh",74.4]],
+  "highlight":"Madhya Pradesh","source":"Source: Health Dynamics of India 2022-23 (MoHFW), via ThePrint"},
+ {"type":"column","title":"eSanjeevani doctor hubs keep growing","subtitle":"Number of doctor hubs on eSanjeevani, 2020 to September 2026","unit":"",
+  "data":[["2020",397],["Sep 2023",14036],["Sep 2026",19473]],
+  "highlight":"Sep 2026","source":"Sources: Oxford Open Digital Health 2025 (2020, 2023); MoHFW via DD News (2026)"}
+]
