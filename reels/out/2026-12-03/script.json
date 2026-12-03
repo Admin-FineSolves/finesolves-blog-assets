@@ -1,0 +1,158 @@
+{
+ "version": 2,
+ "id": "2026-12-03",
+ "brand": "finehr",
+ "music": "pulse",
+ "scenes": [
+  {
+   "type": "phone",
+   "bg": "navy",
+   "mode": "chat",
+   "contact": "Rahul · Backend",
+   "eyebrow": "FOUNDERS · TEAM LEAVE",
+   "headline": "Leave, asked\nin a DM.",
+   "highlight": "in a DM.",
+   "items": [
+    {
+     "from": "them",
+     "text": "Can I take Thursday off?"
+    },
+    {
+     "from": "me",
+     "text": "Sure, go ahead"
+    },
+    {
+     "from": "them",
+     "text": "And Friday too, if that's ok?"
+    },
+    {
+     "from": "me",
+     "text": "Fine"
+    }
+   ],
+   "vo": "Founders. Someone asks for leave in a DM. You say sure. And then you forget.",
+   "dur": 3.6
+  },
+  {
+   "type": "calls",
+   "bg": "navy",
+   "question": "Wait, who's in on Thursday?",
+   "headline": "Demo week.\nWho's in?",
+   "highlight": "Who's in?",
+   "names": [
+    "Sneha T.",
+    "Arjun M.",
+    "Kavya R.",
+    "Nikhil P."
+   ],
+   "vo": "Then it's the week of the client demo. And nobody is sure who's actually in.",
+   "dur": 3.6
+  },
+  {
+   "type": "calendar",
+   "bg": "navy",
+   "mode": "fill",
+   "label": "On leave?",
+   "stamp": "CLASH",
+   "headline": "Found out\nat stand-up.",
+   "highlight": "stand-up.",
+   "vo": "You find out at stand-up. Two people are off. The approvals are buried in old chats.",
+   "dur": 3.8
+  },
+  {
+   "type": "statement",
+   "bg": "teal",
+   "trans": "wipe",
+   "headline": "Every leave\nrequest, one\nplace.",
+   "highlight": "one",
+   "vo": "With FineHR, every leave request comes into one place.",
+   "dur": 2.6
+  },
+  {
+   "type": "app",
+   "bg": "cream",
+   "trans": "zoom",
+   "product": "FineHR",
+   "headline": "Asked. Approved.\nOn record.",
+   "highlight": "On record.",
+   "nav": [
+    "AI interviewer",
+    "Attendance",
+    "Leave",
+    "Payroll"
+   ],
+   "active": 2,
+   "title": "Leave requests · This week",
+   "rows": [
+    {
+     "name": "Rahul K.",
+     "sub": "Thu – Fri",
+     "from": "PENDING",
+     "to": "APPROVED"
+    },
+    {
+     "name": "Sneha T.",
+     "sub": "Thursday",
+     "from": "PENDING",
+     "to": "APPROVED"
+    },
+    {
+     "name": "Arjun M.",
+     "sub": "Monday",
+     "from": "PENDING",
+     "to": "APPROVED"
+    },
+    {
+     "name": "Kavya R.",
+     "sub": "Wednesday",
+     "from": "PENDING",
+     "to": "APPROVED"
+    }
+   ],
+   "button": "Approve",
+   "toast": "Leave approved",
+   "vo": "Your team asks in FineHR. You approve it there. And it stays on record.",
+   "dur": 4.2
+  },
+  {
+   "type": "calendar",
+   "bg": "cream",
+   "mode": "clear",
+   "label": "On leave?",
+   "stamp": "CLEAR",
+   "headline": "Who's out?\nYou can see.",
+   "highlight": "see.",
+   "keep": [
+    {
+     "day": 3,
+     "slot": 1,
+     "label": "Rahul · leave"
+    },
+    {
+     "day": 3,
+     "slot": 3,
+     "label": "Client demo"
+    },
+    {
+     "day": 4,
+     "slot": 2,
+     "label": "Sneha · leave"
+    }
+   ],
+   "vo": "So before you plan the demo, you can see who's out that week.",
+   "dur": 3.4
+  },
+  {
+   "type": "end",
+   "bg": "cream",
+   "trans": "zoom",
+   "line": "FineHR by Fine Solves",
+   "tag": "ONE SYSTEM FOR HR",
+   "cta": "Book a demo",
+   "vo": "FineHR, by Fine Solves. Book a demo at finesolves dot com.",
+   "dur": 3.6
+  }
+ ],
+ "vo_speed": 1.0,
+ "vo_voice": "Sarah"
+}
