@@ -1,0 +1,202 @@
+{
+ "version": 2,
+ "id": "2026-12-04",
+ "brand": "finesolves",
+ "music": "pulse",
+ "scenes": [
+  {
+   "type": "phone",
+   "bg": "navy",
+   "mode": "notifs",
+   "clock": "10:12",
+   "eyebrow": "BUSINESS HEADS · ERP",
+   "headline": "One thing\nis broken.",
+   "highlight": "broken.",
+   "items": [
+    {
+     "app": "Mail",
+     "title": "ERP proposal attached",
+     "body": "Full suite, phased rollout"
+    },
+    {
+     "app": "WhatsApp",
+     "title": "Sales team",
+     "body": "Customer still needs the quote"
+    },
+    {
+     "app": "Calendar",
+     "title": "ERP demo, part three",
+     "body": "Bring every department head"
+    },
+    {
+     "app": "Mail",
+     "title": "Dealer, Surat",
+     "body": "Any update on our quote?"
+    }
+   ],
+   "vo": "Business heads. One workflow is broken. And the fix on the table is a whole ERP.",
+   "dur": 3.8
+  },
+  {
+   "type": "sheet",
+   "bg": "navy",
+   "headline": "The real gap:\nquotes.",
+   "highlight": "quotes.",
+   "title": "quotes_dec_FINAL_v2.xlsx",
+   "cols": [
+    "Customer",
+    "Item",
+    "Rate",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Dealer, Pune",
+     "Valves",
+     "Old rate?",
+     "Waiting"
+    ],
+    [
+     "Dealer, Surat",
+     "Pumps",
+     "?",
+     "Sent?"
+    ],
+    [
+     "Trader, Nashik",
+     "Fittings",
+     "?",
+     "Waiting"
+    ],
+    [
+     "Dealer, Indore",
+     "Valves",
+     "Old rate?",
+     "Lost"
+    ]
+   ],
+   "flags": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "note": "Which rate list is current?",
+   "vo": "The real gap is quotes. Old rates in a sheet. Customers waiting.",
+   "dur": 3.8
+  },
+  {
+   "type": "calls",
+   "bg": "navy",
+   "headline": "Demo after\ndemo.",
+   "highlight": "demo.",
+   "question": "Which modules do you need?",
+   "names": [
+    "ERP vendor",
+    "Implementer",
+    "Consultant",
+    "ERP vendor"
+   ],
+   "vo": "Meanwhile, demo after demo. All for one broken workflow.",
+   "dur": 3.8
+  },
+  {
+   "type": "statement",
+   "bg": "teal",
+   "trans": "wipe",
+   "headline": "Fix the one\nthing first.",
+   "highlight": "first.",
+   "sub": "Not the whole business.",
+   "vo": "What if you fixed just that one workflow? Not the whole business.",
+   "dur": 3.0
+  },
+  {
+   "type": "app",
+   "bg": "cream",
+   "trans": "zoom",
+   "product": "Your quoting tool",
+   "headline": "Built around\nhow you quote.",
+   "highlight": "how you quote.",
+   "nav": [
+    "Quotes",
+    "Rates",
+    "Customers",
+    "Approvals"
+   ],
+   "active": 0,
+   "title": "Quotes · This week",
+   "rows": [
+    {
+     "name": "Dealer, Pune",
+     "sub": "Valves",
+     "from": "OLD RATE",
+     "to": "CURRENT"
+    },
+    {
+     "name": "Dealer, Surat",
+     "sub": "Pumps",
+     "from": "DRAFT",
+     "to": "SENT"
+    },
+    {
+     "name": "Trader, Nashik",
+     "sub": "Fittings",
+     "from": "WAITING",
+     "to": "APPROVED"
+    },
+    {
+     "name": "Dealer, Indore",
+     "sub": "Valves",
+     "from": "DRAFT",
+     "to": "SENT"
+    }
+   ],
+   "button": "Send quote",
+   "toast": "Quote sent to customer",
+   "vo": "Fine Solves builds a product around that one workflow. Current rates, quick approvals, quote sent.",
+   "dur": 5.0
+  },
+  {
+   "type": "calendar",
+   "bg": "cream",
+   "mode": "clear",
+   "label": "ERP demo",
+   "keep": [
+    {
+     "day": 1,
+     "slot": 1,
+     "label": "Quote review"
+    },
+    {
+     "day": 3,
+     "slot": 2,
+     "label": "Customer call"
+    }
+   ],
+   "headline": "Your week,\nback.",
+   "highlight": "back.",
+   "vo": "No more demo marathons. Your team keeps the tools that already work.",
+   "dur": 3.6
+  },
+  {
+   "type": "end",
+   "bg": "cream",
+   "trans": "zoom",
+   "line": "Custom products,\nlive in weeks.",
+   "tag": "CUSTOM PRODUCTS · AI",
+   "cta": "Talk to us",
+   "vo": "Fine Solves. Talk to us at finesolves dot com.",
+   "dur": 3.6
+  }
+ ],
+ "vo_speed": 1.0,
+ "vo_voice": "Sarah"
+}

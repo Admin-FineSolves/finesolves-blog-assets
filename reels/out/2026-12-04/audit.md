@@ -1,0 +1,161 @@
+PASS 100/100 — 0 critical, 0 warnings
+- ✅ brand is valid: finesolves or finehr; FineHealth is paused (finesolves)
+- ✅ last scene is the end card
+- ✅ total length 18–40s (36.7s)
+- ✅ 6–10 scenes (7)
+- ✅ at least 3 prop scenes (phone, calendar, calls, app, modules, sheet)
+- ✅ shows the product (an app or modules scene)
+- ✅ uses navy, cream and teal backgrounds (problem → turn → fix)
+- ✅ has one wipe transition into the turn
+- ✅ scene 1 has a headline
+- ✅ scene 1 headline ≤3 lines
+- ✅ scene 1 headline line ≤18 chars: “One thing” (9)
+- ✅ scene 1 headline line ≤18 chars: “is broken.” (10)
+- ✅ scene 1 VO ≤22 words (16)
+- ✅ scene 1 prop text ≤32 chars: “BUSINESS HEADS · ERP”
+- ✅ scene 1 prop text ≤32 chars: “Mail”
+- ✅ scene 1 prop text ≤32 chars: “ERP proposal attached”
+- ✅ scene 1 prop text ≤32 chars: “Full suite, phased rollout”
+- ✅ scene 1 prop text ≤32 chars: “WhatsApp”
+- ✅ scene 1 prop text ≤32 chars: “Sales team”
+- ✅ scene 1 prop text ≤32 chars: “Customer still needs the quote”
+- ✅ scene 1 prop text ≤32 chars: “Calendar”
+- ✅ scene 1 prop text ≤32 chars: “ERP demo, part three”
+- ✅ scene 1 prop text ≤32 chars: “Bring every department head”
+- ✅ scene 1 prop text ≤32 chars: “Mail”
+- ✅ scene 1 prop text ≤32 chars: “Dealer, Surat”
+- ✅ scene 1 prop text ≤32 chars: “Any update on our quote?”
+- ✅ scene 2 has a headline
+- ✅ scene 2 headline ≤3 lines
+- ✅ scene 2 headline line ≤18 chars: “The real gap:” (13)
+- ✅ scene 2 headline line ≤18 chars: “quotes.” (7)
+- ✅ scene 2 VO ≤22 words (12)
+- ✅ scene 2 prop text ≤32 chars: “quotes_dec_FINAL_v2.xlsx”
+- ✅ scene 2 prop text ≤32 chars: “Which rate list is current?”
+- ✅ scene 2 prop text ≤32 chars: “Customer”
+- ✅ scene 2 prop text ≤32 chars: “Item”
+- ✅ scene 2 prop text ≤32 chars: “Rate”
+- ✅ scene 2 prop text ≤32 chars: “Status”
+- ✅ scene 2 prop text ≤32 chars: “Dealer, Pune”
+- ✅ scene 2 prop text ≤32 chars: “Valves”
+- ✅ scene 2 prop text ≤32 chars: “Old rate?”
+- ✅ scene 2 prop text ≤32 chars: “Waiting”
+- ✅ scene 2 prop text ≤32 chars: “Dealer, Surat”
+- ✅ scene 2 prop text ≤32 chars: “Pumps”
+- ✅ scene 2 prop text ≤32 chars: “?”
+- ✅ scene 2 prop text ≤32 chars: “Sent?”
+- ✅ scene 2 prop text ≤32 chars: “Trader, Nashik”
+- ✅ scene 2 prop text ≤32 chars: “Fittings”
+- ✅ scene 2 prop text ≤32 chars: “?”
+- ✅ scene 2 prop text ≤32 chars: “Waiting”
+- ✅ scene 2 prop text ≤32 chars: “Dealer, Indore”
+- ✅ scene 2 prop text ≤32 chars: “Valves”
+- ✅ scene 2 prop text ≤32 chars: “Old rate?”
+- ✅ scene 2 prop text ≤32 chars: “Lost”
+- ✅ scene 3 has a headline
+- ✅ scene 3 headline ≤3 lines
+- ✅ scene 3 headline line ≤18 chars: “Demo after” (10)
+- ✅ scene 3 headline line ≤18 chars: “demo.” (5)
+- ✅ scene 3 VO ≤22 words (9)
+- ✅ scene 3 prop text ≤32 chars: “Which modules do you need?”
+- ✅ scene 3 prop text ≤32 chars: “ERP vendor”
+- ✅ scene 3 prop text ≤32 chars: “Implementer”
+- ✅ scene 3 prop text ≤32 chars: “Consultant”
+- ✅ scene 3 prop text ≤32 chars: “ERP vendor”
+- ✅ scene 4 has a headline
+- ✅ scene 4 headline ≤3 lines
+- ✅ scene 4 headline line ≤18 chars: “Fix the one” (11)
+- ✅ scene 4 headline line ≤18 chars: “thing first.” (12)
+- ✅ scene 4 VO ≤22 words (12)
+- ✅ scene 4 prop text ≤32 chars: “Not the whole business.”
+- ✅ scene 5 has a headline
+- ✅ scene 5 headline ≤3 lines
+- ✅ scene 5 headline line ≤18 chars: “Built around” (12)
+- ✅ scene 5 headline line ≤18 chars: “how you quote.” (14)
+- ✅ scene 5 VO ≤22 words (15)
+- ✅ scene 5 prop text ≤32 chars: “Quotes · This week”
+- ✅ scene 5 prop text ≤32 chars: “Send quote”
+- ✅ scene 5 prop text ≤32 chars: “Quote sent to customer”
+- ✅ scene 5 prop text ≤32 chars: “Your quoting tool”
+- ✅ scene 5 prop text ≤32 chars: “Quotes”
+- ✅ scene 5 prop text ≤32 chars: “Rates”
+- ✅ scene 5 prop text ≤32 chars: “Customers”
+- ✅ scene 5 prop text ≤32 chars: “Approvals”
+- ✅ scene 5 prop text ≤32 chars: “Dealer, Pune”
+- ✅ scene 5 prop text ≤32 chars: “Valves”
+- ✅ scene 5 prop text ≤32 chars: “OLD RATE”
+- ✅ scene 5 prop text ≤32 chars: “CURRENT”
+- ✅ scene 5 prop text ≤32 chars: “Dealer, Surat”
+- ✅ scene 5 prop text ≤32 chars: “Pumps”
+- ✅ scene 5 prop text ≤32 chars: “DRAFT”
+- ✅ scene 5 prop text ≤32 chars: “SENT”
+- ✅ scene 5 prop text ≤32 chars: “Trader, Nashik”
+- ✅ scene 5 prop text ≤32 chars: “Fittings”
+- ✅ scene 5 prop text ≤32 chars: “WAITING”
+- ✅ scene 5 prop text ≤32 chars: “APPROVED”
+- ✅ scene 5 prop text ≤32 chars: “Dealer, Indore”
+- ✅ scene 5 prop text ≤32 chars: “Valves”
+- ✅ scene 5 prop text ≤32 chars: “DRAFT”
+- ✅ scene 5 prop text ≤32 chars: “SENT”
+- ✅ scene 6 has a headline
+- ✅ scene 6 headline ≤3 lines
+- ✅ scene 6 headline line ≤18 chars: “Your week,” (10)
+- ✅ scene 6 headline line ≤18 chars: “back.” (5)
+- ✅ scene 6 VO ≤22 words (12)
+- ✅ scene 6 prop text ≤32 chars: “ERP demo”
+- ✅ scene 6 prop text ≤32 chars: “Quote review”
+- ✅ scene 6 prop text ≤32 chars: “Customer call”
+- ✅ scene 7 headline ≤3 lines
+- ✅ scene 7 headline line ≤18 chars: “” (0)
+- ✅ scene 7 VO ≤22 words (9)
+- ✅ scene 7 prop text ≤32 chars: “Custom products,
+live in weeks.”
+- ✅ scene 7 prop text ≤32 chars: “CUSTOM PRODUCTS · AI”
+- ✅ scene 7 prop text ≤32 chars: “Talk to us”
+- ✅ end card has a CTA button
+- ✅ has an ElevenLabs voiceover (vo/NN.mp3)
+- ✅ one VO clip per scene with a vo line
+- ✅ still-01.png: frame isn't mostly empty (33% plain background)
+- ✅ still-02.png: frame isn't mostly empty (19% plain background)
+- ✅ still-03.png: frame isn't mostly empty (31% plain background)
+- ✅ still-04.png: frame isn't mostly empty (63% plain background)
+- ✅ still-05.png: frame isn't mostly empty (53% plain background)
+- ✅ still-06.png: frame isn't mostly empty (71% plain background)
+- ✅ no banned words 
+- ✅ says 'products', not 'software' (hashtags excepted)
+- ✅ brand names spelled Fine Solves / FineHealth / FineHR 
+- ✅ no [CONFIRM] items
+- ✅ no pricing
+- ✅ no medical / patient-outcome claims
+- ✅ no invented clients or testimonials
+- ✅ instagram: first line contains the keyword “custom product development”
+- ✅ instagram: asks the reader one question
+- ✅ instagram: has the finesolves.com CTA
+- ✅ instagram: 3–6 hashtags (5)
+- ✅ instagram: no generic hashtags 
+- ✅ linkedin: first line contains the keyword “custom product development”
+- ✅ linkedin: asks the reader one question
+- ✅ linkedin: has the finesolves.com CTA
+- ✅ linkedin: 3–6 hashtags (5)
+- ✅ linkedin: no generic hashtags 
+- ✅ instagram ≤2,200 chars (624)
+- ✅ linkedin ≤2,800 chars (624)
+- ✅ linkedin: no brackets or parentheses
+- ✅ CTA is “Talk to us → finesolves.com”
+- ✅ youtube title ≤100 chars with #Shorts (87)
+- ✅ youtube title carries the keyword
+- ✅ youtube description present with finesolves.com
+- ✅ youtube text has no < or >
+- ✅ alt text is one descriptive sentence
+- ✅ brand differs from the previous reel (finehr)
+- ✅ primary keyword not used in the last 21 reels
+- ✅ topic not used before
+- ✅ reel.mp4 exists
+- ✅ video is 1080×1920
+- ✅ video is H.264 yuv420p
+- ✅ frame rate 24/30 (30/1)
+- ✅ has an audio track
+- ✅ duration matches script (36.7s)
+- ✅ file under 20 MB (CDN limit)
+- ✅ cover.jpg exists
+- ✅ one review still per scene
