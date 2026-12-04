@@ -1,0 +1,11 @@
+[
+ {"type":"column","title":"India's ERP market more than doubles","subtitle":"India ERP market size, US$ billion, 2025 to 2031 (forecast)","unit":"",
+  "data":[["2025",1.07],["2026",1.24],["2031 (f)",2.62]],"highlight":"2031 (f)",
+  "source":"Source: Mordor Intelligence, India ERP Market report, 2026"},
+ {"type":"bar","title":"Most ERP projects fall short","subtitle":"ERP risk benchmarks, % (different surveys and bases)","unit":"%",
+  "data":[["Strategy not aligned to business",73],["Miss original goals",70],["Over budget",30],["Fail catastrophically",25]],"highlight":"Miss original goals",
+  "source":"Sources: Gartner via The Register, 2025; Panorama 2026 ERP Report via TechTarget"},
+ {"type":"bar","title":"Unclear value is the top MSME barrier","subtitle":"Barriers cited by digitally hesitant Indian MSMEs, %, 2025","unit":"%",
+  "data":[["Don't see clear value",84],["Worried about data security",81],["Lack technical skills",56]],"highlight":"Don't see clear value",
+  "source":"Source: CyberMedia Research MSME study via Dataquest, June 2025"}
+]

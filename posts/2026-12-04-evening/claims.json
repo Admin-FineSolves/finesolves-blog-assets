@@ -1,0 +1,230 @@
+[
+ {
+  "value": "70%",
+  "claim": "Share of ERP initiatives that fail to fully meet original business use-case goals (Gartner's Dixie John)",
+  "source": "Gartner via The Register, Nov 2025",
+  "url": "https://www.theregister.com/2025/11/13/erp_disaster_gartner/"
+ },
+ {
+  "value": "25%",
+  "claim": "Share of ERP initiatives that fail catastrophically (Gartner)",
+  "source": "Gartner via The Register, Nov 2025",
+  "url": "https://www.theregister.com/2025/11/13/erp_disaster_gartner/"
+ },
+ {
+  "value": "73%",
+  "claim": "Tech leaders (2023 survey of 251) saying ERP strategy not strongly aligned with business strategy",
+  "source": "Gartner via The Register, Nov 2025",
+  "url": "https://www.theregister.com/2025/11/13/erp_disaster_gartner/"
+ },
+ {
+  "value": "19 million",
+  "claim": "Birmingham City Council ERP cost originally about £19 million",
+  "source": "The Register, Nov 2025",
+  "url": "https://www.theregister.com/2025/11/13/erp_disaster_gartner/"
+ },
+ {
+  "value": "170 million",
+  "claim": "Birmingham City Council ERP cost rose to £170 million",
+  "source": "The Register, Nov 2025",
+  "url": "https://www.theregister.com/2025/11/13/erp_disaster_gartner/"
+ },
+ {
+  "value": "30%",
+  "claim": "Panorama 2026 ERP Report respondents whose ERP projects were over budget",
+  "source": "Panorama Consulting 2026 ERP Report via TechTarget",
+  "url": "https://www.techtarget.com/enterprise-software/feature/Explaining-the-hidden-costs-of-ERP-implementations"
+ },
+ {
+  "value": "$92.6 billion",
+  "claim": "Global ERP software market 2025 (Fortune Business Insights)",
+  "source": "TechTarget, Sep 2026",
+  "url": "https://www.techtarget.com/enterprise-software/feature/Explaining-the-hidden-costs-of-ERP-implementations"
+ },
+ {
+  "value": "$281.6 billion",
+  "claim": "Global ERP software market forecast by 2034 (Fortune Business Insights)",
+  "source": "TechTarget, Sep 2026",
+  "url": "https://www.techtarget.com/enterprise-software/feature/Explaining-the-hidden-costs-of-ERP-implementations"
+ },
+ {
+  "value": "13%",
+  "claim": "CAGR of global ERP market to 2034 (Fortune Business Insights)",
+  "source": "TechTarget, Sep 2026",
+  "url": "https://www.techtarget.com/enterprise-software/feature/Explaining-the-hidden-costs-of-ERP-implementations"
+ },
+ {
+  "value": "$150,000",
+  "claim": "Low end of SMB ERP implementation cost estimate (Acumatica)",
+  "source": "TechTarget, Sep 2026",
+  "url": "https://www.techtarget.com/enterprise-software/feature/Explaining-the-hidden-costs-of-ERP-implementations"
+ },
+ {
+  "value": "$750,000",
+  "claim": "High end of SMB ERP implementation cost estimate (Acumatica)",
+  "source": "TechTarget, Sep 2026",
+  "url": "https://www.techtarget.com/enterprise-software/feature/Explaining-the-hidden-costs-of-ERP-implementations"
+ },
+ {
+  "value": "55.3%",
+  "claim": "Organisations reporting significant deployment of business intelligence, highest digital initiative",
+  "source": "Panorama Consulting 2026 ERP Report press release",
+  "url": "https://www.panorama-consulting.com/panorama-consulting-group-releases-latest-study-of-erp-implementation-outcomes-across-the-globe/"
+ },
+ {
+  "value": "$1.07 billion",
+  "claim": "India ERP market size 2025",
+  "source": "Mordor Intelligence",
+  "url": "https://www.mordorintelligence.com/industry-reports/india-enterprise-resource-planning-market"
+ },
+ {
+  "value": "$1.24 billion",
+  "claim": "India ERP market size 2026",
+  "source": "Mordor Intelligence",
+  "url": "https://www.mordorintelligence.com/industry-reports/india-enterprise-resource-planning-market"
+ },
+ {
+  "value": "$2.62 billion",
+  "claim": "India ERP market forecast 2031",
+  "source": "Mordor Intelligence",
+  "url": "https://www.mordorintelligence.com/industry-reports/india-enterprise-resource-planning-market"
+ },
+ {
+  "value": "16.08%",
+  "claim": "India ERP market CAGR 2026-2031",
+  "source": "Mordor Intelligence",
+  "url": "https://www.mordorintelligence.com/industry-reports/india-enterprise-resource-planning-market"
+ },
+ {
+  "value": "71.48%",
+  "claim": "Cloud share of new ERP licences in India 2025",
+  "source": "Mordor Intelligence",
+  "url": "https://www.mordorintelligence.com/industry-reports/india-enterprise-resource-planning-market"
+ },
+ {
+  "value": "17.41%",
+  "claim": "Cloud ERP CAGR through 2031 in India",
+  "source": "Mordor Intelligence",
+  "url": "https://www.mordorintelligence.com/industry-reports/india-enterprise-resource-planning-market"
+ },
+ {
+  "value": "19.2%",
+  "claim": "SME ERP CAGR 2026-2031 in India",
+  "source": "Mordor Intelligence",
+  "url": "https://www.mordorintelligence.com/industry-reports/india-enterprise-resource-planning-market"
+ },
+ {
+  "value": "17.83%",
+  "claim": "Large enterprise ERP CAGR 2026-2031 in India",
+  "source": "Mordor Intelligence",
+  "url": "https://www.mordorintelligence.com/industry-reports/india-enterprise-resource-planning-market"
+ },
+ {
+  "value": "21.89%",
+  "claim": "Large enterprises' share of ERP seats in India, 2025",
+  "source": "Mordor Intelligence",
+  "url": "https://www.mordorintelligence.com/industry-reports/india-enterprise-resource-planning-market"
+ },
+ {
+  "value": "31.23%",
+  "claim": "Manufacturing vertical share of India ERP market 2025",
+  "source": "Mordor Intelligence",
+  "url": "https://www.mordorintelligence.com/industry-reports/india-enterprise-resource-planning-market"
+ },
+ {
+  "value": "17.89%",
+  "claim": "Manufacturing vertical ERP CAGR",
+  "source": "Mordor Intelligence",
+  "url": "https://www.mordorintelligence.com/industry-reports/india-enterprise-resource-planning-market"
+ },
+ {
+  "value": "29.45%",
+  "claim": "Finance and accounting module share 2025",
+  "source": "Mordor Intelligence",
+  "url": "https://www.mordorintelligence.com/industry-reports/india-enterprise-resource-planning-market"
+ },
+ {
+  "value": "18.08%",
+  "claim": "Finance and accounting module CAGR",
+  "source": "Mordor Intelligence",
+  "url": "https://www.mordorintelligence.com/industry-reports/india-enterprise-resource-planning-market"
+ },
+ {
+  "value": "53.77%",
+  "claim": "Cloud-native suites share 2025",
+  "source": "Mordor Intelligence",
+  "url": "https://www.mordorintelligence.com/industry-reports/india-enterprise-resource-planning-market"
+ },
+ {
+  "value": "29%",
+  "claim": "Tech-savvy MSMEs using accounting software",
+  "source": "PayNearby MSME Digital Index 2024 via BW",
+  "url": "https://businessworld.in/article/about-36-msmes-struggle-with-tech-adoption-18-cite-high-costs-report-524353"
+ },
+ {
+  "value": "17%",
+  "claim": "MSMEs using POS software",
+  "source": "PayNearby MSME Digital Index 2024 via BW",
+  "url": "https://businessworld.in/article/about-36-msmes-struggle-with-tech-adoption-18-cite-high-costs-report-524353"
+ },
+ {
+  "value": "14%",
+  "claim": "MSMEs using CRM software",
+  "source": "PayNearby MSME Digital Index 2024 via BW",
+  "url": "https://businessworld.in/article/about-36-msmes-struggle-with-tech-adoption-18-cite-high-costs-report-524353"
+ },
+ {
+  "value": "6%",
+  "claim": "MSMEs still relying on manual methods",
+  "source": "PayNearby MSME Digital Index 2024 via BW",
+  "url": "https://businessworld.in/article/about-36-msmes-struggle-with-tech-adoption-18-cite-high-costs-report-524353"
+ },
+ {
+  "value": "36%",
+  "claim": "MSME owners citing resistance to adopting new technology",
+  "source": "PayNearby MSME Digital Index 2024 via BW",
+  "url": "https://businessworld.in/article/about-36-msmes-struggle-with-tech-adoption-18-cite-high-costs-report-524353"
+ },
+ {
+  "value": "18%",
+  "claim": "MSME owners struggling with high implementation costs",
+  "source": "PayNearby MSME Digital Index 2024 via BW",
+  "url": "https://businessworld.in/article/about-36-msmes-struggle-with-tech-adoption-18-cite-high-costs-report-524353"
+ },
+ {
+  "value": "67%",
+  "claim": "Indian MSMEs digitally equipped",
+  "source": "CMR study via Dataquest, Jun 2025",
+  "url": "https://www.dqindia.com/news/67-of-indian-msmes-demonstrate-digital-readiness-cmr-study-9402460"
+ },
+ {
+  "value": "43%",
+  "claim": "MSMEs reporting proficiency in essential tools like ERP and cloud",
+  "source": "CMR study via Dataquest, Jun 2025",
+  "url": "https://www.dqindia.com/news/67-of-indian-msmes-demonstrate-digital-readiness-cmr-study-9402460"
+ },
+ {
+  "value": "23%",
+  "claim": "MSMEs adopting AI and analytics",
+  "source": "CMR study via Dataquest, Jun 2025",
+  "url": "https://www.dqindia.com/news/67-of-indian-msmes-demonstrate-digital-readiness-cmr-study-9402460"
+ },
+ {
+  "value": "84%",
+  "claim": "Digitally hesitant MSMEs that don't clearly see value of digital tools",
+  "source": "CMR study via Dataquest, Jun 2025",
+  "url": "https://www.dqindia.com/news/67-of-indian-msmes-demonstrate-digital-readiness-cmr-study-9402460"
+ },
+ {
+  "value": "81%",
+  "claim": "Digitally hesitant MSMEs worried about data security",
+  "source": "CMR study via Dataquest, Jun 2025",
+  "url": "https://www.dqindia.com/news/67-of-indian-msmes-demonstrate-digital-readiness-cmr-study-9402460"
+ },
+ {
+  "value": "56%",
+  "claim": "Digitally hesitant MSMEs lacking technical skills",
+  "source": "CMR study via Dataquest, Jun 2025",
+  "url": "https://www.dqindia.com/news/67-of-indian-msmes-demonstrate-digital-readiness-cmr-study-9402460"
+ }
+]
