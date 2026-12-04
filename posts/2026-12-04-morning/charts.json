@@ -1,0 +1,104 @@
+[
+ {
+  "type": "bar",
+  "title": "Refunds and imports outgrew domestic GST",
+  "subtitle": "Year-on-year growth by GST component, November 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Domestic refunds",
+    206.7
+   ],
+   [
+    "Total refunds",
+    113.6
+   ],
+   [
+    "Net import revenue",
+    44.1
+   ],
+   [
+    "Import GST (gross)",
+    40.7
+   ],
+   [
+    "Gross GST",
+    27.2
+   ],
+   [
+    "Domestic GST (gross)",
+    22.2
+   ],
+   [
+    "Net GST",
+    16.8
+   ],
+   [
+    "Net domestic revenue",
+    8.2
+   ]
+  ],
+  "highlight": "Gross GST",
+  "source": "Source: GSTN data via Moneylife and Indian Masterminds, 1 Dec 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Gujarat leads big-state GST growth",
+  "subtitle": "Domestic GST growth in November 2026, selected states",
+  "unit": "%",
+  "data": [
+   [
+    "Gujarat",
+    38
+   ],
+   [
+    "Madhya Pradesh",
+    34
+   ],
+   [
+    "Uttar Pradesh",
+    31
+   ],
+   [
+    "Haryana",
+    28
+   ],
+   [
+    "Karnataka",
+    25
+   ],
+   [
+    "Maharashtra",
+    16
+   ],
+   [
+    "Tamil Nadu",
+    10
+   ]
+  ],
+  "highlight": "Gujarat",
+  "source": "Source: GSTN state-wise data via Indian Masterminds, 1 Dec 2026"
+ },
+ {
+  "type": "column",
+  "title": "E-way bills hit a record in October",
+  "subtitle": "E-way bills generated per month, million",
+  "unit": "M",
+  "data": [
+   [
+    "Oct 2025",
+    126.86
+   ],
+   [
+    "Sep 2026",
+    141.53
+   ],
+   [
+    "Oct 2026",
+    156.21
+   ]
+  ],
+  "highlight": "Oct 2026",
+  "source": "Source: GSTN data via IBEF, 9 Nov 2026"
+ }
+]
