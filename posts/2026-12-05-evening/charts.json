@@ -1,0 +1,78 @@
+[
+ {
+  "type": "column",
+  "title": "IDP market set to more than double",
+  "subtitle": "Global intelligent document processing market, US$ billion, 2025 to 2031 (forecast)",
+  "unit": "",
+  "data": [
+   [
+    "2025",
+    2.69
+   ],
+   [
+    "2026",
+    3.17
+   ],
+   [
+    "2031 (f)",
+    7.18
+   ]
+  ],
+  "highlight": "2031 (f)",
+  "source": "Source: Mordor Intelligence, Intelligent Document Processing Market report, 2026"
+ },
+ {
+  "type": "column",
+  "title": "Image input beats text parsing",
+  "subtitle": "Gemini 2.5 Pro accuracy, %, 2025",
+  "unit": "%",
+  "series": [
+   "Native image input",
+   "Text parsing first"
+  ],
+  "data": [
+   [
+    "Clean invoices",
+    96.5,
+    85.14
+   ],
+   [
+    "Scanned invoices",
+    92.71,
+    63.94
+   ],
+   [
+    "Scanned receipts",
+    87.46,
+    46.54
+   ]
+  ],
+  "source": "Source: Berghaus et al., arXiv 2509.04469, 2025"
+ },
+ {
+  "type": "bar",
+  "title": "Paper persists; full automation is rare",
+  "subtitle": "Share of organisations, %, enterprise survey of 1,300+ leaders, 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Still print-sign-scan some documents",
+    96
+   ],
+   [
+    "Use six or more document tools",
+    72
+   ],
+   [
+    "Have enforced AI policy for documents",
+    43
+   ],
+   [
+    "Fully automated document workflows",
+    12
+   ]
+  ],
+  "highlight": "Fully automated document workflows",
+  "source": "Source: Nitro, State of AI in Document Workflows 2026, via ISE Magazine"
+ }
+]
