@@ -1,0 +1,11 @@
+[
+ {"type":"column","title":"Inflation broke 6% in October","subtitle":"India CPI inflation measures, September vs October 2026","unit":"%","series":["Sep 2026","Oct 2026"],
+  "data":[["Headline CPI",5.5,6.1],["Core",4.3,4.5],["Core ex precious metals",3.2,3.8]],
+  "source":"Source: RBI/MoSPI data via Business Standard, 4 Dec 2026"},
+ {"type":"column","title":"Inflation near 6%, growth above 7%","subtitle":"RBI projections by quarter, December 2026 policy","unit":"%","series":["CPI inflation","Real GDP growth"],
+  "data":[["Q3 FY27",6.3,7.5],["Q4 FY27",6.1,7.1],["Q1 FY28",5.8,7.2],["Q2 FY28",5.3,7.3]],
+  "source":"Source: RBI MPC resolution via Business Standard, 4 Dec 2026"},
+ {"type":"bar","title":"₹50,000 more a year per ₹1 crore","subtitle":"Extra annual interest from a 50 bps hike, ₹ lakh, by average borrowing","unit":" lakh",
+  "data":[["₹50 lakh debt",0.25],["₹1 crore debt",0.5],["₹5 crore debt",2.5],["₹10 crore debt",5],["₹50 crore debt",25],["₹100 crore debt",50]],
+  "highlight":"₹1 crore debt","source":"Source: TaxGuru, 4 Dec 2026 (illustrative, full transmission)"}
+]
