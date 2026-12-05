@@ -1,0 +1,190 @@
+{
+ "version": 2,
+ "id": "2026-12-05",
+ "brand": "finehr",
+ "music": "pulse",
+ "scenes": [
+  {
+   "type": "phone",
+   "bg": "navy",
+   "mode": "chat",
+   "contact": "Candidate · Sales exec",
+   "eyebrow": "HR TEAMS · HIRING",
+   "headline": "Third call.\nStill no\ncandidate.",
+   "highlight": "no",
+   "items": [
+    {
+     "from": "me",
+     "text": "Confirming your call today?"
+    },
+    {
+     "from": "them",
+     "text": "Yes, will join"
+    },
+    {
+     "from": "me",
+     "text": "We're on the link now"
+    },
+    {
+     "from": "me",
+     "text": "Hello? Are you joining?"
+    }
+   ],
+   "vo": "HR teams. You've called the candidate three times. They said yes. Then they don't join.",
+   "dur": 3.8
+  },
+  {
+   "type": "calendar",
+   "bg": "navy",
+   "mode": "fill",
+   "label": "First round",
+   "stamp": "NO-SHOW",
+   "headline": "A week of\nfirst rounds.",
+   "highlight": "first rounds",
+   "vo": "Your week fills up with first-round calls. And some of those slots just sit empty.",
+   "dur": 3.8
+  },
+  {
+   "type": "sheet",
+   "bg": "navy",
+   "headline": "Rebook.\nRemind.\nRepeat.",
+   "highlight": "Repeat",
+   "title": "hiring_tracker_dec.xlsx",
+   "cols": [
+    "Candidate",
+    "Called",
+    "Slot",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Aarav S.",
+     "3x",
+     "Mon AM",
+     "No-show"
+    ],
+    [
+     "Diya M.",
+     "2x",
+     "Tue PM",
+     "Moved"
+    ],
+    [
+     "Kabir R.",
+     "3x",
+     "Wed AM",
+     "No-show"
+    ],
+    [
+     "Meera P.",
+     "1x",
+     "Thu PM",
+     "?"
+    ]
+   ],
+   "flags": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "note": "Reschedule again?",
+   "vo": "So you rebook. You remind. You chase again. Meanwhile, the rest of HR waits.",
+   "dur": 3.8
+  },
+  {
+   "type": "statement",
+   "bg": "teal",
+   "trans": "wipe",
+   "headline": "Let the AI\ninterviewer\ngo first.",
+   "highlight": "go first",
+   "vo": "With FineHR, the AI interviewer takes the first round.",
+   "dur": 2.6
+  },
+  {
+   "type": "app",
+   "bg": "cream",
+   "trans": "zoom",
+   "product": "FineHR",
+   "headline": "First round,\nhandled.",
+   "highlight": "handled",
+   "nav": [
+    "AI interviewer",
+    "Attendance",
+    "Leave",
+    "Payroll"
+   ],
+   "active": 0,
+   "title": "AI interviewer · Sales exec",
+   "rows": [
+    {
+     "name": "Aarav S.",
+     "sub": "Sales exec",
+     "from": "INVITED",
+     "to": "DONE"
+    },
+    {
+     "name": "Diya M.",
+     "sub": "Sales exec",
+     "from": "INVITED",
+     "to": "DONE"
+    },
+    {
+     "name": "Kabir R.",
+     "sub": "Sales exec",
+     "from": "INVITED",
+     "to": "DONE"
+    },
+    {
+     "name": "Meera P.",
+     "sub": "Sales exec",
+     "from": "INVITED",
+     "to": "DONE"
+    }
+   ],
+   "button": "Review answers",
+   "toast": "First round done",
+   "vo": "It runs the first-round interview. Your team reviews the answers after.",
+   "dur": 4.2
+  },
+  {
+   "type": "calendar",
+   "bg": "cream",
+   "mode": "clear",
+   "label": "First round",
+   "stamp": "CLEAR",
+   "headline": "Time for the\nright people.",
+   "highlight": "right people",
+   "keep": [
+    {
+     "day": 2,
+     "slot": 1,
+     "label": "Final round"
+    },
+    {
+     "day": 3,
+     "slot": 2,
+     "label": "Payroll"
+    }
+   ],
+   "vo": "Your calendar goes to the candidates worth a second conversation.",
+   "dur": 3.4
+  },
+  {
+   "type": "end",
+   "bg": "cream",
+   "trans": "zoom",
+   "line": "FineHR by Fine Solves",
+   "tag": "HRMS · AI INTERVIEWER",
+   "cta": "Book a demo",
+   "vo": "FineHR, by Fine Solves. Book a demo at finesolves dot com.",
+   "dur": 3.6
+  }
+ ],
+ "vo_speed": 1.0,
+ "vo_voice": "Sarah"
+}
