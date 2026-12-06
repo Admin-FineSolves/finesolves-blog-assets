@@ -1,0 +1,190 @@
+{
+ "version": 2,
+ "id": "2026-12-06",
+ "brand": "finesolves",
+ "music": "pulse",
+ "scenes": [
+  {
+   "type": "phone",
+   "bg": "navy",
+   "mode": "chat",
+   "contact": "Ops · all hands",
+   "eyebrow": "FOUNDERS · OPERATIONS",
+   "headline": "Ops lives in\nWhatsApp?",
+   "highlight": "WhatsApp?",
+   "items": [
+    {
+     "from": "them",
+     "text": "Riya: Did the Mehta order ship?"
+    },
+    {
+     "from": "them",
+     "text": "Arjun: Refund still pending?"
+    },
+    {
+     "from": "them",
+     "text": "Riya: Who is on this?"
+    }
+   ],
+   "vo": "Founders. Your operations run inside one WhatsApp group. And every question lands on you.",
+   "dur": 3.8
+  },
+  {
+   "type": "calendar",
+   "bg": "navy",
+   "mode": "fill",
+   "label": "Ops follow-up",
+   "stamp": "FULL",
+   "headline": "Your week:\nfollow-ups.",
+   "highlight": "follow-ups.",
+   "vo": "Your week fills with follow-ups. Did it ship? Who said yes?",
+   "dur": 3.8
+  },
+  {
+   "type": "sheet",
+   "bg": "navy",
+   "headline": "The product\nwaits.",
+   "highlight": "waits.",
+   "title": "ops_tracker_v4_FINAL.xlsx",
+   "cols": [
+    "Request",
+    "Owner",
+    "Status",
+    "Updated"
+   ],
+   "rows": [
+    [
+     "Mehta order",
+     "?",
+     "Shipped?",
+     "Last week"
+    ],
+    [
+     "Refund, Kapoor",
+     "Arjun?",
+     "Pending",
+     "?"
+    ],
+    [
+     "New vendor",
+     "?",
+     "Approved?",
+     "Last week"
+    ],
+    [
+     "Invoice, Shah",
+     "Riya",
+     "?",
+     "?"
+    ]
+   ],
+   "flags": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "note": "Scroll up the group?",
+   "vo": "The tracker is days behind. So you scroll the group. And the product waits.",
+   "dur": 3.8
+  },
+  {
+   "type": "statement",
+   "bg": "teal",
+   "trans": "wipe",
+   "headline": "Give ops its\nown tool.",
+   "highlight": "own tool.",
+   "sub": "Built for how your team works.",
+   "vo": "What if operations had its own simple tool? Built around how your team works.",
+   "dur": 3.0
+  },
+  {
+   "type": "app",
+   "bg": "cream",
+   "trans": "zoom",
+   "product": "Your ops tool",
+   "headline": "Every request,\nan owner.",
+   "highlight": "an owner.",
+   "nav": [
+    "Requests",
+    "Orders",
+    "Refunds",
+    "Team"
+   ],
+   "active": 0,
+   "title": "Requests · Today",
+   "rows": [
+    {
+     "name": "Mehta order",
+     "sub": "Dispatch",
+     "from": "NO OWNER",
+     "to": "SHIPPED"
+    },
+    {
+     "name": "Refund, Kapoor",
+     "sub": "Support",
+     "from": "PENDING",
+     "to": "DONE"
+    },
+    {
+     "name": "New vendor",
+     "sub": "Purchase",
+     "from": "WAITING",
+     "to": "APPROVED"
+    },
+    {
+     "name": "Invoice, Shah",
+     "sub": "Accounts",
+     "from": "NO OWNER",
+     "to": "SENT"
+    }
+   ],
+   "button": "Assign owner",
+   "toast": "Owner notified",
+   "vo": "Fine Solves builds it. Every request gets an owner and a status. Nothing gets lost in a chat.",
+   "dur": 5.0
+  },
+  {
+   "type": "calendar",
+   "bg": "cream",
+   "mode": "clear",
+   "label": "Ops follow-up",
+   "keep": [
+    {
+     "day": 1,
+     "slot": 1,
+     "label": "Sprint"
+    },
+    {
+     "day": 3,
+     "slot": 2,
+     "label": "User calls"
+    }
+   ],
+   "headline": "Back to the\nproduct.",
+   "highlight": "product.",
+   "vo": "The group goes quiet. And your week goes back to the product.",
+   "dur": 3.6
+  },
+  {
+   "type": "end",
+   "bg": "cream",
+   "trans": "zoom",
+   "line": "Custom products,\nlive in weeks.",
+   "tag": "CUSTOM PRODUCTS · AI",
+   "cta": "Talk to us",
+   "vo": "Fine Solves. Talk to us at finesolves dot com.",
+   "dur": 3.6
+  }
+ ],
+ "vo_speed": 1.0,
+ "vo_voice": "Sarah"
+}
