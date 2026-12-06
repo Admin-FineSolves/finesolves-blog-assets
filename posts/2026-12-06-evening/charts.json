@@ -1,0 +1,77 @@
+[
+ {
+  "type": "bar",
+  "title": "Computer vision cuts scrap, defects",
+  "subtitle": "Reported reductions at Lighthouse factories, %, 2024",
+  "unit": "%",
+  "data": [
+   [
+    "VitrA Karo: kiln scrap rate",
+    68
+   ],
+   [
+    "Agilent: defect rate",
+    49
+   ],
+   [
+    "ACG Capsules: time to repair",
+    40
+   ],
+   [
+    "Newest cohort: AI rollout time",
+    25
+   ]
+  ],
+  "highlight": "Agilent: defect rate",
+  "source": "Source: McKinsey, How manufacturing's Lighthouses are capturing the full value of AI, 2024"
+ },
+ {
+  "type": "column",
+  "title": "India's machine vision market grows",
+  "subtitle": "India machine vision market, US$ million, 2020 to 2034 (forecast)",
+  "unit": "",
+  "data": [
+   [
+    "2020",
+    474.0
+   ],
+   [
+    "2025",
+    626.5
+   ],
+   [
+    "2030 (f)",
+    828.2
+   ],
+   [
+    "2034 (f)",
+    1051.0
+   ]
+  ],
+  "highlight": "2025",
+  "source": "Source: IMARC Group, India Machine Vision Market report"
+ },
+ {
+  "type": "column",
+  "title": "India ahead on AI intent and data use",
+  "subtitle": "Share of manufacturers, %, India vs global, 2025",
+  "unit": "%",
+  "series": [
+   "India",
+   "Global"
+  ],
+  "data": [
+   [
+    "Investing or planning AI/ML",
+    99,
+    95
+   ],
+   [
+    "Share of collected data used",
+    53,
+    44
+   ]
+  ],
+  "source": "Source: Rockwell Automation, 2025 State of Smart Manufacturing Report"
+ }
+]

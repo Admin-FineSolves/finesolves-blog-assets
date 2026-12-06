@@ -1,0 +1,158 @@
+[
+ {
+  "value": "99%",
+  "claim": "Indian manufacturers that have invested in AI/ML or plan to within five years",
+  "source": "Rockwell Automation 2025 State of Smart Manufacturing Report, via Mobility Outlook",
+  "url": "https://www.mobilityoutlook.com/news/rockwells-2025-smart-mfrg-report-reveals-india-leading-in-ai-adoption-data-use-sustainability/"
+ },
+ {
+  "value": "95%",
+  "claim": "Global manufacturers with planned or ongoing AI/ML investments",
+  "source": "Rockwell Automation 2025 State of Smart Manufacturing Report, via Mobility Outlook",
+  "url": "https://www.mobilityoutlook.com/news/rockwells-2025-smart-mfrg-report-reveals-india-leading-in-ai-adoption-data-use-sustainability/"
+ },
+ {
+  "value": "53%",
+  "claim": "Share of collected data that Indian manufacturers use",
+  "source": "Rockwell Automation 2025 State of Smart Manufacturing Report, via Mobility Outlook",
+  "url": "https://www.mobilityoutlook.com/news/rockwells-2025-smart-mfrg-report-reveals-india-leading-in-ai-adoption-data-use-sustainability/"
+ },
+ {
+  "value": "44%",
+  "claim": "Global benchmark share of collected data used",
+  "source": "Rockwell Automation 2025 State of Smart Manufacturing Report, via Mobility Outlook",
+  "url": "https://www.mobilityoutlook.com/news/rockwells-2025-smart-mfrg-report-reveals-india-leading-in-ai-adoption-data-use-sustainability/"
+ },
+ {
+  "value": "49%",
+  "claim": "Agilent defect-rate reduction using computer vision in under four months",
+  "source": "McKinsey, How manufacturing's Lighthouses are capturing the full value of AI, 2024",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/how-manufacturings-lighthouses-are-capturing-the-full-value-of-ai"
+ },
+ {
+  "value": "68%",
+  "claim": "VitrA Karo scrap-rate reduction after deploying computer vision in its kiln",
+  "source": "McKinsey, How manufacturing's Lighthouses are capturing the full value of AI, 2024",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/how-manufacturings-lighthouses-are-capturing-the-full-value-of-ai"
+ },
+ {
+  "value": "40%",
+  "claim": "ACG Capsules reduction in mean time to repair with a gen AI assistant",
+  "source": "McKinsey, How manufacturing's Lighthouses are capturing the full value of AI, 2024",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/how-manufacturings-lighthouses-are-capturing-the-full-value-of-ai"
+ },
+ {
+  "value": "60%",
+  "claim": "Nearly 60% of top use cases in the 21 newest Lighthouses rely on AI",
+  "source": "McKinsey, How manufacturing's Lighthouses are capturing the full value of AI, 2024",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/how-manufacturings-lighthouses-are-capturing-the-full-value-of-ai"
+ },
+ {
+  "value": "20%",
+  "claim": "Under 20% of top use cases in the first three Lighthouse waves relied on AI; also upper bound of ASQ 15%–20% of sales",
+  "source": "McKinsey, How manufacturing's Lighthouses are capturing the full value of AI, 2024",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/how-manufacturings-lighthouses-are-capturing-the-full-value-of-ai"
+ },
+ {
+  "value": "25%",
+  "claim": "Time to implement new AI use cases fell nearly 25% vs earlier cohorts",
+  "source": "McKinsey, How manufacturing's Lighthouses are capturing the full value of AI, 2024",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/how-manufacturings-lighthouses-are-capturing-the-full-value-of-ai"
+ },
+ {
+  "value": "20–30%",
+  "claim": "Typical error rate in human visual inspection tasks (Drury & Fox)",
+  "source": "Sandia National Laboratories, The Role of Visual Inspection in the 21st Century (SAND2017-6457C)",
+  "url": "https://www.osti.gov/servlets/purl/1476816"
+ },
+ {
+  "value": "30%",
+  "claim": "Upper bound of typical human visual inspection error rate; also EY MSME share of GDP",
+  "source": "Sandia National Laboratories, The Role of Visual Inspection in the 21st Century (SAND2017-6457C)",
+  "url": "https://www.osti.gov/servlets/purl/1476816"
+ },
+ {
+  "value": "50%",
+  "claim": "Detection rate around 50% for penetrant testing inspections",
+  "source": "Sandia National Laboratories, The Role of Visual Inspection in the 21st Century (SAND2017-6457C)",
+  "url": "https://www.osti.gov/servlets/purl/1476816"
+ },
+ {
+  "value": "$626.5 million",
+  "claim": "India machine vision market size, 2025",
+  "source": "IMARC Group, India Machine Vision Market report",
+  "url": "https://www.imarcgroup.com/india-machine-vision-market"
+ },
+ {
+  "value": "$1,051.0 million",
+  "claim": "India machine vision market forecast, 2034",
+  "source": "IMARC Group, India Machine Vision Market report",
+  "url": "https://www.imarcgroup.com/india-machine-vision-market"
+ },
+ {
+  "value": "5.74%",
+  "claim": "India machine vision market CAGR 2026-2034",
+  "source": "IMARC Group, India Machine Vision Market report",
+  "url": "https://www.imarcgroup.com/india-machine-vision-market"
+ },
+ {
+  "value": "$474.0 million",
+  "claim": "India machine vision market size, 2020",
+  "source": "IMARC Group, India Machine Vision Market report",
+  "url": "https://www.imarcgroup.com/india-machine-vision-market"
+ },
+ {
+  "value": "$828.2 million",
+  "claim": "India machine vision market projection, 2030",
+  "source": "IMARC Group, India Machine Vision Market report",
+  "url": "https://www.imarcgroup.com/india-machine-vision-market"
+ },
+ {
+  "value": "$33.07 billion",
+  "claim": "Global AI inspection market size, 2025",
+  "source": "MarketsandMarkets, AI Inspection Market press release, 2026",
+  "url": "https://www.marketsandmarkets.com/PressReleases/ai-inspection.asp"
+ },
+ {
+  "value": "$102.42 billion",
+  "claim": "Global AI inspection market forecast, 2032",
+  "source": "MarketsandMarkets, AI Inspection Market press release, 2026",
+  "url": "https://www.marketsandmarkets.com/PressReleases/ai-inspection.asp"
+ },
+ {
+  "value": "17.5%",
+  "claim": "Global AI inspection market CAGR 2025-2032",
+  "source": "MarketsandMarkets, AI Inspection Market press release, 2026",
+  "url": "https://www.marketsandmarkets.com/PressReleases/ai-inspection.asp"
+ },
+ {
+  "value": "76%",
+  "claim": "Industrial manufacturing tech leaders citing unreliable data as a top AI risk",
+  "source": "KPMG Global Tech Report 2026: Industrial Manufacturing",
+  "url": "https://kpmg.com/in/en/insights/2026/06/kpmg-global-tech-report-2026-industrial-manufacturing.html"
+ },
+ {
+  "value": "83%",
+  "claim": "Industrial manufacturing tech leaders who believe they are building strong AI data foundations",
+  "source": "KPMG Global Tech Report 2026: Industrial Manufacturing",
+  "url": "https://kpmg.com/in/en/insights/2026/06/kpmg-global-tech-report-2026-industrial-manufacturing.html"
+ },
+ {
+  "value": "15%",
+  "claim": "Lower bound of ASQ historical rule of thumb: quality costs 15% to 20% of sales",
+  "source": "Reliability magazine, The Real Cost of Poor Quality (citing ASQ and ASQE 2025)",
+  "url": "https://reliamag.com/topics/articles/cost-of-poor-quality-scrap-rework-returns"
+ },
+ {
+  "value": "31%",
+  "claim": "Respondents who feel they fully understand cost-of-quality impact on financial performance (ASQE 2025)",
+  "source": "Reliability magazine, The Real Cost of Poor Quality (citing ASQ and ASQE 2025)",
+  "url": "https://reliamag.com/topics/articles/cost-of-poor-quality-scrap-rework-returns"
+ },
+ {
+  "value": "45%",
+  "claim": "MSMEs contribute over 45% of India's manufacturing output",
+  "source": "EY India, How AI is transforming India's manufacturing and MSME sectors, 2026",
+  "url": "https://www.ey.com/en_in/insights/ai/how-ai-is-transforming-india-s-manufacturing-and-msme-sectors"
+ }
+]
