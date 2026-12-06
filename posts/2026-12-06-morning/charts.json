@@ -1,0 +1,11 @@
+[
+ {"type":"column","title":"Services PMI rose to a five-month high","subtitle":"HSBC India PMI indices, October vs November 2026 (above 50 = growth)","unit":"","series":["Oct 2026","Nov 2026"],
+  "data":[["Services",55.8,56.0],["Composite",56.2,56.6],["Manufacturing",54.7,55.7]],
+  "source":"Source: HSBC India PMI by S&P Global, via KNN India and IBEF, Dec 2026"},
+ {"type":"bar","title":"Finance and IT services grow fastest","subtitle":"Real GVA growth by segment, Q2 FY27 (Jul–Sep 2026), %","unit":"%",
+  "data":[["Finance, real estate, IT & prof.",11.8],["Manufacturing",9.3],["All services (tertiary)",8.8],["Trade, hotels, transport",6.9],["Public admin & other",4.5]],
+  "highlight":"Finance, real estate, IT & prof.","source":"Source: MoSPI, Press Note on GDP Estimates for Q2 2026-27, 30 Nov 2026"},
+ {"type":"bar","title":"AI/ML hiring outpaces IT services","subtitle":"Year-on-year growth in job postings by segment, October 2026, %","unit":"%",
+  "data":[["AI/ML roles",32],["Global Capability Centres",18],["BPO/ITES",17],["Banking & financial services",16],["All white-collar",14],["IT/software services",5]],
+  "highlight":"AI/ML roles","source":"Source: Naukri JobSpeak, October 2026"}
+]
