@@ -1,0 +1,190 @@
+{
+ "version": 2,
+ "id": "2026-12-07",
+ "brand": "finehr",
+ "music": "pulse",
+ "scenes": [
+  {
+   "type": "phone",
+   "bg": "navy",
+   "mode": "notifs",
+   "clock": "19:42",
+   "eyebrow": "PLANT OWNERS · HIRING",
+   "headline": "New shift.\nWho screens?",
+   "highlight": "screens",
+   "items": [
+    {
+     "app": "Jobs",
+     "title": "New applicant",
+     "body": "Shift supervisor · Night"
+    },
+    {
+     "app": "Phone",
+     "title": "Missed call",
+     "body": "Candidate · Supervisor role"
+    },
+    {
+     "app": "Jobs",
+     "title": "New applicant",
+     "body": "Line supervisor · Night"
+    },
+    {
+     "app": "Phone",
+     "title": "Missed call",
+     "body": "Candidate · Call back?"
+    }
+   ],
+   "vo": "Plant owners. You're adding a night shift. And the applications keep coming in.",
+   "dur": 3.8
+  },
+  {
+   "type": "calls",
+   "bg": "navy",
+   "headline": "Same call.\nEvery evening.",
+   "highlight": "Every evening",
+   "question": "What are the shift timings?",
+   "names": [
+    "Ramesh K.",
+    "Sunil P.",
+    "Imran S.",
+    "Vikas T."
+   ],
+   "vo": "So every evening goes to first-round calls. And every candidate asks the same questions.",
+   "dur": 3.8
+  },
+  {
+   "type": "sheet",
+   "bg": "navy",
+   "headline": "The floor\nwaits.",
+   "highlight": "waits",
+   "title": "night_shift_hiring.xlsx",
+   "cols": [
+    "Candidate",
+    "Called",
+    "Round 1",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Ramesh K.",
+     "Yes",
+     "Done",
+     "Maybe"
+    ],
+    [
+     "Sunil P.",
+     "2x",
+     "Pending",
+     "?"
+    ],
+    [
+     "Imran S.",
+     "No",
+     "Pending",
+     "?"
+    ],
+    [
+     "Vikas T.",
+     "Yes",
+     "Done",
+     "Maybe"
+    ]
+   ],
+   "flags": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "note": "Night shift starts when?",
+   "vo": "Meanwhile, the floor runs without you. And the night shift still has no supervisor.",
+   "dur": 3.8
+  },
+  {
+   "type": "statement",
+   "bg": "teal",
+   "trans": "wipe",
+   "headline": "Round one\ngoes to\nthe AI.",
+   "highlight": "the AI",
+   "vo": "With FineHR, the AI interviewer takes the first round.",
+   "dur": 2.6
+  },
+  {
+   "type": "app",
+   "bg": "cream",
+   "trans": "zoom",
+   "product": "FineHR",
+   "headline": "Round one,\nhandled.",
+   "highlight": "handled",
+   "nav": [
+    "AI interviewer",
+    "Attendance",
+    "Leave",
+    "Payroll"
+   ],
+   "active": 0,
+   "title": "AI interviewer · Supervisor",
+   "rows": [
+    {
+     "name": "Ramesh K.",
+     "sub": "Night supervisor",
+     "from": "INVITED",
+     "to": "DONE"
+    },
+    {
+     "name": "Sunil P.",
+     "sub": "Night supervisor",
+     "from": "INVITED",
+     "to": "DONE"
+    },
+    {
+     "name": "Imran S.",
+     "sub": "Line supervisor",
+     "from": "INVITED",
+     "to": "DONE"
+    },
+    {
+     "name": "Vikas T.",
+     "sub": "Line supervisor",
+     "from": "INVITED",
+     "to": "DONE"
+    }
+   ],
+   "button": "Review answers",
+   "toast": "First round done",
+   "vo": "Candidates take the first-round interview. You review their answers when you're ready.",
+   "dur": 4.2
+  },
+  {
+   "type": "modules",
+   "bg": "cream",
+   "headline": "Then one\nsystem for HR.",
+   "highlight": "one",
+   "title": "FineHR",
+   "modules": [
+    "AI interviewer",
+    "Attendance",
+    "Leave",
+    "Payroll"
+   ],
+   "vo": "And once they join, their attendance, leave and payroll sit in one system.",
+   "dur": 3.4
+  },
+  {
+   "type": "end",
+   "bg": "cream",
+   "trans": "zoom",
+   "line": "FineHR by Fine Solves",
+   "tag": "HRMS · AI INTERVIEWER",
+   "cta": "Book a demo",
+   "vo": "FineHR, by Fine Solves. Book a demo at finesolves dot com.",
+   "dur": 3.6
+  }
+ ],
+ "vo_speed": 1.0,
+ "vo_voice": "Sarah"
+}
