@@ -1,0 +1,92 @@
+[
+ {
+  "type": "bar",
+  "title": "Tata and Mahindra drive the EV doubling",
+  "subtitle": "Electric car registrations by carmaker, November 2025 vs November 2026",
+  "unit": "",
+  "series": [
+   "Nov 2025",
+   "Nov 2026"
+  ],
+  "data": [
+   [
+    "Tata Motors",
+    7209,
+    13611
+   ],
+   [
+    "Mahindra",
+    3576,
+    7717
+   ],
+   [
+    "JSW MG",
+    4403,
+    5643
+   ],
+   [
+    "Kia",
+    531,
+    2116
+   ],
+   [
+    "VinFast",
+    329,
+    1701
+   ]
+  ],
+  "source": "Source: VAHAN data via Autocar Professional and Autocar India, Dec 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Cars lag three-wheelers on EV share",
+  "subtitle": "EV share of retail sales by segment, India, August 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Three-wheelers",
+    65.3
+   ],
+   [
+    "Two-wheelers",
+    10.7
+   ],
+   [
+    "Passenger vehicles",
+    7.6
+   ],
+   [
+    "Commercial vehicles",
+    5.18
+   ]
+  ],
+  "highlight": "Passenger vehicles",
+  "source": "Source: FADA data via The Hans India, Sep 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Commercial and passenger EVs grew fastest in FY26",
+  "subtitle": "EV retail growth by segment, India, FY26 vs FY25",
+  "unit": "%",
+  "data": [
+   [
+    "Commercial vehicles",
+    120.57
+   ],
+   [
+    "Passenger vehicles",
+    83.63
+   ],
+   [
+    "Two-wheelers",
+    21.81
+   ],
+   [
+    "Three-wheelers",
+    18.97
+   ]
+  ],
+  "highlight": "Passenger vehicles",
+  "source": "Source: FADA data via The Pioneer, Apr 2026"
+ }
+]
