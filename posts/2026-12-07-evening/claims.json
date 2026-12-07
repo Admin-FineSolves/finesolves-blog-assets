@@ -1,0 +1,314 @@
+[
+ {
+  "value": "₹25.5 crore",
+  "claim": "Average cost of a data breach in India in 2026",
+  "source": "IBM Cost of a Data Breach Report 2026 — India (press release)",
+  "url": "https://in.newsroom.ibm.com/India-Records-its-Highest-Average-Cost-of-a-Data-Breach-2026"
+ },
+ {
+  "value": "15.9%",
+  "claim": "Year-on-year rise in India's average breach cost",
+  "source": "IBM Cost of a Data Breach Report 2026 — India (press release)",
+  "url": "https://in.newsroom.ibm.com/India-Records-its-Highest-Average-Cost-of-a-Data-Breach-2026"
+ },
+ {
+  "value": "₹1.79 crore",
+  "claim": "Average cost shadow AI adds to a breach in India where present",
+  "source": "IBM Cost of a Data Breach Report 2026 — India (press release)",
+  "url": "https://in.newsroom.ibm.com/India-Records-its-Highest-Average-Cost-of-a-Data-Breach-2026"
+ },
+ {
+  "value": "26%",
+  "claim": "Share of malicious breaches in India that were AI-generated",
+  "source": "IBM Cost of a Data Breach Report 2026 — India (press release)",
+  "url": "https://in.newsroom.ibm.com/India-Records-its-Highest-Average-Cost-of-a-Data-Breach-2026"
+ },
+ {
+  "value": "39%",
+  "claim": "Indian organisations planning to invest in AI security and governance tools",
+  "source": "IBM Cost of a Data Breach Report 2026 — India (press release)",
+  "url": "https://in.newsroom.ibm.com/India-Records-its-Highest-Average-Cost-of-a-Data-Breach-2026"
+ },
+ {
+  "value": "36%",
+  "claim": "Indian organisations planning to invest in employee training (post-breach)",
+  "source": "IBM Cost of a Data Breach Report 2026 — India (press release)",
+  "url": "https://in.newsroom.ibm.com/India-Records-its-Highest-Average-Cost-of-a-Data-Breach-2026"
+ },
+ {
+  "value": "316 million",
+  "claim": "Breach cost in India (INR) with no AI/automation in security",
+  "source": "IBM Cost of a Data Breach Report 2026 — India (press release)",
+  "url": "https://in.newsroom.ibm.com/India-Records-its-Highest-Average-Cost-of-a-Data-Breach-2026"
+ },
+ {
+  "value": "213 million",
+  "claim": "Breach cost in India (INR) with extensive AI/automation in security",
+  "source": "IBM Cost of a Data Breach Report 2026 — India (press release)",
+  "url": "https://in.newsroom.ibm.com/India-Records-its-Highest-Average-Cost-of-a-Data-Breach-2026"
+ },
+ {
+  "value": "₹40.9 crore",
+  "claim": "Average breach cost in Indian financial services",
+  "source": "IBM Cost of a Data Breach Report 2026 — India (press release)",
+  "url": "https://in.newsroom.ibm.com/India-Records-its-Highest-Average-Cost-of-a-Data-Breach-2026"
+ },
+ {
+  "value": "43%",
+  "claim": "Share of security incidents involving shadow AI, more than doubled YoY",
+  "source": "Cybersecurity Dive on IBM Cost of a Data Breach Report 2026",
+  "url": "https://www.cybersecuritydive.com/news/data-breach-costs-ai-governance-ibm/826463/"
+ },
+ {
+  "value": "92%",
+  "claim": "Organisations attacked through AI models that failed to control access",
+  "source": "Cybersecurity Dive on IBM Cost of a Data Breach Report 2026",
+  "url": "https://www.cybersecuritydive.com/news/data-breach-costs-ai-governance-ibm/826463/"
+ },
+ {
+  "value": "$4.99 million",
+  "claim": "Global average breach cost, IBM 2026",
+  "source": "IBM Cost of a Data Breach Report 2026 (press release)",
+  "url": "https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average"
+ },
+ {
+  "value": "$6 million",
+  "claim": "Average cost of AI-enabled malicious breaches",
+  "source": "IBM Cost of a Data Breach Report 2026 (press release)",
+  "url": "https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average"
+ },
+ {
+  "value": "$670,000",
+  "claim": "Extra breach cost from high levels of shadow AI (2025)",
+  "source": "IBM Cost of a Data Breach Report 2025 (press release)",
+  "url": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls"
+ },
+ {
+  "value": "65%",
+  "claim": "Shadow AI incidents compromising personal data",
+  "source": "IBM Cost of a Data Breach Report 2025 (press release)",
+  "url": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls"
+ },
+ {
+  "value": "53%",
+  "claim": "Global average share of breaches compromising personal data",
+  "source": "IBM Cost of a Data Breach Report 2025 (press release)",
+  "url": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls"
+ },
+ {
+  "value": "40%",
+  "claim": "Shadow AI incidents compromising intellectual property",
+  "source": "IBM Cost of a Data Breach Report 2025 (press release)",
+  "url": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls"
+ },
+ {
+  "value": "33%",
+  "claim": "Global average share of breaches compromising IP",
+  "source": "IBM Cost of a Data Breach Report 2025 (press release)",
+  "url": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls"
+ },
+ {
+  "value": "34%",
+  "claim": "Organisations with AI governance policies that regularly audit for unsanctioned AI",
+  "source": "IBM Cost of a Data Breach Report 2025 (press release)",
+  "url": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls"
+ },
+ {
+  "value": "97%",
+  "claim": "Organisations with AI model breaches that lacked AI access controls (2025)",
+  "source": "IBM Cost of a Data Breach Report 2025 (press release)",
+  "url": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls"
+ },
+ {
+  "value": "82%",
+  "claim": "Workers in India directly interacting with AI applications",
+  "source": "Business Standard on Netskope Threat Labs Report: India 2026",
+  "url": "https://orgecsnew.business-standard.com/technology/artificial-intelligence/shadow-ai-indian-firms-data-security-governance-risks-126081900876_1.html"
+ },
+ {
+  "value": "79%",
+  "claim": "Personal AI use at work in India a year earlier",
+  "source": "Business Standard on Netskope Threat Labs Report: India 2026",
+  "url": "https://orgecsnew.business-standard.com/technology/artificial-intelligence/shadow-ai-indian-firms-data-security-governance-risks-126081900876_1.html"
+ },
+ {
+  "value": "41%",
+  "claim": "Personal AI use at work in India now",
+  "source": "Business Standard on Netskope Threat Labs Report: India 2026",
+  "url": "https://orgecsnew.business-standard.com/technology/artificial-intelligence/shadow-ai-indian-firms-data-security-governance-risks-126081900876_1.html"
+ },
+ {
+  "value": "30%",
+  "claim": "Use of organisation-managed AI tools in India a year earlier",
+  "source": "Business Standard on Netskope Threat Labs Report: India 2026",
+  "url": "https://orgecsnew.business-standard.com/technology/artificial-intelligence/shadow-ai-indian-firms-data-security-governance-risks-126081900876_1.html"
+ },
+ {
+  "value": "77%",
+  "claim": "Use of organisation-managed AI tools in India now",
+  "source": "Business Standard on Netskope Threat Labs Report: India 2026",
+  "url": "https://orgecsnew.business-standard.com/technology/artificial-intelligence/shadow-ai-indian-firms-data-security-governance-risks-126081900876_1.html"
+ },
+ {
+  "value": "49%",
+  "claim": "Source code share of AI-related data policy violations in India",
+  "source": "Business Standard on Netskope Threat Labs Report: India 2026",
+  "url": "https://orgecsnew.business-standard.com/technology/artificial-intelligence/shadow-ai-indian-firms-data-security-governance-risks-126081900876_1.html"
+ },
+ {
+  "value": "23%",
+  "claim": "Regulated data share (and IP share) of AI-related data policy violations in India",
+  "source": "Business Standard on Netskope Threat Labs Report: India 2026",
+  "url": "https://orgecsnew.business-standard.com/technology/artificial-intelligence/shadow-ai-indian-firms-data-security-governance-risks-126081900876_1.html"
+ },
+ {
+  "value": "5%",
+  "claim": "Passwords and API keys share of AI-related data policy violations in India",
+  "source": "Business Standard on Netskope Threat Labs Report: India 2026",
+  "url": "https://orgecsnew.business-standard.com/technology/artificial-intelligence/shadow-ai-indian-firms-data-security-governance-risks-126081900876_1.html"
+ },
+ {
+  "value": "3,000",
+  "claim": "AI-related data policy violations per month at an average Indian organisation (more than)",
+  "source": "Business Standard on Netskope Threat Labs Report: India 2026",
+  "url": "https://orgecsnew.business-standard.com/technology/artificial-intelligence/shadow-ai-indian-firms-data-security-governance-risks-126081900876_1.html"
+ },
+ {
+  "value": "42%",
+  "claim": "Indian organisations using AI-specific DLP controls a year earlier",
+  "source": "Business Standard on Netskope Threat Labs Report: India 2026",
+  "url": "https://orgecsnew.business-standard.com/technology/artificial-intelligence/shadow-ai-indian-firms-data-security-governance-risks-126081900876_1.html"
+ },
+ {
+  "value": "52%",
+  "claim": "Indian organisations using AI-specific DLP controls now",
+  "source": "Business Standard on Netskope Threat Labs Report: India 2026",
+  "url": "https://orgecsnew.business-standard.com/technology/artificial-intelligence/shadow-ai-indian-firms-data-security-governance-risks-126081900876_1.html"
+ },
+ {
+  "value": "18%",
+  "claim": "Users in India switching between personal and enterprise AI accounts",
+  "source": "Business Standard on Netskope Threat Labs Report: India 2026",
+  "url": "https://orgecsnew.business-standard.com/technology/artificial-intelligence/shadow-ai-indian-firms-data-security-governance-risks-126081900876_1.html"
+ },
+ {
+  "value": "47%",
+  "claim": "GenAI users globally using personal accounts not overseen by employers",
+  "source": "CIO Dive on Netskope Cloud and Threat Report 2026",
+  "url": "https://www.ciodive.com/news/shadow-ai-security-risks-netskope/808880/"
+ },
+ {
+  "value": "78%",
+  "claim": "GenAI users globally on personal accounts the prior year",
+  "source": "CIO Dive on Netskope Cloud and Threat Report 2026",
+  "url": "https://www.ciodive.com/news/shadow-ai-security-risks-netskope/808880/"
+ },
+ {
+  "value": "223",
+  "claim": "Average incidents per month of users sending sensitive data to AI apps",
+  "source": "CIO Dive on Netskope Cloud and Threat Report 2026",
+  "url": "https://www.ciodive.com/news/shadow-ai-security-risks-netskope/808880/"
+ },
+ {
+  "value": "49%",
+  "claim": "Workers admitting they adopted AI tools without employer approval",
+  "source": "CIO.com on BlackFog shadow AI survey (2,000 workers), 2026",
+  "url": "https://www.cio.com/article/4124760/roughly-half-of-employees-are-using-unsanctioned-ai-tools-and-enterprise-leaders-are-major-culprits.html"
+ },
+ {
+  "value": "51%",
+  "claim": "Workers who connected AI tools to work systems without IT approval",
+  "source": "CIO.com on BlackFog shadow AI survey (2,000 workers), 2026",
+  "url": "https://www.cio.com/article/4124760/roughly-half-of-employees-are-using-unsanctioned-ai-tools-and-enterprise-leaders-are-major-culprits.html"
+ },
+ {
+  "value": "60%",
+  "claim": "Workers who say speed is worth the security risk",
+  "source": "CIO.com on BlackFog shadow AI survey (2,000 workers), 2026",
+  "url": "https://www.cio.com/article/4124760/roughly-half-of-employees-are-using-unsanctioned-ai-tools-and-enterprise-leaders-are-major-culprits.html"
+ },
+ {
+  "value": "33%",
+  "claim": "Workers admitting sharing enterprise research or datasets with unsanctioned tools",
+  "source": "CIO.com on BlackFog shadow AI survey (2,000 workers), 2026",
+  "url": "https://www.cio.com/article/4124760/roughly-half-of-employees-are-using-unsanctioned-ai-tools-and-enterprise-leaders-are-major-culprits.html"
+ },
+ {
+  "value": "27%",
+  "claim": "Workers admitting revealing employee data to unsanctioned tools",
+  "source": "CIO.com on BlackFog shadow AI survey (2,000 workers), 2026",
+  "url": "https://www.cio.com/article/4124760/roughly-half-of-employees-are-using-unsanctioned-ai-tools-and-enterprise-leaders-are-major-culprits.html"
+ },
+ {
+  "value": "23%",
+  "claim": "Workers admitting inputting company financial information",
+  "source": "CIO.com on BlackFog shadow AI survey (2,000 workers), 2026",
+  "url": "https://www.cio.com/article/4124760/roughly-half-of-employees-are-using-unsanctioned-ai-tools-and-enterprise-leaders-are-major-culprits.html"
+ },
+ {
+  "value": "58%",
+  "claim": "Non-approved tool users relying on free versions",
+  "source": "CIO.com on BlackFog shadow AI survey (2,000 workers), 2026",
+  "url": "https://www.cio.com/article/4124760/roughly-half-of-employees-are-using-unsanctioned-ai-tools-and-enterprise-leaders-are-major-culprits.html"
+ },
+ {
+  "value": "40%",
+  "claim": "Gartner: more than 40% of organisations will suffer shadow AI security/compliance incidents by 2030",
+  "source": "Infosecurity Magazine on Gartner shadow AI prediction",
+  "url": "https://www.infosecurity-magazine.com/news/gartner-40-firms-hit-shadow-ai/"
+ },
+ {
+  "value": "69%",
+  "claim": "Cybersecurity leaders with evidence or suspicion of employees using public GenAI",
+  "source": "Infosecurity Magazine on Gartner shadow AI prediction",
+  "url": "https://www.infosecurity-magazine.com/news/gartner-40-firms-hit-shadow-ai/"
+ },
+ {
+  "value": "31%",
+  "claim": "UK GenAI users using it without employer knowing",
+  "source": "Deloitte UK GenAI Workforce Survey 2026",
+  "url": "https://www.deloitte.com/uk/en/issues/generative-ai/genai-workforce-survey-shadow-ai.html"
+ },
+ {
+  "value": "46%",
+  "claim": "UK GenAI users using free-to-use tools at work",
+  "source": "Deloitte UK GenAI Workforce Survey 2026",
+  "url": "https://www.deloitte.com/uk/en/issues/generative-ai/genai-workforce-survey-shadow-ai.html"
+ },
+ {
+  "value": "17%",
+  "claim": "UK GenAI users paying for their own AI tools",
+  "source": "Deloitte UK GenAI Workforce Survey 2026",
+  "url": "https://www.deloitte.com/uk/en/issues/generative-ai/genai-workforce-survey-shadow-ai.html"
+ },
+ {
+  "value": "₹250 crore",
+  "claim": "Maximum DPDP penalty for failing to maintain security safeguards",
+  "source": "Business Standard: DPDP Rules explained, 2025",
+  "url": "https://www.business-standard.com/india-news/india-s-dpdp-rules-explained-here-s-how-your-personal-data-will-be-handled-125111700856_1.html"
+ },
+ {
+  "value": "₹200 crore",
+  "claim": "Maximum DPDP penalty for failing to report breaches",
+  "source": "Business Standard: DPDP Rules explained, 2025",
+  "url": "https://www.business-standard.com/india-news/india-s-dpdp-rules-explained-here-s-how-your-personal-data-will-be-handled-125111700856_1.html"
+ },
+ {
+  "value": "32%",
+  "claim": "India's AI users who are Frontier Professionals",
+  "source": "Microsoft Work Trend Index 2026 — India",
+  "url": "https://news.microsoft.com/source/asia/2026/09/03/indias-ai-advantage-is-human-microsoft-work-trend-index-2026-finds-india-among-the-worlds-leading-frontier-workforces/"
+ },
+ {
+  "value": "63%",
+  "claim": "Indian AI users doing quality control of AI output",
+  "source": "Microsoft Work Trend Index 2026 — India",
+  "url": "https://news.microsoft.com/source/asia/2026/09/03/indias-ai-advantage-is-human-microsoft-work-trend-index-2026-finds-india-among-the-worlds-leading-frontier-workforces/"
+ },
+ {
+  "value": "13%",
+  "claim": "Organisations that reported breaches of AI models or applications (2025)",
+  "source": "IBM Cost of a Data Breach Report 2025 (press release)",
+  "url": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls"
+ }
+]

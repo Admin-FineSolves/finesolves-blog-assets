@@ -1,0 +1,90 @@
+[
+ {
+  "type": "bar",
+  "title": "Source code leads AI data leaks in India",
+  "subtitle": "Share of AI-related data policy violations, Indian organisations, 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Source code",
+    49
+   ],
+   [
+    "Regulated data",
+    23
+   ],
+   [
+    "Intellectual property",
+    23
+   ],
+   [
+    "Passwords and API keys",
+    5
+   ]
+  ],
+  "highlight": "Source code",
+  "source": "Source: Netskope Threat Labs Report: India 2026, via Business Standard"
+ },
+ {
+  "type": "bar",
+  "title": "Most workers trade security for speed",
+  "subtitle": "Share of 2,000 workers at firms with 500+ staff, 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Speed worth the risk",
+    60
+   ],
+   [
+    "Linked AI to work apps",
+    51
+   ],
+   [
+    "Used AI without approval",
+    49
+   ],
+   [
+    "Shared research/datasets",
+    33
+   ],
+   [
+    "Revealed employee data",
+    27
+   ],
+   [
+    "Entered financials",
+    23
+   ]
+  ],
+  "highlight": "Speed worth the risk",
+  "source": "Source: BlackFog shadow AI survey 2026, via CIO.com"
+ },
+ {
+  "type": "column",
+  "title": "India shifts to managed AI tools",
+  "subtitle": "Share of users / organisations in India, a year earlier vs 2026",
+  "unit": "%",
+  "series": [
+   "A year earlier",
+   "2026"
+  ],
+  "data": [
+   [
+    "Personal AI use at work",
+    79,
+    41
+   ],
+   [
+    "Organisation-managed AI tools",
+    30,
+    77
+   ],
+   [
+    "AI-specific DLP controls",
+    42,
+    52
+   ]
+  ],
+  "source": "Source: Netskope Threat Labs Report: India 2026, via Business Standard"
+ }
+]
