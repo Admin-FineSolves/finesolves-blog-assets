@@ -1,0 +1,5 @@
+[
+ {"type":"bar","title":"Only 31% of IT projects succeed","subtitle":"Outcome of IT projects, Standish Group CHAOS 2020","unit":"%","data":[["Successful",31],["Challenged",50],["Failed",19]],"highlight":"Successful","source":"Source: Standish Group CHAOS 2020, cited in ACM Queue (2024)"},
+ {"type":"bar","title":"Large IT projects deliver 56% less value","subtitle":"Large IT projects (budgets above $15 million), average vs plan","unit":"%","data":[["Value shortfall",56],["Budget overrun",45],["Schedule overrun",7]],"highlight":"Value shortfall","source":"Source: McKinsey & University of Oxford, 2012"},
+ {"type":"bar","title":"Planning, not code, sinks big programs","subtitle":"Causes cited by laggard companies, large-scale tech programs, 2024","unit":"%","data":[["Inaccurate planning",60],["Weak business–tech collaboration",57],["Unmanaged interdependencies",55]],"highlight":"Inaccurate planning","source":"Source: BCG Build for the Future study, 2024 (1,000+ executives)"}
+]

@@ -1,0 +1,338 @@
+[
+ {
+  "value": "31%",
+  "claim": "Share of IT projects that are successful (CHAOS 2020)",
+  "source": "Standish Group CHAOS 2020, cited in ACM Queue 'Assessing IT Project Success: Perception vs. Reality' (2024)",
+  "url": "https://queue.acm.org/detail.cfm?id=3687999"
+ },
+ {
+  "value": "50%",
+  "claim": "Share of IT projects that are challenged (CHAOS 2020); also BCG: >50% of software-sector programs deliver on time, budget, scope; nearly 1 in 5 say unsatisfactory outcomes >50% of the time",
+  "source": "Standish Group CHAOS 2020, cited in ACM Queue 'Assessing IT Project Success: Perception vs. Reality' (2024)",
+  "url": "https://queue.acm.org/detail.cfm?id=3687999"
+ },
+ {
+  "value": "19%",
+  "claim": "Share of IT projects that fail completely (CHAOS 2020)",
+  "source": "Standish Group CHAOS 2020, cited in ACM Queue 'Assessing IT Project Success: Perception vs. Reality' (2024)",
+  "url": "https://queue.acm.org/detail.cfm?id=3687999"
+ },
+ {
+  "value": "45%",
+  "claim": "Average budget overrun on large IT projects (>$15m)",
+  "source": "McKinsey & University of Oxford, Delivering large-scale IT projects on time, on budget, and on value (2012)",
+  "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/delivering-large-scale-it-projects-on-time-on-budget-and-on-value"
+ },
+ {
+  "value": "7%",
+  "claim": "Average schedule overrun on large IT projects",
+  "source": "McKinsey & University of Oxford, Delivering large-scale IT projects on time, on budget, and on value (2012)",
+  "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/delivering-large-scale-it-projects-on-time-on-budget-and-on-value"
+ },
+ {
+  "value": "56%",
+  "claim": "Value shortfall vs prediction on large IT projects",
+  "source": "McKinsey & University of Oxford, Delivering large-scale IT projects on time, on budget, and on value (2012)",
+  "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/delivering-large-scale-it-projects-on-time-on-budget-and-on-value"
+ },
+ {
+  "value": "$66 billion",
+  "claim": "Total cost overrun across the 5,400+ projects studied",
+  "source": "McKinsey & University of Oxford, Delivering large-scale IT projects on time, on budget, and on value (2012)",
+  "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/delivering-large-scale-it-projects-on-time-on-budget-and-on-value"
+ },
+ {
+  "value": "$15 million",
+  "claim": "Threshold for a 'large' IT project (initial price tag)",
+  "source": "McKinsey & University of Oxford, Delivering large-scale IT projects on time, on budget, and on value (2012)",
+  "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/delivering-large-scale-it-projects-on-time-on-budget-and-on-value"
+ },
+ {
+  "value": "15%",
+  "claim": "Rise in cost overruns per additional year of scheduled duration",
+  "source": "McKinsey & University of Oxford, Delivering large-scale IT projects on time, on budget, and on value (2012)",
+  "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/delivering-large-scale-it-projects-on-time-on-budget-and-on-value"
+ },
+ {
+  "value": "17%",
+  "claim": "Share of IT projects that go so badly they threaten the company's existence",
+  "source": "McKinsey & University of Oxford, Delivering large-scale IT projects on time, on budget, and on value (2012)",
+  "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/delivering-large-scale-it-projects-on-time-on-budget-and-on-value"
+ },
+ {
+  "value": "200%",
+  "claim": "Budget overrun above which black-swan projects sit",
+  "source": "McKinsey & University of Oxford, Delivering large-scale IT projects on time, on budget, and on value (2012)",
+  "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/delivering-large-scale-it-projects-on-time-on-budget-and-on-value"
+ },
+ {
+  "value": "400%",
+  "claim": "Upper-end budget overrun of black-swan projects",
+  "source": "McKinsey & University of Oxford, Delivering large-scale IT projects on time, on budget, and on value (2012)",
+  "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/delivering-large-scale-it-projects-on-time-on-budget-and-on-value"
+ },
+ {
+  "value": "30%",
+  "claim": "BCG large programs: champions meeting time, budget and scope; BCG software survey: nearly half say >30% of tech projects late/over budget; product managers with wide skills raise success 30%",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "35%",
+  "claim": "BCG: laggards (meet none of time, budget, scope) and midtier (budget only) each 35%",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "3%",
+  "claim": "Large-scale program defined as absorbing more than 3% of annual tech budget; greenfield ERP costs 3% to 4% of revenue",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "4%",
+  "claim": "Greenfield ERP programs cost 3% to 4% of annual revenues",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "0.5%",
+  "claim": "Cost of a one-year delay on a large program as share of revenues",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "250 million",
+  "claim": "Up to €250 million cost of a one-year delay for a €50 billion company",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "50 billion",
+  "claim": "€50 billion company used in BCG delay-cost example",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "1%",
+  "claim": "Large program benefits typically up to 1% of EBIT",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "20 million",
+  "claim": "A failed program can cost a typical large company more than €20 million a year",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "60%",
+  "claim": "More than 60% of laggards cite inaccurate timeline and resource planning",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "57%",
+  "claim": "57% of laggards cite poor business–tech collaboration",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "55%",
+  "claim": "More than 55% of laggards cite failure to manage interdependencies",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "41%",
+  "claim": "Champions: 41% finish faster than planned",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "27%",
+  "claim": "Champions: 27% cost less than expected; PMI 2018: 27% decrease in waste since 2013",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "64%",
+  "claim": "Share of respondents whose IT teams use some form of agile; no correlation with success",
+  "source": "BCG, Software Projects Don't Have to Be Late, Costly, and Irrelevant (2024)",
+  "url": "https://www.bcg.com/publications/2024/software-projects-dont-have-to-be-late-costly-and-irrelevant"
+ },
+ {
+  "value": "154%",
+  "claim": "Higher success rate when tech leaders are involved from the start of strategy",
+  "source": "BCG, Software Projects Don't Have to Be Late, Costly, and Irrelevant (2024)",
+  "url": "https://www.bcg.com/publications/2024/software-projects-dont-have-to-be-late-costly-and-irrelevant"
+ },
+ {
+  "value": "25%",
+  "claim": "Nearly 25% higher success with meaningful rewards across all three metrics",
+  "source": "BCG, Software Projects Don't Have to Be Late, Costly, and Irrelevant (2024)",
+  "url": "https://www.bcg.com/publications/2024/software-projects-dont-have-to-be-late-costly-and-irrelevant"
+ },
+ {
+  "value": "76%",
+  "claim": "Increase in project performance for fully staffed cross-disciplinary teams vs teams with key roles vacant",
+  "source": "BCG, Software Projects Don't Have to Be Late, Costly, and Irrelevant (2024)",
+  "url": "https://www.bcg.com/publications/2024/software-projects-dont-have-to-be-late-costly-and-irrelevant"
+ },
+ {
+  "value": "14%",
+  "claim": "Improvement from specialised engineers in large-scale design and ML (BCG); PMI 2017 average IT project failure rate 14%",
+  "source": "BCG, Software Projects Don't Have to Be Late, Costly, and Irrelevant (2024)",
+  "url": "https://www.bcg.com/publications/2024/software-projects-dont-have-to-be-late-costly-and-irrelevant"
+ },
+ {
+  "value": "$10",
+  "claim": "Illustrative: $10 cost to deliver $100 over twelve months",
+  "source": "BCG, Software Projects Don't Have to Be Late, Costly, and Irrelevant (2024)",
+  "url": "https://www.bcg.com/publications/2024/software-projects-dont-have-to-be-late-costly-and-irrelevant"
+ },
+ {
+  "value": "$100",
+  "claim": "Illustrative: $100 of value over twelve months",
+  "source": "BCG, Software Projects Don't Have to Be Late, Costly, and Irrelevant (2024)",
+  "url": "https://www.bcg.com/publications/2024/software-projects-dont-have-to-be-late-costly-and-irrelevant"
+ },
+ {
+  "value": "10x",
+  "claim": "Projected return in BCG example",
+  "source": "BCG, Software Projects Don't Have to Be Late, Costly, and Irrelevant (2024)",
+  "url": "https://www.bcg.com/publications/2024/software-projects-dont-have-to-be-late-costly-and-irrelevant"
+ },
+ {
+  "value": "4x",
+  "claim": "Return falls to 4x or 5x with a six-month delay",
+  "source": "BCG, Software Projects Don't Have to Be Late, Costly, and Irrelevant (2024)",
+  "url": "https://www.bcg.com/publications/2024/software-projects-dont-have-to-be-late-costly-and-irrelevant"
+ },
+ {
+  "value": "5x",
+  "claim": "Return falls to 4x or 5x with a six-month delay",
+  "source": "BCG, Software Projects Don't Have to Be Late, Costly, and Irrelevant (2024)",
+  "url": "https://www.bcg.com/publications/2024/software-projects-dont-have-to-be-late-costly-and-irrelevant"
+ },
+ {
+  "value": "9.9%",
+  "claim": "Share of every dollar invested in projects wasted (2018)",
+  "source": "PMI Pulse of the Profession 2018",
+  "url": "https://www.pmi.org/learning/thought-leadership/pulse/pulse-of-the-profession-2018"
+ },
+ {
+  "value": "13.5%",
+  "claim": "Share wasted in 2013",
+  "source": "PMI Pulse of the Profession 2018",
+  "url": "https://www.pmi.org/learning/thought-leadership/pulse/pulse-of-the-profession-2018"
+ },
+ {
+  "value": "92%",
+  "claim": "Champions' project success rate",
+  "source": "PMI Pulse of the Profession 2018",
+  "url": "https://www.pmi.org/learning/thought-leadership/pulse/pulse-of-the-profession-2018"
+ },
+ {
+  "value": "32%",
+  "claim": "Underperformers' project success rate",
+  "source": "PMI Pulse of the Profession 2018",
+  "url": "https://www.pmi.org/learning/thought-leadership/pulse/pulse-of-the-profession-2018"
+ },
+ {
+  "value": "$97 million",
+  "claim": "Wasted per $1 billion invested (2016 data)",
+  "source": "PMI Pulse of the Profession 2017, via CIO.com",
+  "url": "https://www.cio.com/article/3174516/it-project-success-rates-finally-improving.html"
+ },
+ {
+  "value": "$1 billion",
+  "claim": "Investment base for PMI waste figure",
+  "source": "PMI Pulse of the Profession 2017, via CIO.com",
+  "url": "https://www.cio.com/article/3174516/it-project-success-rates-finally-improving.html"
+ },
+ {
+  "value": "$122 million",
+  "claim": "Wasted per $1 billion the prior year",
+  "source": "PMI Pulse of the Profession 2017, via CIO.com",
+  "url": "https://www.cio.com/article/3174516/it-project-success-rates-finally-improving.html"
+ },
+ {
+  "value": "38%",
+  "claim": "Organisations with a strategic EPMO: 38% more projects meeting original goals",
+  "source": "PMI Pulse of the Profession 2017, via CIO.com",
+  "url": "https://www.cio.com/article/3174516/it-project-success-rates-finally-improving.html"
+ },
+ {
+  "value": "33%",
+  "claim": "Strategic EPMO: 33% fewer failed projects",
+  "source": "PMI Pulse of the Profession 2017, via CIO.com",
+  "url": "https://www.cio.com/article/3174516/it-project-success-rates-finally-improving.html"
+ },
+ {
+  "value": "71%",
+  "claim": "Organisations using agile approaches sometimes or more often",
+  "source": "PMI Pulse of the Profession 2017, via CIO.com",
+  "url": "https://www.cio.com/article/3174516/it-project-success-rates-finally-improving.html"
+ },
+ {
+  "value": "₹16.9 trillion",
+  "claim": "India IT spending forecast for 2027 (INR 16.9 trillion)",
+  "source": "Gartner, India IT spending forecast (November 2026)",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-forecasts-india-it-spending-to-grow-10-percent-in-2027"
+ },
+ {
+  "value": "10.6%",
+  "claim": "Growth in India IT spending in 2027",
+  "source": "Gartner, India IT spending forecast (November 2026)",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-forecasts-india-it-spending-to-grow-10-percent-in-2027"
+ },
+ {
+  "value": "₹2.6 trillion",
+  "claim": "India software spending in 2027 (INR 2.6 trillion), also IT services",
+  "source": "Gartner, India IT spending forecast (November 2026)",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-forecasts-india-it-spending-to-grow-10-percent-in-2027"
+ },
+ {
+  "value": "19.3%",
+  "claim": "India software spending growth 2027",
+  "source": "Gartner, India IT spending forecast (November 2026)",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-forecasts-india-it-spending-to-grow-10-percent-in-2027"
+ },
+ {
+  "value": "19.6%",
+  "claim": "India software spending growth 2026",
+  "source": "Gartner, India IT spending forecast (November 2026)",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-forecasts-india-it-spending-to-grow-10-percent-in-2027"
+ },
+ {
+  "value": "6.2%",
+  "claim": "India IT services spending growth 2027",
+  "source": "Gartner, India IT spending forecast (November 2026)",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-forecasts-india-it-spending-to-grow-10-percent-in-2027"
+ },
+ {
+  "value": "12.8%",
+  "claim": "India overall IT spending growth 2026",
+  "source": "Gartner, India IT spending forecast (November 2026)",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-forecasts-india-it-spending-to-grow-10-percent-in-2027"
+ },
+ {
+  "value": "66%",
+  "claim": "Prior BCG research: 66% of companies claim successful agile transformations",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "53%",
+  "claim": "Prior BCG research: only 53% are truly agile",
+  "source": "BCG, Most Large-Scale Tech Programs Fail—Here's How to Succeed (Build for the Future 2024)",
+  "url": "https://www.bcg.com/publications/2024/most-large-scale-tech-programs-fail-how-to-succeed"
+ },
+ {
+  "value": "40%",
+  "claim": "Team alignment and project management problems account for an additional 40% of overspending",
+  "source": "McKinsey & University of Oxford, Delivering large-scale IT projects on time, on budget, and on value (2012)",
+  "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/delivering-large-scale-it-projects-on-time-on-budget-and-on-value"
+ }
+]
