@@ -1,0 +1,5 @@
+[
+ {"type":"column","title":"E-way bills fell from October's record","subtitle":"E-way bills generated per month, India, million, 2026","unit":"","data":[["Sep 2026",141.53],["Oct 2026",156.21],["Nov 2026",128.59]],"highlight":"Nov 2026","source":"Source: GSTN data via Business Standard and IBEF, 2026"},
+ {"type":"bar","title":"Industrial rail freight kept growing","subtitle":"Year-on-year growth in rail loading by commodity, November 2026","unit":"%","data":[["Steel plant raw material",11.5],["Domestic container",8.6],["Domestic coal",8.6],["Food grains",6.6],["Total freight loading",3.63]],"highlight":"Total freight loading","source":"Source: Railway Ministry data via India Shipping News, Dec 2026"},
+ {"type":"bar","title":"Interstate e-way bills fell hardest","subtitle":"Month-on-month fall in e-way bills, October to November 2026","unit":"%","data":[["Interstate",21.2],["All e-way bills",17.7],["Intrastate",15.7]],"highlight":"Interstate","source":"Source: Mint via Matrix News; Business Standard, Dec 2026"}
+]
