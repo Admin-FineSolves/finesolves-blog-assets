@@ -1,0 +1,188 @@
+{
+ "version": 2,
+ "id": "2026-12-08",
+ "brand": "finesolves",
+ "music": "pulse",
+ "scenes": [
+  {
+   "type": "phone",
+   "bg": "navy",
+   "mode": "notifs",
+   "clock": "10:12",
+   "eyebrow": "OPS HEADS · VENDORS",
+   "headline": "Where's the\nmaterial?",
+   "highlight": "material",
+   "items": [
+    {
+     "app": "WhatsApp",
+     "title": "Stores",
+     "body": "Steel coils not in yet?"
+    },
+    {
+     "app": "WhatsApp",
+     "title": "Coil supplier",
+     "body": "Will check and revert"
+    }
+   ],
+   "vo": "Ops heads. Production wants to know where the material is. And the vendor says, will check and revert.",
+   "dur": 4.0
+  },
+  {
+   "type": "sheet",
+   "bg": "navy",
+   "headline": "The sheet\nsays Monday.",
+   "highlight": "Monday",
+   "title": "vendor_followup_FINAL.xlsx",
+   "cols": [
+    "Item",
+    "Vendor",
+    "Promised",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Steel coils",
+     "Steel mill",
+     "Mon",
+     "Will revert"
+    ],
+    [
+     "Castings",
+     "Foundry",
+     "Tue?",
+     "No reply"
+    ],
+    [
+     "Cartons",
+     "Packaging",
+     "Last week",
+     "Called twice"
+    ],
+    [
+     "Fasteners",
+     "Hardware",
+     "?",
+     "?"
+    ]
+   ],
+   "flags": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "note": "Who updated this?",
+   "vo": "Your follow-up sheet says Monday. Nobody knows if that is still true.",
+   "dur": 3.8
+  },
+  {
+   "type": "calendar",
+   "bg": "navy",
+   "mode": "fill",
+   "label": "Vendor call",
+   "stamp": "FULL",
+   "headline": "Your week:\nchasing.",
+   "highlight": "chasing",
+   "vo": "So your week goes to phone calls. Chasing the same vendors for the same dates.",
+   "dur": 3.8
+  },
+  {
+   "type": "statement",
+   "bg": "teal",
+   "trans": "wipe",
+   "headline": "Let vendors\nupdate it.",
+   "highlight": "update it",
+   "sub": "One tracker your team can see.",
+   "vo": "What if vendors updated their own dates? In one place your whole team can see.",
+   "dur": 3.0
+  },
+  {
+   "type": "app",
+   "bg": "cream",
+   "trans": "zoom",
+   "product": "Your vendor tracker",
+   "headline": "Every order,\na live status.",
+   "highlight": "a live status",
+   "nav": [
+    "Open orders",
+    "Vendors",
+    "Inward",
+    "Reports"
+   ],
+   "active": 0,
+   "title": "Open orders · This week",
+   "rows": [
+    {
+     "name": "Steel coils",
+     "sub": "Steel mill",
+     "from": "NO DATE",
+     "to": "DISPATCHED"
+    },
+    {
+     "name": "Castings",
+     "sub": "Foundry",
+     "from": "LATE",
+     "to": "NEW DATE"
+    },
+    {
+     "name": "Cartons",
+     "sub": "Packaging",
+     "from": "WAITING",
+     "to": "ON TIME"
+    },
+    {
+     "name": "Fasteners",
+     "sub": "Hardware",
+     "from": "NO REPLY",
+     "to": "RECEIVED"
+    }
+   ],
+   "button": "Flag delays",
+   "toast": "Production notified",
+   "vo": "Fine Solves builds it around your process. Late orders get flagged before the line finds out.",
+   "dur": 5.0
+  },
+  {
+   "type": "calendar",
+   "bg": "cream",
+   "mode": "clear",
+   "label": "Vendor call",
+   "keep": [
+    {
+     "day": 1,
+     "slot": 1,
+     "label": "Plant review"
+    },
+    {
+     "day": 3,
+     "slot": 2,
+     "label": "New vendor"
+    }
+   ],
+   "headline": "Fewer calls.\nNo surprises.",
+   "highlight": "No surprises",
+   "vo": "Fewer chase calls. And no surprises on the shop floor.",
+   "dur": 3.6
+  },
+  {
+   "type": "end",
+   "bg": "cream",
+   "trans": "zoom",
+   "line": "Custom products,\nlive in weeks.",
+   "tag": "CUSTOM PRODUCTS · AI",
+   "cta": "Talk to us",
+   "vo": "Fine Solves. Talk to us at finesolves dot com.",
+   "dur": 3.6
+  }
+ ],
+ "vo_speed": 1.0,
+ "vo_voice": "Sarah"
+}

@@ -1,0 +1,154 @@
+# Reel audit: PASS (100/100)
+
+## Passed
+- ✅ brand is valid: finesolves or finehr; FineHealth is paused (finesolves)
+- ✅ last scene is the end card
+- ✅ total length 18–40s (38.2s)
+- ✅ 6–10 scenes (7)
+- ✅ at least 3 prop scenes (phone, calendar, calls, app, modules, sheet)
+- ✅ shows the product (an app or modules scene)
+- ✅ uses navy, cream and teal backgrounds (problem → turn → fix)
+- ✅ has one wipe transition into the turn
+- ✅ scene 1 has a headline
+- ✅ scene 1 headline ≤3 lines
+- ✅ scene 1 headline line ≤18 chars: “Where's the” (11)
+- ✅ scene 1 headline line ≤18 chars: “material?” (9)
+- ✅ scene 1 VO ≤22 words (18)
+- ✅ scene 1 prop text ≤32 chars: “OPS HEADS · VENDORS”
+- ✅ scene 1 prop text ≤32 chars: “WhatsApp”
+- ✅ scene 1 prop text ≤32 chars: “Stores”
+- ✅ scene 1 prop text ≤32 chars: “Steel coils not in yet?”
+- ✅ scene 1 prop text ≤32 chars: “WhatsApp”
+- ✅ scene 1 prop text ≤32 chars: “Coil supplier”
+- ✅ scene 1 prop text ≤32 chars: “Will check and revert”
+- ✅ scene 2 has a headline
+- ✅ scene 2 headline ≤3 lines
+- ✅ scene 2 headline line ≤18 chars: “The sheet” (9)
+- ✅ scene 2 headline line ≤18 chars: “says Monday.” (12)
+- ✅ scene 2 VO ≤22 words (12)
+- ✅ scene 2 prop text ≤32 chars: “vendor_followup_FINAL.xlsx”
+- ✅ scene 2 prop text ≤32 chars: “Who updated this?”
+- ✅ scene 2 prop text ≤32 chars: “Item”
+- ✅ scene 2 prop text ≤32 chars: “Vendor”
+- ✅ scene 2 prop text ≤32 chars: “Promised”
+- ✅ scene 2 prop text ≤32 chars: “Status”
+- ✅ scene 2 prop text ≤32 chars: “Steel coils”
+- ✅ scene 2 prop text ≤32 chars: “Steel mill”
+- ✅ scene 2 prop text ≤32 chars: “Mon”
+- ✅ scene 2 prop text ≤32 chars: “Will revert”
+- ✅ scene 2 prop text ≤32 chars: “Castings”
+- ✅ scene 2 prop text ≤32 chars: “Foundry”
+- ✅ scene 2 prop text ≤32 chars: “Tue?”
+- ✅ scene 2 prop text ≤32 chars: “No reply”
+- ✅ scene 2 prop text ≤32 chars: “Cartons”
+- ✅ scene 2 prop text ≤32 chars: “Packaging”
+- ✅ scene 2 prop text ≤32 chars: “Last week”
+- ✅ scene 2 prop text ≤32 chars: “Called twice”
+- ✅ scene 2 prop text ≤32 chars: “Fasteners”
+- ✅ scene 2 prop text ≤32 chars: “Hardware”
+- ✅ scene 2 prop text ≤32 chars: “?”
+- ✅ scene 2 prop text ≤32 chars: “?”
+- ✅ scene 3 has a headline
+- ✅ scene 3 headline ≤3 lines
+- ✅ scene 3 headline line ≤18 chars: “Your week:” (10)
+- ✅ scene 3 headline line ≤18 chars: “chasing.” (8)
+- ✅ scene 3 VO ≤22 words (15)
+- ✅ scene 3 prop text ≤32 chars: “Vendor call”
+- ✅ scene 3 prop text ≤32 chars: “FULL”
+- ✅ scene 4 has a headline
+- ✅ scene 4 headline ≤3 lines
+- ✅ scene 4 headline line ≤18 chars: “Let vendors” (11)
+- ✅ scene 4 headline line ≤18 chars: “update it.” (10)
+- ✅ scene 4 VO ≤22 words (15)
+- ✅ scene 4 prop text ≤32 chars: “One tracker your team can see.”
+- ✅ scene 5 has a headline
+- ✅ scene 5 headline ≤3 lines
+- ✅ scene 5 headline line ≤18 chars: “Every order,” (12)
+- ✅ scene 5 headline line ≤18 chars: “a live status.” (14)
+- ✅ scene 5 VO ≤22 words (16)
+- ✅ scene 5 prop text ≤32 chars: “Open orders · This week”
+- ✅ scene 5 prop text ≤32 chars: “Flag delays”
+- ✅ scene 5 prop text ≤32 chars: “Production notified”
+- ✅ scene 5 prop text ≤32 chars: “Your vendor tracker”
+- ✅ scene 5 prop text ≤32 chars: “Open orders”
+- ✅ scene 5 prop text ≤32 chars: “Vendors”
+- ✅ scene 5 prop text ≤32 chars: “Inward”
+- ✅ scene 5 prop text ≤32 chars: “Reports”
+- ✅ scene 5 prop text ≤32 chars: “Steel coils”
+- ✅ scene 5 prop text ≤32 chars: “Steel mill”
+- ✅ scene 5 prop text ≤32 chars: “NO DATE”
+- ✅ scene 5 prop text ≤32 chars: “DISPATCHED”
+- ✅ scene 5 prop text ≤32 chars: “Castings”
+- ✅ scene 5 prop text ≤32 chars: “Foundry”
+- ✅ scene 5 prop text ≤32 chars: “LATE”
+- ✅ scene 5 prop text ≤32 chars: “NEW DATE”
+- ✅ scene 5 prop text ≤32 chars: “Cartons”
+- ✅ scene 5 prop text ≤32 chars: “Packaging”
+- ✅ scene 5 prop text ≤32 chars: “WAITING”
+- ✅ scene 5 prop text ≤32 chars: “ON TIME”
+- ✅ scene 5 prop text ≤32 chars: “Fasteners”
+- ✅ scene 5 prop text ≤32 chars: “Hardware”
+- ✅ scene 5 prop text ≤32 chars: “NO REPLY”
+- ✅ scene 5 prop text ≤32 chars: “RECEIVED”
+- ✅ scene 6 has a headline
+- ✅ scene 6 headline ≤3 lines
+- ✅ scene 6 headline line ≤18 chars: “Fewer calls.” (12)
+- ✅ scene 6 headline line ≤18 chars: “No surprises.” (13)
+- ✅ scene 6 VO ≤22 words (10)
+- ✅ scene 6 prop text ≤32 chars: “Vendor call”
+- ✅ scene 6 prop text ≤32 chars: “Plant review”
+- ✅ scene 6 prop text ≤32 chars: “New vendor”
+- ✅ scene 7 headline ≤3 lines
+- ✅ scene 7 headline line ≤18 chars: “” (0)
+- ✅ scene 7 VO ≤22 words (9)
+- ✅ scene 7 prop text ≤32 chars: “Custom products,
+live in weeks.”
+- ✅ scene 7 prop text ≤32 chars: “CUSTOM PRODUCTS · AI”
+- ✅ scene 7 prop text ≤32 chars: “Talk to us”
+- ✅ end card has a CTA button
+- ✅ has an ElevenLabs voiceover (vo/NN.mp3)
+- ✅ one VO clip per scene with a vo line
+- ✅ still-01.png: frame isn't mostly empty (35% plain background)
+- ✅ still-02.png: frame isn't mostly empty (24% plain background)
+- ✅ still-03.png: frame isn't mostly empty (0% plain background)
+- ✅ still-04.png: frame isn't mostly empty (62% plain background)
+- ✅ still-05.png: frame isn't mostly empty (55% plain background)
+- ✅ still-06.png: frame isn't mostly empty (69% plain background)
+- ✅ no banned words 
+- ✅ says 'products', not 'software' (hashtags excepted)
+- ✅ brand names spelled Fine Solves / FineHealth / FineHR 
+- ✅ no [CONFIRM] items
+- ✅ no pricing
+- ✅ no medical / patient-outcome claims
+- ✅ no invented clients or testimonials
+- ✅ instagram: first line contains the keyword “vendor management”
+- ✅ instagram: asks the reader one question
+- ✅ instagram: has the finesolves.com CTA
+- ✅ instagram: 3–6 hashtags (5)
+- ✅ instagram: no generic hashtags 
+- ✅ linkedin: first line contains the keyword “vendor management”
+- ✅ linkedin: asks the reader one question
+- ✅ linkedin: has the finesolves.com CTA
+- ✅ linkedin: 3–6 hashtags (5)
+- ✅ linkedin: no generic hashtags 
+- ✅ instagram ≤2,200 chars (674)
+- ✅ linkedin ≤2,800 chars (674)
+- ✅ linkedin: no brackets or parentheses
+- ✅ CTA is “Talk to us → finesolves.com”
+- ✅ youtube title ≤100 chars with #Shorts (68)
+- ✅ youtube title carries the keyword
+- ✅ youtube description present with finesolves.com
+- ✅ youtube text has no < or >
+- ✅ alt text is one descriptive sentence
+- ✅ brand differs from the previous reel (finehr)
+- ✅ primary keyword not used in the last 21 reels
+- ✅ topic not used before
+- ✅ reel.mp4 exists
+- ✅ video is 1080×1920
+- ✅ video is H.264 yuv420p
+- ✅ frame rate 24/30 (30/1)
+- ✅ has an audio track
+- ✅ duration matches script (38.2s)
+- ✅ file under 20 MB (CDN limit)
+- ✅ cover.jpg exists
+- ✅ one review still per scene
