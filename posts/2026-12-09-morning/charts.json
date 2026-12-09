@@ -1,0 +1,87 @@
+[
+ {
+  "type": "bar",
+  "title": "Every port grew cargo by double digits",
+  "subtitle": "Year-on-year growth, November 2026",
+  "unit": "%",
+  "data": [
+   [
+    "JNPA containers (TEUs)",
+    30.99
+   ],
+   [
+    "VOC Port total cargo",
+    22.35
+   ],
+   [
+    "Adani Ports total cargo",
+    22
+   ],
+   [
+    "JNPA total cargo",
+    20.6
+   ],
+   [
+    "VOC Port containers (TEUs)",
+    12.3
+   ],
+   [
+    "Adani Ports containers",
+    12
+   ]
+  ],
+  "highlight": "JNPA containers (TEUs)",
+  "source": "Source: India Shipping News; Maritime Gateway; Container News, Dec 2026"
+ },
+ {
+  "type": "column",
+  "title": "Liquids and dry bulk drove Adani's November",
+  "subtitle": "Adani Ports cargo growth by type, year on year, 2026",
+  "unit": "%",
+  "series": [
+   "November",
+   "April–November"
+  ],
+  "data": [
+   [
+    "Liquid",
+    31,
+    15
+   ],
+   [
+    "Dry",
+    28,
+    19
+   ],
+   [
+    "Container",
+    12,
+    15
+   ],
+   [
+    "Total",
+    22,
+    17
+   ]
+  ],
+  "source": "Source: Adani Ports filing via Maritime Gateway, 3 Dec 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Exports wait longest after customs clears",
+  "subtitle": "Average hours, four seaports, National Time Release Study 2025",
+  "unit": " hrs",
+  "data": [
+   [
+    "Clearance to vessel departure",
+    158
+   ],
+   [
+    "Export customs clearance",
+    30
+   ]
+  ],
+  "highlight": "Clearance to vessel departure",
+  "source": "Source: FICCI–Kearney via Logistics Insider, Nov 2026"
+ }
+]
