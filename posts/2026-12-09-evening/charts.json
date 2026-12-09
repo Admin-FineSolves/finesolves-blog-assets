@@ -1,0 +1,73 @@
+[
+ {
+  "type": "column",
+  "title": "Hospital supply and drug costs keep rising",
+  "subtitle": "US hospitals, expense per calendar day, April 2025",
+  "unit": "%",
+  "series": [
+   "Year on year",
+   "Versus 2022"
+  ],
+  "data": [
+   [
+    "Supply expense",
+    9,
+    26
+   ],
+   [
+    "Drug expense",
+    7,
+    19
+   ]
+  ],
+  "source": "Source: Kaufman Hall National Hospital Flash Report, via Becker's Hospital Review, 2025"
+ },
+ {
+  "type": "bar",
+  "title": "Indian public facilities often lack medicines",
+  "subtitle": "Medicine availability, Indian public health facilities",
+  "unit": "%",
+  "data": [
+   [
+    "Punjab (2013 survey)",
+    45.2
+   ],
+   [
+    "Haryana (2013 survey)",
+    51.1
+   ],
+   [
+    "PHCs, 7 states (2025)",
+    66
+   ]
+  ],
+  "highlight": "Punjab (2013 survey)",
+  "source": "Source: Prinja et al., 2015; ICMR study in IJMR, via The Week, 2025"
+ },
+ {
+  "type": "bar",
+  "title": "Forecasting and supplier tracking lead AI use",
+  "subtitle": "108 US hospital supply chain leaders, area most benefited, 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Supplier performance",
+    41
+   ],
+   [
+    "Demand forecasting",
+    35
+   ],
+   [
+    "Supplier onboarding",
+    35
+   ],
+   [
+    "Inventory optimisation",
+    33
+   ]
+  ],
+  "highlight": "Demand forecasting",
+  "source": "Source: McKinsey, Powering up procurement: AI in healthcare supply chains, 2026"
+ }
+]
