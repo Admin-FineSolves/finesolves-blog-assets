@@ -1,0 +1,182 @@
+{
+ "version": 2,
+ "id": "2026-12-09",
+ "brand": "finehr",
+ "music": "pulse",
+ "scenes": [
+  {
+   "type": "phone",
+   "bg": "navy",
+   "mode": "chat",
+   "contact": "Ritu S. · Accounts",
+   "eyebrow": "HR TEAMS · PAYDAY",
+   "headline": "Payday.\nThen the\nquestions.",
+   "highlight": "questions",
+   "items": [
+    {
+     "from": "them",
+     "text": "Hi, my salary looks less?"
+    },
+    {
+     "from": "them",
+     "text": "Which days got cut?"
+    },
+    {
+     "from": "me",
+     "text": "Checking, give me a minute"
+    }
+   ],
+   "vo": "HR teams. Payday is done. Then the messages start. Why is my salary less?",
+   "dur": 4.0
+  },
+  {
+   "type": "sheet",
+   "bg": "navy",
+   "headline": "One answer.\nThree files.",
+   "highlight": "Three files",
+   "title": "attendance_nov_v4.xlsx",
+   "cols": [
+    "Name",
+    "Present",
+    "Leave",
+    "Paid days"
+   ],
+   "rows": [
+    [
+     "Ritu S.",
+     "21",
+     "?",
+     "?"
+    ],
+    [
+     "Arjun M.",
+     "23",
+     "1",
+     "24"
+    ],
+    [
+     "Neha K.",
+     "?",
+     "3",
+     "?"
+    ],
+    [
+     "Farhan A.",
+     "22",
+     "2",
+     "24"
+    ]
+   ],
+   "flags": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "note": "Which leave was unpaid?",
+   "vo": "So you open attendance. Then the leave file. Then payroll. Just to explain one salary.",
+   "dur": 3.8
+  },
+  {
+   "type": "calls",
+   "bg": "navy",
+   "headline": "Same question.\nAll week.",
+   "highlight": "All week",
+   "question": "Why is my salary less?",
+   "names": [
+    "Ritu S.",
+    "Neha K.",
+    "Farhan A.",
+    "Deepa R."
+   ],
+   "vo": "And it is never just one person. The same question comes back all week.",
+   "dur": 3.8
+  },
+  {
+   "type": "statement",
+   "bg": "teal",
+   "trans": "wipe",
+   "headline": "One place\nfor all\nthree.",
+   "highlight": "One place",
+   "vo": "With FineHR, attendance, leave and payroll live in one system.",
+   "dur": 2.6
+  },
+  {
+   "type": "app",
+   "bg": "cream",
+   "trans": "zoom",
+   "product": "FineHR",
+   "headline": "Every day,\naccounted for.",
+   "highlight": "accounted for",
+   "nav": [
+    "AI interviewer",
+    "Attendance",
+    "Leave",
+    "Payroll"
+   ],
+   "active": 3,
+   "title": "Payroll · November",
+   "rows": [
+    {
+     "name": "Ritu S.",
+     "sub": "From attendance and leave",
+     "from": "DRAFT",
+     "to": "READY"
+    },
+    {
+     "name": "Arjun M.",
+     "sub": "From attendance and leave",
+     "from": "DRAFT",
+     "to": "READY"
+    },
+    {
+     "name": "Neha K.",
+     "sub": "From attendance and leave",
+     "from": "DRAFT",
+     "to": "READY"
+    },
+    {
+     "name": "Farhan A.",
+     "sub": "From attendance and leave",
+     "from": "DRAFT",
+     "to": "READY"
+    }
+   ],
+   "button": "Run payroll",
+   "toast": "Payroll ready",
+   "vo": "Payroll works from the same attendance and leave record. So the days behind every salary are right there.",
+   "dur": 4.2
+  },
+  {
+   "type": "modules",
+   "bg": "cream",
+   "headline": "One screen.\nNot three files.",
+   "highlight": "One screen",
+   "title": "FineHR",
+   "modules": [
+    "Attendance",
+    "Leave",
+    "Payroll",
+    "AI interviewer"
+   ],
+   "vo": "Next time someone asks why, you open one screen. Not three files.",
+   "dur": 3.4
+  },
+  {
+   "type": "end",
+   "bg": "cream",
+   "trans": "zoom",
+   "line": "FineHR by Fine Solves",
+   "tag": "HRMS · ATTENDANCE · PAYROLL",
+   "cta": "Book a demo",
+   "vo": "FineHR, by Fine Solves. Book a demo at finesolves dot com.",
+   "dur": 3.6
+  }
+ ],
+ "vo_speed": 1.0,
+ "vo_voice": "Sarah"
+}
