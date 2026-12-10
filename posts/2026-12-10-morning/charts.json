@@ -1,0 +1,97 @@
+[
+ {
+  "type": "bar",
+  "title": "Six in ten dealers expect flat or weaker December",
+  "subtitle": "FADA dealer survey, December 2026 sales outlook, share of dealers",
+  "unit": "%",
+  "data": [
+   [
+    "Expect flat sales",
+    41.85
+   ],
+   [
+    "Expect growth",
+    40.09
+   ],
+   [
+    "Expect decline",
+    18.06
+   ]
+  ],
+  "highlight": "Expect flat sales",
+  "source": "Source: FADA via Autopunditz, 7 Dec 2026"
+ },
+ {
+  "type": "column",
+  "title": "Retail beat dispatches at 4 of 6 OEMs",
+  "subtitle": "Passenger vehicles, November 2026, thousand units",
+  "unit": "k",
+  "series": [
+   "Retail",
+   "Wholesale"
+  ],
+  "data": [
+   [
+    "Toyota",
+    25,
+    25
+   ],
+   [
+    "Kia",
+    32,
+    27
+   ],
+   [
+    "Hyundai",
+    57,
+    52
+   ],
+   [
+    "Mahindra",
+    64,
+    56
+   ],
+   [
+    "Tata",
+    67,
+    60
+   ],
+   [
+    "Maruti",
+    191,
+    192
+   ]
+  ],
+  "source": "Source: FADA via Autocar Professional; Autocar India, Dec 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Petrol leads; CNG and hybrids follow",
+  "subtitle": "Passenger vehicle retail by fuel type, November 2026, share of units",
+  "unit": "%",
+  "data": [
+   [
+    "Petrol and ethanol",
+    43.81
+   ],
+   [
+    "CNG and LPG",
+    22.44
+   ],
+   [
+    "Diesel",
+    16.73
+   ],
+   [
+    "Hybrid",
+    9.7
+   ],
+   [
+    "Electric",
+    7.34
+   ]
+  ],
+  "highlight": "Electric",
+  "source": "Source: FADA via Autocar Professional, 7 Dec 2026"
+ }
+]
