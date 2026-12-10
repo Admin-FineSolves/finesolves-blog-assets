@@ -1,0 +1,187 @@
+{
+ "version": 2,
+ "id": "2026-12-10",
+ "brand": "finesolves",
+ "music": "pulse",
+ "scenes": [
+  {
+   "type": "phone",
+   "bg": "navy",
+   "mode": "chat",
+   "contact": "Accounts",
+   "eyebrow": "BUSINESS HEADS · CASH",
+   "headline": "Who owes\nus money?",
+   "highlight": "owes",
+   "items": [
+    {
+     "from": "them",
+     "text": "Supplier wants payment today"
+    },
+    {
+     "from": "me",
+     "text": "Which customers still owe us?"
+    },
+    {
+     "from": "them",
+     "text": "Checking the Tally export"
+    }
+   ],
+   "vo": "Business heads. A supplier wants paying today. And nobody can tell you who still owes you.",
+   "dur": 4.0
+  },
+  {
+   "type": "calls",
+   "bg": "navy",
+   "headline": "Same question.\nEvery rep.",
+   "highlight": "Every rep",
+   "question": "Has the payment come in?",
+   "names": [
+    "Rohit K.",
+    "Sneha P.",
+    "Imran A.",
+    "Kavya M."
+   ],
+   "vo": "So you ask every sales rep the same thing. Has the payment come in?",
+   "dur": 3.8
+  },
+  {
+   "type": "sheet",
+   "bg": "navy",
+   "headline": "The list is\nweeks old.",
+   "highlight": "weeks old",
+   "title": "outstanding_dec_v4.xlsx",
+   "cols": [
+    "Customer",
+    "Due",
+    "Owner",
+    "Follow-up"
+   ],
+   "rows": [
+    [
+     "Distributor, Pune",
+     "Last month",
+     "Rohit?",
+     "?"
+    ],
+    [
+     "Dealer, Indore",
+     "Overdue",
+     "Sneha",
+     "No reply"
+    ],
+    [
+     "OEM buyer",
+     "Due Fri",
+     "?",
+     "?"
+    ],
+    [
+     "Retailer, Surat",
+     "Long overdue",
+     "Kavya",
+     "Called once"
+    ]
+   ],
+   "flags": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "note": "Last updated when?",
+   "vo": "The outstanding list is a Tally export pasted into Excel. Weeks old. And nobody owns the follow-ups.",
+   "dur": 4.0
+  },
+  {
+   "type": "statement",
+   "bg": "teal",
+   "trans": "wipe",
+   "headline": "Each one,\nowned.",
+   "highlight": "owned",
+   "sub": "Every invoice tracked to paid.",
+   "vo": "What if every invoice had one owner? And a follow-up date nobody can forget.",
+   "dur": 3.2
+  },
+  {
+   "type": "app",
+   "bg": "cream",
+   "trans": "zoom",
+   "product": "Your collections tracker",
+   "headline": "Every invoice,\na next step.",
+   "highlight": "a next step",
+   "nav": [
+    "Outstanding",
+    "Customers",
+    "Follow-ups",
+    "Reports"
+   ],
+   "active": 0,
+   "title": "Outstanding · This week",
+   "rows": [
+    {
+     "name": "Distributor, Pune",
+     "sub": "Owner · Rohit K.",
+     "from": "OVERDUE",
+     "to": "PROMISED"
+    },
+    {
+     "name": "Dealer, Indore",
+     "sub": "Owner · Sneha P.",
+     "from": "NO REPLY",
+     "to": "FOLLOWED UP"
+    },
+    {
+     "name": "OEM buyer",
+     "sub": "Owner · Imran A.",
+     "from": "DUE FRI",
+     "to": "REMINDED"
+    },
+    {
+     "name": "Retailer, Surat",
+     "sub": "Owner · Kavya M.",
+     "from": "OVERDUE",
+     "to": "PAID"
+    }
+   ],
+   "button": "Send reminders",
+   "toast": "Follow-ups scheduled",
+   "vo": "Fine Solves builds it around how you sell. Each invoice gets an owner, a reminder and a status.",
+   "dur": 5.0
+  },
+  {
+   "type": "modules",
+   "bg": "cream",
+   "title": "Your collections",
+   "headline": "Know who owes.\nBefore Monday.",
+   "highlight": "Before Monday",
+   "modules": [
+    "Invoices",
+    "Follow-ups",
+    "Reminders",
+    "Cash view"
+   ],
+   "vo": "So you know who owes what. Before the Monday review, not after it.",
+   "dur": 3.6
+  },
+  {
+   "type": "end",
+   "bg": "cream",
+   "trans": "zoom",
+   "line": "Custom products,\nlive in weeks.",
+   "tag": "CUSTOM PRODUCTS · AI",
+   "cta": "Talk to us",
+   "vo": "Fine Solves. Talk to us at finesolves dot com.",
+   "dur": 3.6
+  }
+ ],
+ "vo_speed": 1.0,
+ "vo_voice": "Sarah"
+}
