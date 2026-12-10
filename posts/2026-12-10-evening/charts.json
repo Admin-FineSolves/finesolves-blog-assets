@@ -1,0 +1,74 @@
+[
+ {
+  "type": "bar",
+  "title": "Supply chain processes trail the rest",
+  "subtitle": "328 senior business leaders in India, Celonis, 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Supply chain: only 'get by'",
+    85
+   ],
+   [
+    "All leaders: only 'get by'",
+    73
+   ],
+   [
+    "Siloed views of one process",
+    65
+   ],
+   [
+    "Manage workflows continuously",
+    31
+   ]
+  ],
+  "highlight": "Supply chain: only 'get by'",
+  "source": "Source: Celonis, 2026 Process Optimization Report: India"
+ },
+ {
+  "type": "column",
+  "title": "Attention now outranks priority",
+  "subtitle": "Share citing each barrier to process mining, 2021 vs 2025",
+  "unit": "%",
+  "series": [
+   "2021",
+   "2025"
+  ],
+  "data": [
+   [
+    "Lack of mgmt attention",
+    26,
+    41
+   ],
+   [
+    "Lack of priority",
+    48,
+    29
+   ],
+   [
+    "Budget constraints",
+    26,
+    24
+   ]
+  ],
+  "source": "Source: Deloitte Global Process Mining Survey 2025, via PEX Network"
+ },
+ {
+  "type": "column",
+  "title": "Touchless orders rose from 33% to 86%",
+  "subtitle": "Orders with no human intervention, Forrester TEI, 2025",
+  "unit": "%",
+  "data": [
+   [
+    "Before process intelligence",
+    33
+   ],
+   [
+    "After process intelligence",
+    86
+   ]
+  ],
+  "highlight": "After process intelligence",
+  "source": "Source: Forrester Consulting, Total Economic Impact of Celonis, June 2025"
+ }
+]
