@@ -1,0 +1,62 @@
+[
+ {
+  "type": "bar",
+  "title": "Plans outrun results: 19% see sustained value",
+  "subtitle": "Indian business leaders, Accenture Pulse of Change 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Plan to raise AI investment",
+    77
+   ],
+   [
+    "Watch AI operating costs more",
+    71
+   ],
+   [
+    "Expect AI returns in 12 months",
+    51
+   ],
+   [
+    "Track compute and inference costs",
+    51
+   ],
+   [
+    "Actively manage those costs",
+    42
+   ],
+   [
+    "Realised sustained AI value",
+    19
+   ]
+  ],
+  "highlight": "Realised sustained AI value",
+  "source": "Source: Accenture Pulse of Change via ANI / webindia123, 10 Dec 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Supply chain gets 20% of agentic priority",
+  "subtitle": "Indian enterprises' top agentic AI area, December 2026",
+  "unit": "%",
+  "data": [
+   [
+    "CX, marketing and sales",
+    56.7
+   ],
+   [
+    "Supply chain and operations",
+    20
+   ],
+   [
+    "Finance, HR and legal",
+    13.3
+   ],
+   [
+    "IT and engineering",
+    10
+   ]
+  ],
+  "highlight": "Supply chain and operations",
+  "source": "Source: Deloitte and Google Cloud, Enterprise Agentic Quotient, via The Tribune / ANI, 7 Dec 2026"
+ }
+]
