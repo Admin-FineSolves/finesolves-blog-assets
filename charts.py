@@ -119,7 +119,8 @@ def line_svg(c):
         x, y = pts[-1]
         out.append(f'<text x="{x+16}" y="{y+6}" font-family="DM" font-weight="500" font-size="19" fill="{INK}">{e(fmt(rows[-1][j+1], unit))} {e(names[j])}</text>')
         x0, y0 = pts[0]
-        out.append(f'<text x="{x0}" y="{y0-16}" text-anchor="middle" font-family="DM" font-weight="500" font-size="17" fill="{INK}">{e(fmt(rows[0][j+1], unit))}</text>')
+        below = ns == 2 and rows[0][j+1] < rows[0][2-j]     # lower series: label under the point
+        out.append(f'<text x="{x0}" y="{y0+32 if below else y0-16}" text-anchor="middle" font-family="DM" font-weight="500" font-size="17" fill="{INK}">{e(fmt(rows[0][j+1], unit))}</text>')
     return "".join(out)
 
 def legend(c):

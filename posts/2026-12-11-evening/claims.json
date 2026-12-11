@@ -1,0 +1,254 @@
+[
+ {
+  "value": "23.9%",
+  "claim": "Finished goods inventory to sales ratio, Indian manufacturing, Q1:2026-27 (also RMI/sales in Q4:2025-26)",
+  "source": "RBI OBICUS 74th round (Q1:2026-27), 7 Oct 2026",
+  "url": "https://rbi.org.in/SCRIPts/PublicationsView.aspx?id=24087"
+ },
+ {
+  "value": "21.0%",
+  "claim": "FGI/sales ratio Q4:2025-26",
+  "source": "RBI OBICUS 74th round (Q1:2026-27), 7 Oct 2026",
+  "url": "https://rbi.org.in/SCRIPts/PublicationsView.aspx?id=24087"
+ },
+ {
+  "value": "26.2%",
+  "claim": "FGI/sales ratio Q1:2025-26",
+  "source": "RBI OBICUS 74th round (Q1:2026-27), 7 Oct 2026",
+  "url": "https://rbi.org.in/SCRIPts/PublicationsView.aspx?id=24087"
+ },
+ {
+  "value": "25.5%",
+  "claim": "Raw material inventory to sales ratio Q1:2026-27 (also RMI Q3:2024-25)",
+  "source": "RBI OBICUS 74th round (Q1:2026-27), 7 Oct 2026",
+  "url": "https://rbi.org.in/SCRIPts/PublicationsView.aspx?id=24087"
+ },
+ {
+  "value": "74.6%",
+  "claim": "Capacity utilisation Q1:2026-27",
+  "source": "RBI OBICUS 74th round (Q1:2026-27), 7 Oct 2026",
+  "url": "https://rbi.org.in/SCRIPts/PublicationsView.aspx?id=24087"
+ },
+ {
+  "value": "24.3%",
+  "claim": "FGI/sales Q3:2024-25",
+  "source": "RBI OBICUS 72nd round (Q3:2025-26), 8 Apr 2026",
+  "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23808"
+ },
+ {
+  "value": "24.7%",
+  "claim": "FGI/sales Q4:2024-25",
+  "source": "RBI OBICUS 72nd round (Q3:2025-26), 8 Apr 2026",
+  "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23808"
+ },
+ {
+  "value": "25.2%",
+  "claim": "FGI/sales Q2:2025-26",
+  "source": "RBI OBICUS 72nd round (Q3:2025-26), 8 Apr 2026",
+  "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23808"
+ },
+ {
+  "value": "23.1%",
+  "claim": "FGI/sales Q3:2025-26",
+  "source": "RBI OBICUS 72nd round (Q3:2025-26), 8 Apr 2026",
+  "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23808"
+ },
+ {
+  "value": "23.4%",
+  "claim": "RMI/sales Q4:2024-25",
+  "source": "RBI OBICUS 72nd round (Q3:2025-26), 8 Apr 2026",
+  "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23808"
+ },
+ {
+  "value": "27.4%",
+  "claim": "RMI/sales Q1:2025-26",
+  "source": "RBI OBICUS 72nd round (Q3:2025-26), 8 Apr 2026",
+  "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23808"
+ },
+ {
+  "value": "20.5%",
+  "claim": "RMI/sales Q2:2025-26",
+  "source": "RBI OBICUS 72nd round (Q3:2025-26), 8 Apr 2026",
+  "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23808"
+ },
+ {
+  "value": "24.5%",
+  "claim": "RMI/sales Q3:2025-26",
+  "source": "RBI OBICUS 72nd round (Q3:2025-26), 8 Apr 2026",
+  "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23808"
+ },
+ {
+  "value": "30%",
+  "claim": "AI can reduce inventory levels by 20 to 30 percent (McKinsey 2024); chemicals first-wave on-hand inventory fell 20 to 30 percent (McKinsey 2026)",
+  "source": "McKinsey, Harnessing the power of AI in distribution operations, 2024",
+  "url": "https://www.mckinsey.com/industries/industrials/our-insights/distribution-blog/harnessing-the-power-of-ai-in-distribution-operations"
+ },
+ {
+  "value": "20%",
+  "claim": "AI can cut logistics costs by 5 to 20 percent",
+  "source": "McKinsey, Harnessing the power of AI in distribution operations, 2024",
+  "url": "https://www.mckinsey.com/industries/industrials/our-insights/distribution-blog/harnessing-the-power-of-ai-in-distribution-operations"
+ },
+ {
+  "value": "8%",
+  "claim": "AI-enabled control tower improved fill rates 5 to 8 percent at a building products distributor",
+  "source": "McKinsey, Harnessing the power of AI in distribution operations, 2024",
+  "url": "https://www.mckinsey.com/industries/industrials/our-insights/distribution-blog/harnessing-the-power-of-ai-in-distribution-operations"
+ },
+ {
+  "value": "15%",
+  "claim": "Median inventory improvement of 11 to 15 percent across about 100 companies with advanced planning systems",
+  "source": "McKinsey, Reinventing business planning with agentic AI, Nov 2026",
+  "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/reinventing-business-planning-with-agentic-ai"
+ },
+ {
+  "value": "2.7",
+  "claim": "Roughly 2.7 percentage points less finished-goods inventory per percentage point of forecast accuracy gained",
+  "source": "McKinsey, Reinventing business planning with agentic AI, Nov 2026",
+  "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/reinventing-business-planning-with-agentic-ai"
+ },
+ {
+  "value": "2.6x",
+  "claim": "Typical advanced planning implementation returned about 2.6 times its investment",
+  "source": "McKinsey, Reinventing business planning with agentic AI, Nov 2026",
+  "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/reinventing-business-planning-with-agentic-ai"
+ },
+ {
+  "value": "13x",
+  "claim": "Top-quartile planning implementations returned about 13 times their investment",
+  "source": "McKinsey, Reinventing business planning with agentic AI, Nov 2026",
+  "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/reinventing-business-planning-with-agentic-ai"
+ },
+ {
+  "value": "42%",
+  "claim": "About 42 percent of organizations report no positive or clearly measurable return from AI in planning",
+  "source": "McKinsey, Reinventing business planning with agentic AI, Nov 2026",
+  "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/reinventing-business-planning-with-agentic-ai"
+ },
+ {
+  "value": "50%",
+  "claim": "Life sciences client cut forecast error by approximately 50 percent",
+  "source": "McKinsey, Reinventing business planning with agentic AI, Nov 2026",
+  "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/reinventing-business-planning-with-agentic-ai"
+ },
+ {
+  "value": "83%",
+  "claim": "83 percent reduction in planner people hours (McKinsey life sciences client); 83% of surveyed orgs spent at least $3 million on planning automation (Gartner)",
+  "source": "McKinsey Nov 2026; Gartner Sep 2026",
+  "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/reinventing-business-planning-with-agentic-ai"
+ },
+ {
+  "value": "67 days",
+  "claim": "Global cash conversion cycle rose to above 67 days in 2025",
+  "source": "Allianz Research, Cash at risk, 16 Jul 2026",
+  "url": "https://www.allianz.com/en/economic_research/insights/publications/specials_fmo/260716-global-dso.html"
+ },
+ {
+  "value": "80%",
+  "claim": "DIO explains almost 80% of the cash conversion cycle level",
+  "source": "Allianz Research, Cash at risk, 16 Jul 2026",
+  "url": "https://www.allianz.com/en/economic_research/insights/publications/specials_fmo/260716-global-dso.html"
+ },
+ {
+  "value": "70 days",
+  "claim": "Asia has the longest cash conversion cycle at 70 days",
+  "source": "Allianz Research, Cash at risk, 16 Jul 2026",
+  "url": "https://www.allianz.com/en/economic_research/insights/publications/specials_fmo/260716-global-dso.html"
+ },
+ {
+  "value": "81%",
+  "claim": "81% of the 5-day CCC rise from the 2022 supply chain shock came from inventories; 81% of operators want to implement AI (inFlow)",
+  "source": "Allianz Research 2026; inFlow 2026",
+  "url": "https://www.allianz.com/en/economic_research/insights/publications/specials_fmo/260716-global-dso.html"
+ },
+ {
+  "value": "$1.7 trillion",
+  "claim": "Inventory distortion (out-of-stocks and overstocks) costs retailers $1.7 trillion a year",
+  "source": "IHL Group, 2026 Inventory Distortion Study",
+  "url": "https://www.ihlservices.com/product/inventory-distortion/"
+ },
+ {
+  "value": "6.2%",
+  "claim": "Inventory distortion equal to 6.2% of global retail sales in 2026",
+  "source": "IHL Group, 2026 Inventory Distortion Study",
+  "url": "https://www.ihlservices.com/product/inventory-distortion/"
+ },
+ {
+  "value": "10.4%",
+  "claim": "Inventory distortion was 10.4% of retail sales in 2021",
+  "source": "IHL Group, 2026 Inventory Distortion Study",
+  "url": "https://www.ihlservices.com/product/inventory-distortion/"
+ },
+ {
+  "value": "85%",
+  "claim": "85% of operators use spreadsheets to track inventory (n=400)",
+  "source": "inFlow, State of Inventory Management 2026",
+  "url": "https://www.inflowinventory.com/blog/state-of-inventory-management-2026/"
+ },
+ {
+  "value": "44%",
+  "claim": "44% of operators experience stockouts at least once a month",
+  "source": "inFlow, State of Inventory Management 2026",
+  "url": "https://www.inflowinventory.com/blog/state-of-inventory-management-2026/"
+ },
+ {
+  "value": "54%",
+  "claim": "54% report holding costs above 10% of inventory value",
+  "source": "inFlow, State of Inventory Management 2026",
+  "url": "https://www.inflowinventory.com/blog/state-of-inventory-management-2026/"
+ },
+ {
+  "value": "10%",
+  "claim": "Holding costs above 10% of inventory value (inFlow); at least 10% of planning decisions autonomously (Gartner)",
+  "source": "inFlow 2026; Gartner Sep 2026",
+  "url": "https://www.inflowinventory.com/blog/state-of-inventory-management-2026/"
+ },
+ {
+  "value": "37.5%",
+  "claim": "37.5% cite overstock as an inventory management challenge",
+  "source": "inFlow, State of Inventory Management 2026",
+  "url": "https://www.inflowinventory.com/blog/state-of-inventory-management-2026/"
+ },
+ {
+  "value": "23%",
+  "claim": "Just 23% of supply chain leaders have a formal supply chain AI strategy (n=120)",
+  "source": "Gartner, 11 Jun 2025",
+  "url": "https://www.gartner.com/en/newsroom/2025-06-11-gartner-survey-shows-just-23-percent-of-supply-chain-organizations-have-a-formal-ai-strategy"
+ },
+ {
+  "value": "55%",
+  "claim": "55% of CSCOs are unclear on AI ROI",
+  "source": "Gartner, 5 Aug 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-08-05-gartner-survey-finds-majority-of-chief-supply-chain-officers-unclear-on-ai-investment-returns"
+ },
+ {
+  "value": "67%",
+  "claim": "67% of supply chain digital investments are now allocated to AI",
+  "source": "Gartner, 5 Aug 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-08-05-gartner-survey-finds-majority-of-chief-supply-chain-officers-unclear-on-ai-investment-returns"
+ },
+ {
+  "value": "5%",
+  "claim": "Only 5% of orgs implementing planning automation will make at least 10% of planning decisions autonomously by 2030",
+  "source": "Gartner, 24 Sep 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030"
+ },
+ {
+  "value": "$3 million",
+  "claim": "83% of surveyed organizations had spent at least $3 million on automating supply chain planning (n=243)",
+  "source": "Gartner, 24 Sep 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030"
+ },
+ {
+  "value": "7.97%",
+  "claim": "India's logistics cost was 7.97% of GDP in FY2023-24",
+  "source": "NCAER Assessment of Logistics Cost in India, via ITLN, Sep 2025",
+  "url": "https://www.itln.in/logistics/indian-logistics-costs-at-797-of-gdp-new-study-reveals-1356654"
+ },
+ {
+  "value": "₹24.01 lakh crore",
+  "claim": "Total logistics cost of ₹24.01 lakh crore in FY2023-24",
+  "source": "NCAER Assessment of Logistics Cost in India, via ITLN, Sep 2025",
+  "url": "https://www.itln.in/logistics/indian-logistics-costs-at-797-of-gdp-new-study-reveals-1356654"
+ }
+]

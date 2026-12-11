@@ -1,0 +1,98 @@
+[
+ {
+  "type": "line",
+  "title": "Factory stock swings quarter to quarter",
+  "subtitle": "Finished goods and raw material inventory as % of sales, India, FY25–FY27",
+  "unit": "%",
+  "series": [
+   "Finished",
+   "Raw mat."
+  ],
+  "data": [
+   [
+    "Q3 FY25",
+    24.3,
+    25.5
+   ],
+   [
+    "Q4 FY25",
+    24.7,
+    23.4
+   ],
+   [
+    "Q1 FY26",
+    26.2,
+    27.4
+   ],
+   [
+    "Q2 FY26",
+    25.2,
+    20.5
+   ],
+   [
+    "Q3 FY26",
+    23.1,
+    24.5
+   ],
+   [
+    "Q4 FY26",
+    21.0,
+    23.9
+   ],
+   [
+    "Q1 FY27",
+    23.9,
+    25.5
+   ]
+  ],
+  "source": "Source: RBI OBICUS, 72nd and 74th rounds, 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Most operators still plan stock by hand",
+  "subtitle": "Share of 400 operators across 30 industries, March 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Track stock in spreadsheets",
+    85
+   ],
+   [
+    "Want to implement AI",
+    81
+   ],
+   [
+    "Holding cost >10% of value",
+    54
+   ],
+   [
+    "Stock out at least monthly",
+    44
+   ],
+   [
+    "Overstock is a challenge",
+    37.5
+   ]
+  ],
+  "highlight": "Track stock in spreadsheets",
+  "source": "Source: inFlow, State of Inventory Management 2026"
+ },
+ {
+  "type": "column",
+  "title": "Top planners earn 13x, typical 2.6x",
+  "subtitle": "Return on advanced planning investment, McKinsey, 2026",
+  "unit": "x",
+  "data": [
+   [
+    "Typical implementation",
+    2.6
+   ],
+   [
+    "Top-quartile implementation",
+    13
+   ]
+  ],
+  "highlight": "Top-quartile implementation",
+  "source": "Source: McKinsey, Reinventing business planning with agentic AI, Nov 2026"
+ }
+]
