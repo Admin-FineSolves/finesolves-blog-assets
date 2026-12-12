@@ -1,0 +1,92 @@
+<p><img src="{{HERO_URL}}" alt="Indic token tax: Indian-language AI messages cost more tokens than English – Fine Solves" width="1200" height="630" style="width:100%;height:auto" /></p>
+<p><strong>The Indic token tax is the extra cost of running AI in Indian languages: the same sentence needs more tokens, and every token is billed. AIM Research's benchmark, released on 8 December 2026, found Indian languages need between 1.17x and 5.64x the tokens of English depending on the model, with Odia reaching 13.31x on some tokenizers.</strong></p>
+<p>This matters now because Indian customers, drivers, distributors and shop-floor staff do not work in English. According to IAMAI and Kantar, 98% of Indian internet users accessed content in Indic languages, and India had 958 million active internet users in 2025. Any company putting an AI agent on WhatsApp orders, dispatch updates or collections calls will pay the Indic token tax on every message. This week also brought Chariot's open-source Indic Shift tokenizer (10 December) and a BHASHINI–LIC agreement to bring Indic-language AI to insurance (9 December).</p>
+<h2>TL;DR</h2>
+<ul>
+<li>AIM Research tested 19 tokenizer families on 12 Indian languages; the best needed 1.17x English tokens, the worst 5.64x.</li>
+<li>Odia is the costliest language on 14 of 19 tokenizers and hits 13.31x on BharatGen's smaller Param-1 models.</li>
+<li>Reading and answering 1 lakh Odia sentences costs ₹134 on Sarvam 105B and ₹91,213 on Claude Fable 5.2 at list price.</li>
+<li>Havon AI's study shows Marathi support costs ₹46,190 a month more than English for 100,000 chats on GPT-4o.</li>
+<li>Chariot, BharatGen and Sarvam tokenizers all sit at 1.39x or below; global families run 1.84x to 5.64x.</li>
+</ul>
+<h2>What is the Indic token tax?</h2>
+<p>The Indic token tax is the extra number of tokens, and therefore extra cost and latency, an AI model needs to process an Indian-language sentence compared with the same sentence in English. Large language models do not read words; they read tokens, small chunks of text cut by a tokenizer trained mostly on English data.</p>
+<p>When a tokenizer has seen little Odia or Punjabi, it breaks those words into many small pieces. AIM Research measured this using the FLORES-200 test set, 1,012 professionally translated sentences per language, and weighted results by first-language speakers in the 2011 Census. Published tokenizers were run directly; GPT-6, Gemini and Claude were counted through each vendor's token-count API, per Analytics India Magazine's report on the benchmark.</p>
+<p>Three costs follow from a higher token count: a larger API bill, slower responses, and less room in the model's context window for your order history, policy documents or product catalogue.</p>
+<h2>Which AI models pay the highest Indic token tax?</h2>
+<p>Global model families pay the most, and Indian-built tokenizers pay the least. Chariot Indic Shift came in lowest at 1.17x, while Zhipu's GLM 5.3 was the highest listed at 5.64x, according to AIM Research's v0.7 results.</p>
+<p><img src="{{CHART_1_URL}}" alt="Chart: Indic token tax by tokenizer family, from 1.17x for Chariot Indic Shift to 5.64x for Zhipu GLM 5.3" width="1200" height="750" style="width:100%;height:auto" /></p>
+<table style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">Tokenizer family</th><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">Builder</th><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">Tokens vs English</th></tr></thead><tbody>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Chariot Indic Shift</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Chariot AI (India)</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">1.17x</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Param-1 7B</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">BharatGen (India)</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">1.18x</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Param2</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">BharatGen (India)</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">1.22x</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Sarvam 30B / 105B</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Sarvam (India)</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">1.39x</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">GPT-4o to GPT-6.2</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">OpenAI</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">1.84x</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Llama 4</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Meta</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">2.33x</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Qwen 3.6 / 3.8</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Alibaba</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">2.40x</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Claude 5.x</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Anthropic</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">2.82x</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">DeepSeek V4 / V3</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">DeepSeek</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">3.08x</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">GLM 5.3</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Zhipu</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">5.64x</td></tr>
+</tbody></table>
+<p><em>Source: AIM Research Indic Token Tax v0.7, measured 6–8 December 2026, via Analytics India Magazine and Let's Data Science.</em></p>
+<p>Two details stand out. Claude needs 1.56x as many tokens as GPT even for English, so part of its Indic gap starts before any Indian script appears, Let's Data Science reported. And the fix is not exotic: Gnani added about 32,000 Indian-script tokens to NVIDIA's Nemotron tokenizer, cutting Hindi from 1.80x to 1.51x and Gujarati from 2.72x to 1.46x. Odia did not move, staying at 12.87x.</p>
+<h2>Which Indian languages cost the most to run on AI?</h2>
+<p>Odia is the most expensive major Indian language almost everywhere, while Hindi is the cheapest. On GPT-4o's tokenizer, Hindi needs 1.57x English tokens and Odia needs 5.01x, a study by Mumbai-based Havon AI found.</p>
+<p><img src="{{CHART_2_URL}}" alt="Chart: Indic token tax per language on GPT-4o, Hindi 1.57x to Odia 5.01x English tokens" width="1200" height="750" style="width:100%;height:auto" /></p>
+<p>The full GPT-4o ladder from the Havon AI paper: Hindi 1.57x, Bengali 1.72x, Gujarati 1.79x, Marathi 1.82x, Telugu 1.94x, Tamil 1.98x, Kannada 1.98x, Punjabi 2.62x and Odia 5.01x. Santali in Ol Chiki script was the worst of all at 13.72x. AIM's benchmark gives a close match for the GPT family on Odia, at 4.99x.</p>
+<p>Language mix changes the picture by model. On Claude 5.x, AIM measured Punjabi at 6.47x, so a Ludhiana-based distributor's Punjabi WhatsApp channel would cost more per message than its Hindi one. The older GPT-4 tokenizer had a median of 4.98x across 25 languages; Sarvam-30B/105B had a median of 1.53x, the Havon paper reports.</p>
+<p><img src="{{INFO_URL}}" alt="Infographic: Indic token tax in 5 numbers, from AIM Research and Havon AI data, December 2026" width="720" style="width:100%;max-width:720px;height:auto" /></p>
+<h2>How much does the Indic token tax add to an AI bill?</h2>
+<p>It depends far more on the model's price than on the language. For 1 lakh Odia sentences read and answered, AIM's rupee calculator puts the list-price cost at ₹134 on Sarvam 105B and ₹91,213 on Claude Fable 5.2.</p>
+<p>AIM is clear that most of that gap is price, not tokenization: Claude Fable 5.2 needs about 5.5x Sarvam's Odia tokens, but its list price is about 72x higher for input and 144x higher for output. For Hindi, the same volume cost ₹123 on Sarvam 105B and ₹39,160 on Claude Fable 5.2, per Let's Data Science's summary of the benchmark. Prices were checked on 6–7 December 2026, before GST and discounts.</p>
+<p>Havon AI's paper models a more familiar workload: 100,000 customer chats a month. On GPT-4o, English support costs ₹56,640 a month and Marathi costs ₹102,829, a gap of ₹46,190 for the same conversations.</p>
+<p><img src="{{CHART_3_URL}}" alt="Chart: monthly cost of 100,000 chats by language, GPT-4o vs Sarvam 105B, in ₹ thousand, Odia 283.6 vs 5.1" width="1200" height="750" style="width:100%;height:auto" /></p>
+<table style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">Language (100,000 chats a month)</th><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">GPT-4o (₹ thousand)</th><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">GPT-5 mini (₹ thousand)</th><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">Sarvam 105B (₹ thousand)</th></tr></thead><tbody>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">English</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">56.6</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">9.4</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">3.6</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Hindi</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">89.1</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">14.9</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">4.7</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Marathi</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">102.8</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">17.1</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">5.0</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Odia</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">283.6</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">47.3</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">5.1</td></tr>
+</tbody></table>
+<p><em>Source: Havon AI, The Indic Token Tax in 2026 (arXiv 2611.13058), Table VII, illustrative list-price estimates.</em></p>
+<p>The lesson for budgeting: a cheaper, Indic-efficient model shrinks the language gap to almost nothing, while a premium global model widens it.</p>
+<h2>Why does this matter for supply chain and operations teams?</h2>
+<p>Because the highest-volume AI use cases in Indian operations run in local languages: order intake, delivery updates, driver instructions, vendor follow-ups and collections. High volume multiplies a small per-message premium into a real line item.</p>
+<p>India's internet is increasingly rural and vernacular. IAMAI and Kantar report that 57% of active internet users are rural, and 44% have already used AI features such as voice search or chatbots. A dealer in Bhubaneswar or a transporter in Rajkot will message in Odia or Gujarati, not English. An agent that handles those messages carries the Indic token tax on every turn of the conversation, including the system prompt and catalogue context it re-reads each time.</p>
+<p>The token count also eats context. If an Odia query costs several times the English tokens, the model holds less order history or SKU data in the same window, which can lower answer quality in multilingual AI deployments, not just raise cost.</p>
+<h2>How should Indian businesses reduce the Indic token tax?</h2>
+<p>Measure your own language mix, then route each language to the most token-efficient model that meets your quality bar. A practical sequence:</p>
+<ol>
+<li><strong>Sample real traffic.</strong> Pull a week of WhatsApp, IVR or email transcripts and count messages by language. Most firms find two or three languages carry most volume.</li>
+<li><strong>Count tokens, not words.</strong> Run those samples through each candidate model's tokenizer or token-count API. AIM's results and code are free to download, and its site includes a rupee calculator.</li>
+<li><strong>Test quality per language.</strong> A cheap tokenizer is useless if answers are wrong. Score 50 to 100 real queries per language with your own reviewers.</li>
+<li><strong>Route by language.</strong> Send high-volume Indian-language traffic to an Indic-efficient model and keep a premium model for hard English or reasoning-heavy cases.</li>
+<li><strong>Keep prompts lean.</strong> Write system prompts in English or compact form, and retrieve only the catalogue rows a query needs.</li>
+<li><strong>Re-check quarterly.</strong> Tokenizers change fast: Chariot reports its Indic Shift uses 50% fewer tokens than Gemma 4, and its 131K version scores 1.25x overall, per AIM's data.</li>
+</ol>
+<p>One caution on Hinglish: AIM found romanised Hindi lowers the multiple on some global models but raises it on several Indian ones, so test the script your customers actually type.</p>
+<h2>What this means for Indian businesses</h2>
+<p>The Indic token tax is now measurable, so it belongs in every AI business case that touches customers, suppliers or field staff. For an Indian language chatbot cost estimate, start with your language split, apply the per-model multiple, then add volume and price. In most cases the bigger saving comes from picking the right model per language, not from forcing users into English.</p>
+<p>Fine Solves is an AI software development company in Ahmedabad that builds custom AI agents and integrations for Indian operations teams. From the way we build, we treat language routing, token budgets and LLM tokenizer testing as design decisions made in week one, not fixes after launch. <a href="https://finesolves.com">Talk to Fine Solves</a> if you are planning multilingual AI for orders, dispatch or support.</p>
+<h2>Frequently asked questions</h2>
+<h3>What is a token in an AI model?</h3>
+<p>A token is the unit of text a language model reads and bills for. Tokenizers split text into pieces that can be whole words, parts of words or single characters. English words often map to one token, while Indian-language words can split into several, which raises cost and response time for the same message.</p>
+<h3>Which Indian language is cheapest to run on AI?</h3>
+<p>Hindi is usually the cheapest. Havon AI's study measured Hindi at 1.57x English tokens on GPT-4o, the lowest of the 25 languages tested, while Odia was 5.01x. Indian-built tokenizers narrow the gap further: AIM Research found Chariot Indic Shift averages 1.17x across 12 languages.</p>
+<h3>Does the Indic token tax mean AI is too expensive for Indian languages?</h3>
+<p>No. The gap is driven mostly by model price, not language. AIM Research priced 1 lakh Hindi sentences at ₹123 on Sarvam 105B. Choosing an Indic-efficient model and routing traffic by language keeps costs close to English levels for most operations workloads.</p>
+<h3>Should we use Indian AI models instead of global ones?</h3>
+<p>Use whichever passes your quality tests at the lowest cost per language. Indian tokenizers from Chariot, BharatGen and Sarvam are the most token-efficient on Indian scripts, but global models may still do better on complex reasoning or English. Many teams route by language and task rather than picking one model.</p>
+<h3>How often should we re-check tokenizer costs?</h3>
+<p>Every quarter, or whenever a vendor releases a new model. AIM's benchmark is versioned (v0.7), Chariot released a new tokenizer on 10 December 2026, and some introductory prices end on 31 December 2026. Token efficiency and list prices are both moving quickly.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark">AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine, 2026</a></li>
+<li><a href="https://letsdatascience.com/news/aim-research-benchmarks-token-costs-of-12-indian-languages-a-85c62434">AIM Research Benchmarks Token Costs of 12 Indian Languages Across 19 Tokenizers — Let's Data Science, 2026</a></li>
+<li><a href="https://analyticsindiamag.com/ai-news/chariot-open-sources-indic-shift-to-reduce-token-use-across-22-indian-languages">Chariot open-sources Indic Shift to reduce token use across 22 Indian languages — Analytics India Magazine, 2026</a></li>
+<li><a href="https://analyticsindiamag.com/ai-news/bhashini-signs-mou-with-lic-to-bring-indic-language-ai-to-insurance">BHASHINI signs MoU with LIC to bring Indic-language AI to insurance — Analytics India Magazine, 2026</a></li>
+<li><a href="https://arxiv.org/pdf/2611.13058">The Indic Token Tax in 2026: Measuring Tokenizer Disparity and Its Cost for the Languages of India — Havon AI, arXiv, 2026</a></li>
+<li><a href="https://yourstory.com/2026/01/indias-internet-user-base-crosses-950-million-2025-iamai-report">India's internet user base crosses 950M in 2025: IAMAI report — YourStory, 2026</a></li>
+<li><a href="https://india.entrepreneur.com/news-and-trends/internet-users-in-india-set-to-cross-900-mn-led-by-indic/485634">Internet users in India set to cross 900 mn led by Indic language adoption (IAMAI–Kantar) — Entrepreneur India, 2025</a></li>
+</ul>
+<p><em>Last updated: 12 December 2026. Published by Fine Solves — an AI software development company in Ahmedabad building custom software and AI systems for Indian businesses. <a href="https://finesolves.com">finesolves.com</a></em></p>
+#end

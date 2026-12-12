@@ -1,0 +1,14 @@
+{
+ "eyebrow": "AI NEWS · INDIA",
+ "title": "The Indic token tax: same message, bigger AI bill",
+ "highlight": "bigger AI bill",
+ "takeaways_title": "Indic token tax in 5 numbers",
+ "takeaways": [
+  "Indian languages need 1.17x to 5.64x English tokens, by model",
+  "Odia hits 13.31x on some tokenizers",
+  "1 lakh Odia replies: ₹134 on Sarvam 105B, ₹91,213 on Claude Fable 5.2",
+  "Marathi chats cost ₹46,190 a month more than English on GPT-4o",
+  "98% of Indian internet users read Indic-language content"
+ ],
+ "source_note": "Sources: AIM Research, Dec 2026; Havon AI (arXiv); IAMAI–Kantar"
+}

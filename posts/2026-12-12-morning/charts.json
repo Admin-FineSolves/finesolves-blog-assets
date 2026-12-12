@@ -1,0 +1,131 @@
+[
+ {
+  "type": "bar",
+  "title": "Same sentence, up to 5.64x the tokens",
+  "subtitle": "Tokens vs English, 12 Indian languages, by tokenizer family, Dec 2026",
+  "unit": "x",
+  "data": [
+   [
+    "Chariot Indic Shift",
+    1.17
+   ],
+   [
+    "BharatGen Param-1 7B",
+    1.18
+   ],
+   [
+    "BharatGen Param2",
+    1.22
+   ],
+   [
+    "Sarvam 30B / 105B",
+    1.39
+   ],
+   [
+    "OpenAI GPT-4o to GPT-6.2",
+    1.84
+   ],
+   [
+    "Meta Llama 4",
+    2.33
+   ],
+   [
+    "Alibaba Qwen 3.6 / 3.8",
+    2.4
+   ],
+   [
+    "Anthropic Claude 5.x",
+    2.82
+   ],
+   [
+    "DeepSeek V4 / V3",
+    3.08
+   ],
+   [
+    "Zhipu GLM 5.3",
+    5.64
+   ]
+  ],
+  "highlight": "Sarvam 30B / 105B",
+  "source": "Source: AIM Research Indic Token Tax v0.7, via Analytics India Magazine and Let's Data Science, 8 Dec 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Odia costs 5.01x English on GPT-4o",
+  "subtitle": "Tokens vs English per language, GPT-4o tokenizer, FLORES-200",
+  "unit": "x",
+  "data": [
+   [
+    "Hindi",
+    1.57
+   ],
+   [
+    "Bengali",
+    1.72
+   ],
+   [
+    "Gujarati",
+    1.79
+   ],
+   [
+    "Marathi",
+    1.82
+   ],
+   [
+    "Telugu",
+    1.94
+   ],
+   [
+    "Tamil",
+    1.98
+   ],
+   [
+    "Kannada",
+    1.98
+   ],
+   [
+    "Punjabi",
+    2.62
+   ],
+   [
+    "Odia",
+    5.01
+   ]
+  ],
+  "highlight": "Odia",
+  "source": "Source: Havon AI, The Indic Token Tax in 2026, arXiv 2611.13058"
+ },
+ {
+  "type": "column",
+  "title": "Model choice moves the bill more than language",
+  "subtitle": "Illustrative monthly cost, 100,000 chats, ₹ thousand",
+  "unit": "",
+  "series": [
+   "GPT-4o",
+   "Sarvam 105B"
+  ],
+  "data": [
+   [
+    "English",
+    56.6,
+    3.6
+   ],
+   [
+    "Hindi",
+    89.1,
+    4.7
+   ],
+   [
+    "Marathi",
+    102.8,
+    5.0
+   ],
+   [
+    "Odia",
+    283.6,
+    5.1
+   ]
+  ],
+  "source": "Source: Havon AI, The Indic Token Tax in 2026, arXiv 2611.13058 (Table VII)"
+ }
+]

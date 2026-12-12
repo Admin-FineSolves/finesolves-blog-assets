@@ -1,0 +1,290 @@
+[
+ {
+  "value": "1.17x",
+  "claim": "Chariot Indic Shift overall token multiple vs English, lowest of 19 families",
+  "source": "AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine (8 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ },
+ {
+  "value": "1.18x",
+  "claim": "BharatGen Param-1 7B overall token multiple vs English",
+  "source": "AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine (8 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ },
+ {
+  "value": "1.22x",
+  "claim": "BharatGen Param2 overall token multiple vs English",
+  "source": "AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine (8 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ },
+ {
+  "value": "1.39x",
+  "claim": "Sarvam 30B/105B overall token multiple vs English",
+  "source": "AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine (8 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ },
+ {
+  "value": "1.84x",
+  "claim": "OpenAI GPT-4o through GPT-6.2 overall token multiple vs English",
+  "source": "AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine (8 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ },
+ {
+  "value": "2.82x",
+  "claim": "Anthropic Claude 5.x overall token multiple vs English, highest of the named families",
+  "source": "AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine (8 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ },
+ {
+  "value": "13.31x",
+  "claim": "Odia token multiple on BharatGen's smaller Param-1 models, highest figure",
+  "source": "AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine (8 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ },
+ {
+  "value": "12.87x",
+  "claim": "Gnani Evon v3.3 Odia token multiple, unchanged from base tokenizer",
+  "source": "AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine (8 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ },
+ {
+  "value": "1.91x",
+  "claim": "Gnani Evon v3.3 overall token multiple",
+  "source": "AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine (8 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ },
+ {
+  "value": "₹134",
+  "claim": "Cost to read and answer 1 lakh Odia sentences on Sarvam 105B at list price",
+  "source": "AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine (8 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ },
+ {
+  "value": "₹91,213",
+  "claim": "Cost to read and answer 1 lakh Odia sentences on Claude Fable 5.2 at list price",
+  "source": "AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine (8 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ },
+ {
+  "value": "5.5x",
+  "claim": "Claude Fable 5.2 needs about 5.5x Sarvam 105B's Odia tokens",
+  "source": "AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine (8 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ },
+ {
+  "value": "72x",
+  "claim": "Claude Fable 5.2 list price about 72x higher than Sarvam 105B for input",
+  "source": "AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine (8 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ },
+ {
+  "value": "144x",
+  "claim": "Claude Fable 5.2 list price about 144x higher than Sarvam 105B for output",
+  "source": "AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine (8 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ },
+ {
+  "value": "5.64x",
+  "claim": "GLM 5.3 (Zhipu) overall token multiple, highest listed",
+  "source": "AIM Research Benchmarks Token Costs of 12 Indian Languages Across 19 Tokenizers — Let's Data Science (8 Dec 2026)",
+  "url": "https://letsdatascience.com/news/aim-research-benchmarks-token-costs-of-12-indian-languages-a-85c62434"
+ },
+ {
+  "value": "2.33x",
+  "claim": "Llama 4 overall token multiple",
+  "source": "AIM Research Benchmarks Token Costs of 12 Indian Languages Across 19 Tokenizers — Let's Data Science (8 Dec 2026)",
+  "url": "https://letsdatascience.com/news/aim-research-benchmarks-token-costs-of-12-indian-languages-a-85c62434"
+ },
+ {
+  "value": "2.40x",
+  "claim": "Qwen 3.6/3.8 overall token multiple",
+  "source": "AIM Research Benchmarks Token Costs of 12 Indian Languages Across 19 Tokenizers — Let's Data Science (8 Dec 2026)",
+  "url": "https://letsdatascience.com/news/aim-research-benchmarks-token-costs-of-12-indian-languages-a-85c62434"
+ },
+ {
+  "value": "3.08x",
+  "claim": "DeepSeek V4/V3 overall token multiple",
+  "source": "AIM Research Benchmarks Token Costs of 12 Indian Languages Across 19 Tokenizers — Let's Data Science (8 Dec 2026)",
+  "url": "https://letsdatascience.com/news/aim-research-benchmarks-token-costs-of-12-indian-languages-a-85c62434"
+ },
+ {
+  "value": "4.99x",
+  "claim": "Odia token multiple on the GPT family",
+  "source": "AIM Research Benchmarks Token Costs of 12 Indian Languages Across 19 Tokenizers — Let's Data Science (8 Dec 2026)",
+  "url": "https://letsdatascience.com/news/aim-research-benchmarks-token-costs-of-12-indian-languages-a-85c62434"
+ },
+ {
+  "value": "6.47x",
+  "claim": "Claude 5.x Punjabi token multiple",
+  "source": "AIM Research Benchmarks Token Costs of 12 Indian Languages Across 19 Tokenizers — Let's Data Science (8 Dec 2026)",
+  "url": "https://letsdatascience.com/news/aim-research-benchmarks-token-costs-of-12-indian-languages-a-85c62434"
+ },
+ {
+  "value": "1.80x",
+  "claim": "Gnani Evon Hindi multiple before adding Indian-script tokens",
+  "source": "AIM Research Benchmarks Token Costs of 12 Indian Languages Across 19 Tokenizers — Let's Data Science (8 Dec 2026)",
+  "url": "https://letsdatascience.com/news/aim-research-benchmarks-token-costs-of-12-indian-languages-a-85c62434"
+ },
+ {
+  "value": "1.51x",
+  "claim": "Gnani Evon v3.3 Hindi multiple after adding Indian-script tokens",
+  "source": "AIM Research Benchmarks Token Costs of 12 Indian Languages Across 19 Tokenizers — Let's Data Science (8 Dec 2026)",
+  "url": "https://letsdatascience.com/news/aim-research-benchmarks-token-costs-of-12-indian-languages-a-85c62434"
+ },
+ {
+  "value": "2.72x",
+  "claim": "Gnani Evon Gujarati multiple before",
+  "source": "AIM Research Benchmarks Token Costs of 12 Indian Languages Across 19 Tokenizers — Let's Data Science (8 Dec 2026)",
+  "url": "https://letsdatascience.com/news/aim-research-benchmarks-token-costs-of-12-indian-languages-a-85c62434"
+ },
+ {
+  "value": "1.46x",
+  "claim": "Gnani Evon v3.3 Gujarati multiple after",
+  "source": "AIM Research Benchmarks Token Costs of 12 Indian Languages Across 19 Tokenizers — Let's Data Science (8 Dec 2026)",
+  "url": "https://letsdatascience.com/news/aim-research-benchmarks-token-costs-of-12-indian-languages-a-85c62434"
+ },
+ {
+  "value": "₹123",
+  "claim": "Sarvam 105B cost for 1 lakh Hindi sentences read and answered",
+  "source": "AIM Research Benchmarks Token Costs of 12 Indian Languages Across 19 Tokenizers — Let's Data Science (8 Dec 2026)",
+  "url": "https://letsdatascience.com/news/aim-research-benchmarks-token-costs-of-12-indian-languages-a-85c62434"
+ },
+ {
+  "value": "₹39,160",
+  "claim": "Claude Fable 5.2 cost for 1 lakh Hindi sentences read and answered",
+  "source": "AIM Research Benchmarks Token Costs of 12 Indian Languages Across 19 Tokenizers — Let's Data Science (8 Dec 2026)",
+  "url": "https://letsdatascience.com/news/aim-research-benchmarks-token-costs-of-12-indian-languages-a-85c62434"
+ },
+ {
+  "value": "1.56x",
+  "claim": "Claude needs 1.56x as many tokens as GPT for English (41,916 vs 26,873)",
+  "source": "AIM Research Benchmarks Token Costs of 12 Indian Languages Across 19 Tokenizers — Let's Data Science (8 Dec 2026)",
+  "url": "https://letsdatascience.com/news/aim-research-benchmarks-token-costs-of-12-indian-languages-a-85c62434"
+ },
+ {
+  "value": "1.25x",
+  "claim": "Chariot's 131K tokenizer version overall multiple",
+  "source": "AIM Research Benchmarks Token Costs of 12 Indian Languages Across 19 Tokenizers — Let's Data Science (8 Dec 2026)",
+  "url": "https://letsdatascience.com/news/aim-research-benchmarks-token-costs-of-12-indian-languages-a-85c62434"
+ },
+ {
+  "value": "50%",
+  "claim": "Chariot Indic Shift 262K uses 50% fewer tokens than Gemma 4 on IN22-Gen",
+  "source": "Chariot open-sources Indic Shift to reduce token use across 22 Indian languages — Analytics India Magazine (10 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/chariot-open-sources-indic-shift-to-reduce-token-use-across-22-indian-languages"
+ },
+ {
+  "value": "1.57x",
+  "claim": "Hindi token multiple vs English on GPT-4o o200k_base",
+  "source": "The Indic Token Tax in 2026: Measuring Tokenizer Disparity and Its Cost for the Languages of India — Havon AI, arXiv 2611.13058",
+  "url": "https://arxiv.org/pdf/2611.13058"
+ },
+ {
+  "value": "1.72x",
+  "claim": "Bengali on GPT-4o",
+  "source": "The Indic Token Tax in 2026: Measuring Tokenizer Disparity and Its Cost for the Languages of India — Havon AI, arXiv 2611.13058",
+  "url": "https://arxiv.org/pdf/2611.13058"
+ },
+ {
+  "value": "1.79x",
+  "claim": "Gujarati on GPT-4o",
+  "source": "The Indic Token Tax in 2026: Measuring Tokenizer Disparity and Its Cost for the Languages of India — Havon AI, arXiv 2611.13058",
+  "url": "https://arxiv.org/pdf/2611.13058"
+ },
+ {
+  "value": "1.82x",
+  "claim": "Marathi on GPT-4o",
+  "source": "The Indic Token Tax in 2026: Measuring Tokenizer Disparity and Its Cost for the Languages of India — Havon AI, arXiv 2611.13058",
+  "url": "https://arxiv.org/pdf/2611.13058"
+ },
+ {
+  "value": "1.94x",
+  "claim": "Telugu on GPT-4o",
+  "source": "The Indic Token Tax in 2026: Measuring Tokenizer Disparity and Its Cost for the Languages of India — Havon AI, arXiv 2611.13058",
+  "url": "https://arxiv.org/pdf/2611.13058"
+ },
+ {
+  "value": "1.98x",
+  "claim": "Tamil and Kannada on GPT-4o",
+  "source": "The Indic Token Tax in 2026: Measuring Tokenizer Disparity and Its Cost for the Languages of India — Havon AI, arXiv 2611.13058",
+  "url": "https://arxiv.org/pdf/2611.13058"
+ },
+ {
+  "value": "2.62x",
+  "claim": "Punjabi on GPT-4o",
+  "source": "The Indic Token Tax in 2026: Measuring Tokenizer Disparity and Its Cost for the Languages of India — Havon AI, arXiv 2611.13058",
+  "url": "https://arxiv.org/pdf/2611.13058"
+ },
+ {
+  "value": "5.01x",
+  "claim": "Odia on GPT-4o",
+  "source": "The Indic Token Tax in 2026: Measuring Tokenizer Disparity and Its Cost for the Languages of India — Havon AI, arXiv 2611.13058",
+  "url": "https://arxiv.org/pdf/2611.13058"
+ },
+ {
+  "value": "13.72x",
+  "claim": "Santali (Ol Chiki) on GPT-4o, worst language",
+  "source": "The Indic Token Tax in 2026: Measuring Tokenizer Disparity and Its Cost for the Languages of India — Havon AI, arXiv 2611.13058",
+  "url": "https://arxiv.org/pdf/2611.13058"
+ },
+ {
+  "value": "4.98x",
+  "claim": "GPT-4 cl100k_base median multiple across 25 languages",
+  "source": "The Indic Token Tax in 2026: Measuring Tokenizer Disparity and Its Cost for the Languages of India — Havon AI, arXiv 2611.13058",
+  "url": "https://arxiv.org/pdf/2611.13058"
+ },
+ {
+  "value": "1.53x",
+  "claim": "Sarvam-30B/105B median multiple across 25 languages",
+  "source": "The Indic Token Tax in 2026: Measuring Tokenizer Disparity and Its Cost for the Languages of India — Havon AI, arXiv 2611.13058",
+  "url": "https://arxiv.org/pdf/2611.13058"
+ },
+ {
+  "value": "₹56,640",
+  "claim": "Illustrative monthly GPT-4o cost for 100,000 English chats",
+  "source": "The Indic Token Tax in 2026: Measuring Tokenizer Disparity and Its Cost for the Languages of India — Havon AI, arXiv 2611.13058",
+  "url": "https://arxiv.org/pdf/2611.13058"
+ },
+ {
+  "value": "₹102,829",
+  "claim": "Illustrative monthly GPT-4o cost for 100,000 Marathi chats",
+  "source": "The Indic Token Tax in 2026: Measuring Tokenizer Disparity and Its Cost for the Languages of India — Havon AI, arXiv 2611.13058",
+  "url": "https://arxiv.org/pdf/2611.13058"
+ },
+ {
+  "value": "₹46,190",
+  "claim": "Marathi costs this much more per month than English on GPT-4o for 100,000 chats",
+  "source": "The Indic Token Tax in 2026: Measuring Tokenizer Disparity and Its Cost for the Languages of India — Havon AI, arXiv 2611.13058",
+  "url": "https://arxiv.org/pdf/2611.13058"
+ },
+ {
+  "value": "958 million",
+  "claim": "Active internet users in India in 2025 (IAMAI–Kantar)",
+  "source": "India's internet user base crosses 950 million in 2025: IAMAI report — YourStory",
+  "url": "https://yourstory.com/2026/01/indias-internet-user-base-crosses-950-million-2025-iamai-report"
+ },
+ {
+  "value": "57%",
+  "claim": "Rural share of India's active internet users in 2025",
+  "source": "India's internet user base crosses 950 million in 2025: IAMAI report — YourStory",
+  "url": "https://yourstory.com/2026/01/indias-internet-user-base-crosses-950-million-2025-iamai-report"
+ },
+ {
+  "value": "44%",
+  "claim": "Internet users who have engaged with AI-enabled features such as voice search and chatbots",
+  "source": "India's internet user base crosses 950 million in 2025: IAMAI report — YourStory",
+  "url": "https://yourstory.com/2026/01/indias-internet-user-base-crosses-950-million-2025-iamai-report"
+ },
+ {
+  "value": "98%",
+  "claim": "Indian internet users who accessed content in Indic languages (IAMAI–Kantar ICUBE 2024)",
+  "source": "Internet users in India set to cross 900 mn led by Indic language adoption (IAMAI–Kantar) — Entrepreneur India (2025)",
+  "url": "https://india.entrepreneur.com/news-and-trends/internet-users-in-india-set-to-cross-900-mn-led-by-indic/485634"
+ },
+ {
+  "value": "1 lakh",
+  "claim": "Volume used in AIM's rupee cost comparison: 1 lakh (100,000) sentences read and answered",
+  "source": "AIM Research publishes Indic Token Tax benchmark — Analytics India Magazine (8 Dec 2026)",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ }
+]
