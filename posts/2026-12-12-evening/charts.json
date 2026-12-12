@@ -1,0 +1,14 @@
+[
+ {"type":"bar","title":"Visibility stops at tier-one suppliers",
+  "subtitle":"Share of companies, global supply chain leader surveys, 2025",
+  "unit":"%",
+  "data":[["See tier-one supplier risk",95],["See tier two or beyond",42],["Plan big digital investment",25],["Run AI tools at scale",19],["Fully integrate scenario plans",19]],
+  "highlight":"See tier two or beyond",
+  "source":"Source: McKinsey Supply chain risk pulse 2025; Gartner (scenario planning), May 2025"},
+ {"type":"column","title":"Small firms pay double for logistics",
+  "subtitle":"Logistics cost as % of output by firm turnover, India FY24",
+  "unit":"%",
+  "data":[["Turnover up to ₹5 crore",16.9],["Turnover above ₹250 crore",7.6],["India average (% of GDP)",7.97]],
+  "highlight":"Turnover up to ₹5 crore",
+  "source":"Source: NCAER for DPIIT, Logistics Cost in India, Sept 2025"}
+]

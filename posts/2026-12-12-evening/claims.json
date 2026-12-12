@@ -1,0 +1,248 @@
+[
+ {
+  "value": "95%",
+  "claim": "Have visibility into at least tier-one supplier risks",
+  "source": "McKinsey, Supply chain risk pulse 2025 (2 Dec 2025)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/supply-chain-risk-survey"
+ },
+ {
+  "value": "42%",
+  "claim": "Extend visibility to tier two or beyond",
+  "source": "McKinsey, Supply chain risk pulse 2025 (2 Dec 2025)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/supply-chain-risk-survey"
+ },
+ {
+  "value": "58%",
+  "claim": "Have mapped tier-two suppliers",
+  "source": "McKinsey, Supply chain risk pulse 2025 (2 Dec 2025)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/supply-chain-risk-survey"
+ },
+ {
+  "value": "47%",
+  "claim": "Share planning major digital supply chain investments, previous year",
+  "source": "McKinsey, Supply chain risk pulse 2025 (2 Dec 2025)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/supply-chain-risk-survey"
+ },
+ {
+  "value": "25%",
+  "claim": "Share planning major digital supply chain investments, 2025",
+  "source": "McKinsey, Supply chain risk pulse 2025 (2 Dec 2025)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/supply-chain-risk-survey"
+ },
+ {
+  "value": "19%",
+  "claim": "Deploying AI tools at scale (McKinsey 2025); also Gartner: fully integrate scenario planning",
+  "source": "McKinsey, Supply chain risk pulse 2025 (2 Dec 2025)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/supply-chain-risk-survey"
+ },
+ {
+  "value": "82%",
+  "claim": "Say supply chains affected by new tariffs",
+  "source": "McKinsey, Supply chain risk pulse 2025 (2 Dec 2025)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/supply-chain-risk-survey"
+ },
+ {
+  "value": "40%",
+  "claim": "Had APS systems in deployment last year (2024)",
+  "source": "McKinsey, Supply chain risk pulse 2025 (2 Dec 2025)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/supply-chain-risk-survey"
+ },
+ {
+  "value": "60%",
+  "claim": "Comprehensive visibility of tier-one suppliers, 2024",
+  "source": "McKinsey, Supply chains: Still vulnerable (2024 survey)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/supply-chain-risk-survey-2024"
+ },
+ {
+  "value": "10%",
+  "claim": "Completed APS deployments, 2024",
+  "source": "McKinsey, Supply chains: Still vulnerable (2024 survey)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/supply-chain-risk-survey-2024"
+ },
+ {
+  "value": "15%",
+  "claim": "APS implementations haven't met business objectives",
+  "source": "McKinsey, Supply chains: Still vulnerable (2024 survey)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/supply-chain-risk-survey-2024"
+ },
+ {
+  "value": "90%",
+  "claim": "Say companies lack sufficient digital talent",
+  "source": "McKinsey, Supply chains: Still vulnerable (2024 survey)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/supply-chain-risk-survey-2024"
+ },
+ {
+  "value": "29%",
+  "claim": "Supply chain orgs with at least 3 of 5 future-ready characteristics",
+  "source": "Gartner press release, 18 Feb 2025",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2025-02-18-gartner-survey-shows-only-29-percent-of-supply-chain-organizations-have-built-necessary-capabilities-to-deliver-on-future-performance"
+ },
+ {
+  "value": "5%",
+  "claim": "By 2030 only 5% of orgs with planning automation will make 10%+ of planning decisions autonomously",
+  "source": "Gartner press release, 24 Sep 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030"
+ },
+ {
+  "value": "83%",
+  "claim": "Of surveyed orgs had spent at least $3 million on planning automation",
+  "source": "Gartner press release, 24 Sep 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030"
+ },
+ {
+  "value": "$3 million",
+  "claim": "Spend threshold",
+  "source": "Gartner press release, 24 Sep 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030"
+ },
+ {
+  "value": "51%",
+  "claim": "Spent $3 million to $10 million",
+  "source": "Gartner press release, 24 Sep 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030"
+ },
+ {
+  "value": "$10 million",
+  "claim": "Upper spend band",
+  "source": "Gartner press release, 24 Sep 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030"
+ },
+ {
+  "value": "26,225",
+  "claim": "Disruption alerts in 2025",
+  "source": "Resilinc, EventWatchAI 2025 Annual Supply Chain Report",
+  "url": "https://resilinc.ai/wp-content/uploads/2026/02/illumination-2025-annual-supply-chain-report.pdf"
+ },
+ {
+  "value": "38%",
+  "claim": "Disruption alerts up 38% YoY in 2025",
+  "source": "Resilinc, EventWatchAI 2025 Annual Supply Chain Report",
+  "url": "https://resilinc.ai/wp-content/uploads/2026/02/illumination-2025-annual-supply-chain-report.pdf"
+ },
+ {
+  "value": "37%",
+  "claim": "Automotive disruption alerts up YoY",
+  "source": "Resilinc, EventWatchAI 2025 Annual Supply Chain Report",
+  "url": "https://resilinc.ai/wp-content/uploads/2026/02/illumination-2025-annual-supply-chain-report.pdf"
+ },
+ {
+  "value": "35%",
+  "claim": "Healthcare disruption alerts up YoY",
+  "source": "Resilinc, EventWatchAI 2025 Annual Supply Chain Report",
+  "url": "https://resilinc.ai/wp-content/uploads/2026/02/illumination-2025-annual-supply-chain-report.pdf"
+ },
+ {
+  "value": "3–5%",
+  "claim": "Logistics cost reduction for adopters of true control towers",
+  "source": "Accenture, Supply chain control tower",
+  "url": "https://www.accenture.com/in-en/insights/consulting/supply-chain-control-tower"
+ },
+ {
+  "value": "5–15%",
+  "claim": "Inventory reduction",
+  "source": "Accenture, Supply chain control tower",
+  "url": "https://www.accenture.com/in-en/insights/consulting/supply-chain-control-tower"
+ },
+ {
+  "value": "10–20%",
+  "claim": "Labour efficiency improvement",
+  "source": "Accenture, Supply chain control tower",
+  "url": "https://www.accenture.com/in-en/insights/consulting/supply-chain-control-tower"
+ },
+ {
+  "value": "1%",
+  "claim": "Revenue increase up to 1% via reduced lost sales",
+  "source": "Accenture, Supply chain control tower",
+  "url": "https://www.accenture.com/in-en/insights/consulting/supply-chain-control-tower"
+ },
+ {
+  "value": "72%",
+  "claim": "Supply chain masters who believe control tower capabilities critical",
+  "source": "Accenture, Supply chain control tower",
+  "url": "https://www.accenture.com/in-en/insights/consulting/supply-chain-control-tower"
+ },
+ {
+  "value": "200 crore",
+  "claim": "ULIP API transactions, more than 200 crore",
+  "source": "PIB, Ministry of Commerce & Industry, 15 Nov 2025 (ULIP)",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190280"
+ },
+ {
+  "value": "7.97%",
+  "claim": "India logistics cost as share of GDP FY24",
+  "source": "PIB, Ministry of Commerce & Industry, 20 Sep 2025 (logistics cost)",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168995"
+ },
+ {
+  "value": "13–14%",
+  "claim": "Older commonly cited estimate",
+  "source": "PIB, Ministry of Commerce & Industry, 20 Sep 2025 (logistics cost)",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168995"
+ },
+ {
+  "value": "₹24.01 lakh crore",
+  "claim": "Total logistics cost FY2023-24",
+  "source": "NCAER for DPIIT, Logistics Cost in India study, Sept 2025",
+  "url": "https://ncaer.org/wp-content/uploads/2025/09/NCAER_Logistic_Study_Report_Sept2025.pdf"
+ },
+ {
+  "value": "16.9%",
+  "claim": "Logistics cost as % of output, firms with turnover up to ₹5 crore",
+  "source": "NCAER for DPIIT, Logistics Cost in India study, Sept 2025",
+  "url": "https://ncaer.org/wp-content/uploads/2025/09/NCAER_Logistic_Study_Report_Sept2025.pdf"
+ },
+ {
+  "value": "₹5 crore",
+  "claim": "Turnover threshold, smallest firms",
+  "source": "NCAER for DPIIT, Logistics Cost in India study, Sept 2025",
+  "url": "https://ncaer.org/wp-content/uploads/2025/09/NCAER_Logistic_Study_Report_Sept2025.pdf"
+ },
+ {
+  "value": "7.6%",
+  "claim": "Logistics cost as % of output, firms above ₹250 crore",
+  "source": "NCAER for DPIIT, Logistics Cost in India study, Sept 2025",
+  "url": "https://ncaer.org/wp-content/uploads/2025/09/NCAER_Logistic_Study_Report_Sept2025.pdf"
+ },
+ {
+  "value": "₹250 crore",
+  "claim": "Turnover threshold, largest firms",
+  "source": "NCAER for DPIIT, Logistics Cost in India study, Sept 2025",
+  "url": "https://ncaer.org/wp-content/uploads/2025/09/NCAER_Logistic_Study_Report_Sept2025.pdf"
+ },
+ {
+  "value": "24.8%",
+  "claim": "Storage and warehousing share of logistics cost",
+  "source": "NCAER for DPIIT, Logistics Cost in India study, Sept 2025",
+  "url": "https://ncaer.org/wp-content/uploads/2025/09/NCAER_Logistic_Study_Report_Sept2025.pdf"
+ },
+ {
+  "value": "41.7%",
+  "claim": "Road freight share of total logistics cost",
+  "source": "NCAER for DPIIT, Logistics Cost in India study, Sept 2025",
+  "url": "https://ncaer.org/wp-content/uploads/2025/09/NCAER_Logistic_Study_Report_Sept2025.pdf"
+ },
+ {
+  "value": "19%",
+  "claim": "Only 19% of organizations fully integrate scenario planning into supply chain strategies (506 leaders, Dec 2024)",
+  "source": "Gartner press release, 19 May 2025",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2025-05-19-gartner-says-supply-chain-leaders-should-prioritize-advanced-data-visibility-and-scenario-planning-to-drive-competitive-advantage-amid-global-uncertainty"
+ },
+ {
+  "value": "20%",
+  "claim": "Upper end of 10–20% labour efficiency improvement",
+  "source": "Accenture, Supply chain control tower",
+  "url": "https://www.accenture.com/in-en/insights/consulting/supply-chain-control-tower"
+ },
+ {
+  "value": "15%",
+  "claim": "Upper end of 5–15% inventory reduction (also McKinsey 2024: 15% APS missed objectives)",
+  "source": "Accenture, Supply chain control tower",
+  "url": "https://www.accenture.com/in-en/insights/consulting/supply-chain-control-tower"
+ },
+ {
+  "value": "14%",
+  "claim": "Upper end of older commonly cited 13–14% of GDP estimate",
+  "source": "PIB, 20 Sep 2025",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168995"
+ }
+]
