@@ -1,0 +1,70 @@
+[
+ {
+  "type": "bar",
+  "title": "Steel inputs and containers led November growth",
+  "subtitle": "Rail freight loading growth by commodity, Nov 2026 vs Nov 2025",
+  "unit": "%",
+  "data": [
+   [
+    "Steel-plant raw materials",
+    11.5
+   ],
+   [
+    "Domestic containers",
+    8.6
+   ],
+   [
+    "Domestic coal",
+    8.6
+   ],
+   [
+    "Foodgrain",
+    6.6
+   ],
+   [
+    "Imported coal",
+    3.9
+   ],
+   [
+    "Total loading",
+    3.63
+   ],
+   [
+    "Clinker",
+    3.4
+   ],
+   [
+    "Iron ore",
+    2.6
+   ],
+   [
+    "Mineral oil",
+    1.7
+   ]
+  ],
+  "highlight": "Total loading",
+  "source": "Source: Ministry of Railways data via Maritime Gateway, 7 Dec 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Rail's cost edge depends on the terminal",
+  "subtitle": "Approx. door-to-door cost advantage over road, India, 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Legacy rail",
+    12
+   ],
+   [
+    "Dedicated freight corridor",
+    25
+   ],
+   [
+    "DFC + MMLP interchange",
+    43
+   ]
+  ],
+  "highlight": "DFC + MMLP interchange",
+  "source": "Source: Knight Frank India, Fast-tracking MMLPs to enable modal shift, 2026"
+ }
+]
