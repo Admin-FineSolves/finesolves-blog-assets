@@ -1,0 +1,14 @@
+[
+ {"type":"bar","title":"Only 4% of Indian firms have AI-ready data",
+  "subtitle":"How ready is enterprise data to support AI at scale? Indian businesses, 2026",
+  "unit":"%",
+  "data":[["Partially ready",58],["Mostly ready",30],["Fully ready",4]],
+  "highlight":"Fully ready",
+  "source":"Source: Dun & Bradstreet AI Momentum Survey for India, Q3 2026"},
+ {"type":"bar","title":"Supply chain data is where AI breaks",
+  "subtitle":"Share of manufacturers reporting each data problem, 2025",
+  "unit":"%",
+  "data":[["Can't find alternative suppliers",70],["Can't spot supply chain efficiencies",65],["Duplicate data across systems",54],["Data siloed in separate tools",51],["Seen AI projects fail on bad data",44],["Distrust supply chain data",41]],
+  "highlight":"Seen AI projects fail on bad data",
+  "source":"Source: Dun & Bradstreet Manufacturing Pulse Survey 2025"}
+]

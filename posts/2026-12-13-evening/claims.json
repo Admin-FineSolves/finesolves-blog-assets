@@ -1,0 +1,212 @@
+[
+ {
+  "value": "63%",
+  "claim": "Organizations that do not have, or are unsure if they have, the right data management practices for AI",
+  "source": "Gartner, Lack of AI-Ready Data Puts AI Projects at Risk (press release, 26 Feb 2025)",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2025-02-26-lack-of-ai-ready-data-puts-ai-projects-at-risk"
+ },
+ {
+  "value": "60%",
+  "claim": "Share of AI projects unsupported by AI-ready data that Gartner predicts will be abandoned through 2026",
+  "source": "Gartner, Lack of AI-Ready Data Puts AI Projects at Risk (press release, 26 Feb 2025)",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2025-02-26-lack-of-ai-ready-data-puts-ai-projects-at-risk"
+ },
+ {
+  "value": "$12.9 million",
+  "claim": "Average annual cost of poor data quality per organization (Gartner research, 2020)",
+  "source": "Gartner, Data Quality: Best Practices for Accurate Insights",
+  "url": "https://www.gartner.com/en/data-analytics/topics/data-quality"
+ },
+ {
+  "value": "59%",
+  "claim": "Organizations that do not measure data quality (Gartner surveys)",
+  "source": "Gartner, Data Quality: Best Practices for Accurate Insights",
+  "url": "https://www.gartner.com/en/data-analytics/topics/data-quality"
+ },
+ {
+  "value": "4%",
+  "claim": "Indian businesses saying enterprise data is fully ready to support AI at scale",
+  "source": "Dun & Bradstreet AI Momentum Survey for India, Q3 2026 (via CXOToday, 4 Aug 2026)",
+  "url": "https://cxotoday.com/research/indian-firms-rush-into-ai-but-96-lack-data-readiness/"
+ },
+ {
+  "value": "30%",
+  "claim": "Indian businesses saying data is mostly ready for AI",
+  "source": "Dun & Bradstreet AI Momentum Survey for India, Q3 2026 (via CXOToday, 4 Aug 2026)",
+  "url": "https://cxotoday.com/research/indian-firms-rush-into-ai-but-96-lack-data-readiness/"
+ },
+ {
+  "value": "58%",
+  "claim": "Indian businesses saying data is partially ready for AI",
+  "source": "Dun & Bradstreet AI Momentum Survey for India, Q3 2026 (via CXOToday, 4 Aug 2026)",
+  "url": "https://cxotoday.com/research/indian-firms-rush-into-ai-but-96-lack-data-readiness/"
+ },
+ {
+  "value": "19%",
+  "claim": "Indian businesses that have operationalised AI across multiple core processes",
+  "source": "Dun & Bradstreet AI Momentum Survey for India, Q3 2026 (via CXOToday, 4 Aug 2026)",
+  "url": "https://cxotoday.com/research/indian-firms-rush-into-ai-but-96-lack-data-readiness/"
+ },
+ {
+  "value": "7%",
+  "claim": "Indian businesses deploying agentic AI workflows",
+  "source": "Dun & Bradstreet AI Momentum Survey for India, Q3 2026 (via CXOToday, 4 Aug 2026)",
+  "url": "https://cxotoday.com/research/indian-firms-rush-into-ai-but-96-lack-data-readiness/"
+ },
+ {
+  "value": "69%",
+  "claim": "Indian businesses expecting AI investment to rise (moderate or significant)",
+  "source": "Dun & Bradstreet AI Momentum Survey for India, Q3 2026 (via CXOToday, 4 Aug 2026)",
+  "url": "https://cxotoday.com/research/indian-firms-rush-into-ai-but-96-lack-data-readiness/"
+ },
+ {
+  "value": "85%",
+  "claim": "Indian organisations deploying AI in workflows beyond the pilot stage",
+  "source": "Kyndryl 2026 Readiness report (via Business Today, 11 Dec 2026)",
+  "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/indias-ai-adoption-paradox-high-deployment-low-readiness-says-kyndryls-xerxes-cooper-572583-2026-12-11"
+ },
+ {
+  "value": "59%",
+  "claim": "Indian organisations saying tech environments need significant re-architecture for AI at scale",
+  "source": "Kyndryl 2026 Readiness report (via Business Today, 11 Dec 2026)",
+  "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/indias-ai-adoption-paradox-high-deployment-low-readiness-says-kyndryls-xerxes-cooper-572583-2026-12-11"
+ },
+ {
+  "value": "80%",
+  "claim": "Nearly 80% of enterprises say limited data access constrains AI and data initiatives",
+  "source": "Cloudera, The Data Readiness Index 2026 (14 Apr 2026)",
+  "url": "https://cloudera.com/about/news-and-blogs/press-releases/2026-04-14-nearly-80-percent-of-enterprises-say-ai-is-held-back-by-data-access-challenges-cloudera-report-finds.html"
+ },
+ {
+  "value": "22%",
+  "claim": "Data quality is the top reason AI initiatives fall short (22%)",
+  "source": "Cloudera, The Data Readiness Index 2026 (14 Apr 2026)",
+  "url": "https://cloudera.com/about/news-and-blogs/press-releases/2026-04-14-nearly-80-percent-of-enterprises-say-ai-is-held-back-by-data-access-challenges-cloudera-report-finds.html"
+ },
+ {
+  "value": "18%",
+  "claim": "Enterprises saying their data is fully governed",
+  "source": "Cloudera, The Data Readiness Index 2026 (14 Apr 2026)",
+  "url": "https://cloudera.com/about/news-and-blogs/press-releases/2026-04-14-nearly-80-percent-of-enterprises-say-ai-is-held-back-by-data-access-challenges-cloudera-report-finds.html"
+ },
+ {
+  "value": "84%",
+  "claim": "Enterprises confident in data accuracy, completeness and alignment",
+  "source": "Cloudera, The Data Readiness Index 2026 (14 Apr 2026)",
+  "url": "https://cloudera.com/about/news-and-blogs/press-releases/2026-04-14-nearly-80-percent-of-enterprises-say-ai-is-held-back-by-data-access-challenges-cloudera-report-finds.html"
+ },
+ {
+  "value": "87%",
+  "claim": "Data and analytics leaders who perceive their data as AI-ready",
+  "source": "Precisely & Drexel LeBow, 2026 State of Data Integrity and AI Readiness",
+  "url": "https://www.lebow.drexel.edu/sites/default/files/2026-01/lebow-precisely-state-data-integrity-ai-readiness-2026.pdf"
+ },
+ {
+  "value": "43%",
+  "claim": "Leaders naming data as their biggest AI-readiness obstacle",
+  "source": "Precisely & Drexel LeBow, 2026 State of Data Integrity and AI Readiness",
+  "url": "https://www.lebow.drexel.edu/sites/default/files/2026-01/lebow-precisely-state-data-integrity-ai-readiness-2026.pdf"
+ },
+ {
+  "value": "48%",
+  "claim": "Organisations that have not implemented programs to govern data used for AI",
+  "source": "Precisely & Drexel LeBow, 2026 State of Data Integrity and AI Readiness",
+  "url": "https://www.lebow.drexel.edu/sites/default/files/2026-01/lebow-precisely-state-data-integrity-ai-readiness-2026.pdf"
+ },
+ {
+  "value": "71%",
+  "claim": "Organisations with data governance reporting high trust in their data",
+  "source": "Precisely & Drexel LeBow, 2026 State of Data Integrity and AI Readiness",
+  "url": "https://www.lebow.drexel.edu/sites/default/files/2026-01/lebow-precisely-state-data-integrity-ai-readiness-2026.pdf"
+ },
+ {
+  "value": "50%",
+  "claim": "Organisations without data governance reporting high trust in their data",
+  "source": "Precisely & Drexel LeBow, 2026 State of Data Integrity and AI Readiness",
+  "url": "https://www.lebow.drexel.edu/sites/default/files/2026-01/lebow-precisely-state-data-integrity-ai-readiness-2026.pdf"
+ },
+ {
+  "value": "41%",
+  "claim": "Manufacturers who actively distrust the data they use for supply chain operations",
+  "source": "Dun & Bradstreet Manufacturing Pulse Survey 2025",
+  "url": "https://www.dnb.co.uk/blog/supplier-risk/manufacturing-data-quality-ai-failure-gap.html"
+ },
+ {
+  "value": "44%",
+  "claim": "Manufacturers who have seen AI projects fail due to poor data quality",
+  "source": "Dun & Bradstreet Manufacturing Pulse Survey 2025",
+  "url": "https://www.dnb.co.uk/blog/supplier-risk/manufacturing-data-quality-ai-failure-gap.html"
+ },
+ {
+  "value": "70%",
+  "claim": "Manufacturers unable to find alternative suppliers with current data",
+  "source": "Dun & Bradstreet Manufacturing Pulse Survey 2025",
+  "url": "https://www.dnb.co.uk/blog/supplier-risk/manufacturing-data-quality-ai-failure-gap.html"
+ },
+ {
+  "value": "65%",
+  "claim": "Manufacturers unable to use data to identify supply chain efficiencies",
+  "source": "Dun & Bradstreet Manufacturing Pulse Survey 2025",
+  "url": "https://www.dnb.co.uk/blog/supplier-risk/manufacturing-data-quality-ai-failure-gap.html"
+ },
+ {
+  "value": "54%",
+  "claim": "Manufacturers struggling with duplicate data across several systems",
+  "source": "Dun & Bradstreet Manufacturing Pulse Survey 2025",
+  "url": "https://www.dnb.co.uk/blog/supplier-risk/manufacturing-data-quality-ai-failure-gap.html"
+ },
+ {
+  "value": "51%",
+  "claim": "Manufacturers whose data is siloed in disparate tools and systems",
+  "source": "Dun & Bradstreet Manufacturing Pulse Survey 2025",
+  "url": "https://www.dnb.co.uk/blog/supplier-risk/manufacturing-data-quality-ai-failure-gap.html"
+ },
+ {
+  "value": "36%",
+  "claim": "Manufacturers who feel they can make informed decisions with existing data",
+  "source": "Dun & Bradstreet Manufacturing Pulse Survey 2025",
+  "url": "https://www.dnb.co.uk/blog/supplier-risk/manufacturing-data-quality-ai-failure-gap.html"
+ },
+ {
+  "value": "49%",
+  "claim": "Respondents still struggling with supplier data inconsistencies",
+  "source": "Verdantis MRO data survey (via Smart Industry, 17 Oct 2025)",
+  "url": "https://smartindustry.com/industry-news/news/55323869/survey-data-quality-issues-costing-manufacturers-billions"
+ },
+ {
+  "value": "26%",
+  "claim": "Manufacturing organizations lacking basic supply chain integration",
+  "source": "Verdantis MRO data survey (via Smart Industry, 17 Oct 2025)",
+  "url": "https://smartindustry.com/industry-news/news/55323869/survey-data-quality-issues-costing-manufacturers-billions"
+ },
+ {
+  "value": "$125,000",
+  "claim": "Downtime cost per hour across industrial businesses",
+  "source": "Verdantis MRO data survey (via Smart Industry, 17 Oct 2025)",
+  "url": "https://smartindustry.com/industry-news/news/55323869/survey-data-quality-issues-costing-manufacturers-billions"
+ },
+ {
+  "value": "89%",
+  "claim": "Data and analytics leaders saying they must modernise data strategies for AI to deliver impact",
+  "source": "Salesforce State of Data and Analytics, India findings (via Telangana Today/IANS, 15 Dec 2025)",
+  "url": "https://telanganatoday.com/89-of-indian-firms-need-data-overhaul-to-unlock-ai-value-report"
+ },
+ {
+  "value": "94%",
+  "claim": "Leaders with AI in production reporting inaccurate or misleading outputs",
+  "source": "Salesforce State of Data and Analytics, India findings (via Telangana Today/IANS, 15 Dec 2025)",
+  "url": "https://telanganatoday.com/89-of-indian-firms-need-data-overhaul-to-unlock-ai-value-report"
+ },
+ {
+  "value": "60%",
+  "claim": "Indian tax and finance leaders identifying insufficient AI-ready data as a significant barrier",
+  "source": "EY 2026 Tax and Finance Operations Survey, India findings (via The Federal, 2 Dec 2026)",
+  "url": "https://thefederal.com/category/business/indias-ai-ambitions-run-into-data-and-talent-roadblocks-ey-survey-finds-264755"
+ },
+ {
+  "value": "53%",
+  "claim": "Indian tax and finance leaders citing lack of talent to build, deploy and govern AI",
+  "source": "EY 2026 Tax and Finance Operations Survey, India findings (via The Federal, 2 Dec 2026)",
+  "url": "https://thefederal.com/category/business/indias-ai-ambitions-run-into-data-and-talent-roadblocks-ey-survey-finds-264755"
+ }
+]
