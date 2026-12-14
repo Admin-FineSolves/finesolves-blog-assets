@@ -1,0 +1,62 @@
+[
+ {
+  "type": "bar",
+  "title": "Supplier visibility fades after tier 1",
+  "subtitle": "Share of companies with each level of supplier risk visibility, 2024–2025",
+  "unit": "%",
+  "data": [
+   [
+    "See tier-1 supplier risks",
+    95
+   ],
+   [
+    "Mapped tier-2 suppliers",
+    58
+   ],
+   [
+    "Visibility to tier 2 or beyond",
+    42
+   ],
+   [
+    "Analyse to tier 4 and beyond",
+    17.1
+   ]
+  ],
+  "highlight": "Visibility to tier 2 or beyond",
+  "source": "Sources: McKinsey Supply Chain Risk Pulse 2025; BCI Supply Chain Resilience Report 2024"
+ },
+ {
+  "type": "bar",
+  "title": "China dominates India's critical input imports",
+  "subtitle": "China's share of India's imports by category, 2025 and 2025-26",
+  "unit": "%",
+  "data": [
+   [
+    "Antibiotic APIs",
+    86.1
+   ],
+   [
+    "Nitrogen heterocyclic APIs",
+    76.4
+   ],
+   [
+    "Organic chemicals",
+    44
+   ],
+   [
+    "Electronics",
+    43
+   ],
+   [
+    "Machinery and computers",
+    40
+   ],
+   [
+    "All imports",
+    16
+   ]
+  ],
+  "highlight": "Antibiotic APIs",
+  "source": "Sources: NITI Aayog Trade Watch (2025 data); GTRI analysis of 2025-26 trade data"
+ }
+]
