@@ -1,0 +1,114 @@
+[
+ {
+  "type": "line",
+  "title": "Inflation stays above 6% through March 2027",
+  "subtitle": "India CPI inflation: actuals, Nov poll and RBI projections, 2026–27",
+  "unit": "%",
+  "series": [
+   "CPI"
+  ],
+  "data": [
+   [
+    "Jan 2026",
+    2.74
+   ],
+   [
+    "Sep 2026",
+    5.54
+   ],
+   [
+    "Oct 2026",
+    6.09
+   ],
+   [
+    "Nov (poll)",
+    6.3
+   ],
+   [
+    "Q4 FY27 (RBI)",
+    6.1
+   ],
+   [
+    "Q1 FY28 (RBI)",
+    5.8
+   ],
+   [
+    "Q2 FY28 (RBI)",
+    5.3
+   ]
+  ],
+  "source": "Source: MoSPI via ThePrint; Reuters poll via Business Today; RBI Monetary Policy Statement, 4 Dec 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Onion prices more than doubled",
+  "subtitle": "Retail price inflation by item, India, October 2026 (year on year)",
+  "unit": "%",
+  "data": [
+   [
+    "Onion",
+    116
+   ],
+   [
+    "Garlic",
+    60
+   ],
+   [
+    "Ginger",
+    48
+   ],
+   [
+    "Dry chillies",
+    23
+   ],
+   [
+    "Groundnut oil",
+    16.5
+   ],
+   [
+    "Refined oil",
+    16
+   ],
+   [
+    "Arhar (tur) dal",
+    15
+   ],
+   [
+    "Rice",
+    12.5
+   ],
+   [
+    "Mustard oil",
+    9.8
+   ]
+  ],
+  "highlight": "Onion",
+  "source": "Source: NSO consumer-basket analysis reported by The Wire, 16 Nov 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Sugar and oils jumped in one month",
+  "subtitle": "Estimated month-on-month price change, India, November 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Sugar",
+    5.86
+   ],
+   [
+    "Edible oils",
+    2.63
+   ],
+   [
+    "Cereals",
+    2.35
+   ],
+   [
+    "Milk",
+    1.12
+   ]
+  ],
+  "highlight": "Sugar",
+  "source": "Source: Union Bank of India estimates via Business Today, 13 Dec 2026"
+ }
+]
