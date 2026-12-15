@@ -1,0 +1,78 @@
+[
+ {
+  "type": "bar",
+  "title": "Most have deployed, few have scaled",
+  "subtitle": "Enterprise voice AI adoption in India, two 2026 surveys",
+  "unit": "%",
+  "data": [
+   [
+    "Deployed (Everest)",
+    80
+   ],
+   [
+    "Enterprise scale (Everest)",
+    34
+   ],
+   [
+    "Limited production (Nasscom)",
+    31
+   ],
+   [
+    "Scaled across journeys (Nasscom)",
+    13
+   ]
+  ],
+  "highlight": "Scaled across journeys (Nasscom)",
+  "source": "Source: Everest Group–Gnani AI, Dec 2026 (n=100); Nasscom–Krisp India Voice AI Readiness 2026 (n=140+)"
+ },
+ {
+  "type": "bar",
+  "title": "Integration is the biggest scale barrier",
+  "subtitle": "Share of Indian enterprises citing each barrier to scaling voice AI, 2026",
+  "unit": "%",
+  "data": [
+   [
+    "API and legacy integration",
+    57
+   ],
+   [
+    "Security, privacy, residency",
+    51
+   ],
+   [
+    "Testing and observability",
+    46
+   ]
+  ],
+  "highlight": "API and legacy integration",
+  "source": "Source: Everest Group study for Gnani AI via CXOToday, 10 Dec 2026"
+ },
+ {
+  "type": "column",
+  "title": "Hybrid set to replace pipelines",
+  "subtitle": "Share of Indian enterprises, today vs expected in 12–24 months",
+  "unit": "%",
+  "series": [
+   "Today",
+   "In 12–24 months"
+  ],
+  "data": [
+   [
+    "Modular pipelines primary",
+    53,
+    1
+   ],
+   [
+    "Hybrid architecture",
+    10,
+    63
+   ],
+   [
+    "Balanced inbound/outbound",
+    6,
+    42
+   ]
+  ],
+  "source": "Source: Everest Group study for Gnani AI via CXOToday, 10 Dec 2026"
+ }
+]
