@@ -22,7 +22,7 @@
 | GEO | ≥4 H2s phrased as questions * | ✅ | 8 |
 | GEO | Each question H2 answered in its first sentence (≤35 words) * | ✅ |  |
 | GEO | FAQ: 4–6 questions, answers 30–90 words * | ✅ | 5 Qs, 0 off-length |
-| GEO | ≥6 attribution phrases near facts * | ✅ | 45 |
+| GEO | ≥6 attribution phrases near facts * | ✅ | 46 |
 | GEO | Entity definition: 'Fine Solves' named ≥2× and defined once * | ✅ |  |
 | GEO | Freshness: 'Last updated' date line * | ✅ |  |
 | GEO | Sources section present * | ✅ |  |
