@@ -1,0 +1,78 @@
+[
+ {
+  "type": "bar",
+  "title": "AI scribes cut note time 1.7–16%",
+  "subtitle": "Reduction in note or documentation time, by study, 2025–2026",
+  "unit": "%",
+  "data": [
+   [
+    "Abridge, day 150 (preprint)",
+    16
+   ],
+   [
+    "Five US centres (JAMA)",
+    10
+   ],
+   [
+    "Nabla (randomised trial)",
+    9.5
+   ],
+   [
+    "Abridge, day 0 (preprint)",
+    7
+   ],
+   [
+    "DAX (not significant)",
+    1.7
+   ]
+  ],
+  "highlight": "Five US centres (JAMA)",
+  "source": "Sources: JAMA 2026; NEJM AI 2025; medRxiv 2026"
+ },
+ {
+  "type": "column",
+  "title": "Speech errors climb outside English",
+  "subtitle": "Word error rate on Indian clinical audio, 2025 (lower is better)",
+  "unit": "%",
+  "series": [
+   "Gemini 2.5 Pro",
+   "Whisper"
+  ],
+  "data": [
+   [
+    "Indian English",
+    14.15,
+    46.76
+   ],
+   [
+    "Hindi",
+    18.52,
+    71.68
+   ],
+   [
+    "Kannada",
+    35.01,
+    98.55
+   ]
+  ],
+  "source": "Source: ASR Under the Stethoscope, arXiv 2512.10967, 2025"
+ },
+ {
+  "type": "bar",
+  "title": "Hallucinations are more often serious",
+  "subtitle": "Share of AI note errors rated major, 450 notes, 2025",
+  "unit": "%",
+  "data": [
+   [
+    "Hallucinations rated major",
+    44
+   ],
+   [
+    "Omissions rated major",
+    16.7
+   ]
+  ],
+  "highlight": "Hallucinations rated major",
+  "source": "Source: npj Digital Medicine, 2025"
+ }
+]

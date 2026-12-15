@@ -1,0 +1,404 @@
+[
+ {
+  "value": "16 minutes",
+  "claim": "less documentation time per day for scribe adopters",
+  "source": "AI scribes linked to modest reductions in EHR use and clinical documentation time — JAMA study summary, EurekAlert, 2026",
+  "url": "https://www.eurekalert.org/news-releases/1122192"
+ },
+ {
+  "value": "13 minutes",
+  "claim": "less total EHR time per day",
+  "source": "AI scribes linked to modest reductions in EHR use and clinical documentation time — JAMA study summary, EurekAlert, 2026",
+  "url": "https://www.eurekalert.org/news-releases/1122192"
+ },
+ {
+  "value": "10%",
+  "claim": "relative decrease in documentation time",
+  "source": "AI scribes linked to modest reductions in EHR use and clinical documentation time — JAMA study summary, EurekAlert, 2026",
+  "url": "https://www.eurekalert.org/news-releases/1122192"
+ },
+ {
+  "value": "3%",
+  "claim": "relative decrease in EHR time",
+  "source": "AI scribes linked to modest reductions in EHR use and clinical documentation time — JAMA study summary, EurekAlert, 2026",
+  "url": "https://www.eurekalert.org/news-releases/1122192"
+ },
+ {
+  "value": "$167",
+  "claim": "extra revenue per clinician per month",
+  "source": "AI scribes linked to modest reductions in EHR use and clinical documentation time — JAMA study summary, EurekAlert, 2026",
+  "url": "https://www.eurekalert.org/news-releases/1122192"
+ },
+ {
+  "value": "50%",
+  "claim": "heavy-user threshold: share of visits with scribe",
+  "source": "AI scribes linked to modest reductions in EHR use and clinical documentation time — JAMA study summary, EurekAlert, 2026",
+  "url": "https://www.eurekalert.org/news-releases/1122192"
+ },
+ {
+  "value": "32%",
+  "claim": "share of users above that threshold",
+  "source": "AI scribes linked to modest reductions in EHR use and clinical documentation time — JAMA study summary, EurekAlert, 2026",
+  "url": "https://www.eurekalert.org/news-releases/1122192"
+ },
+ {
+  "value": "three times",
+  "claim": "documentation-time reduction among heavy users",
+  "source": "AI scribes linked to modest reductions in EHR use and clinical documentation time — JAMA study summary, EurekAlert, 2026",
+  "url": "https://www.eurekalert.org/news-releases/1122192"
+ },
+ {
+  "value": "8,581",
+  "claim": "clinicians in study, 1,809 adopters, 5 US academic institutions; per 8 scheduled patient hours",
+  "source": "Changes in Clinician Time Expenditure and Visit Quantity With Adoption of AI-Powered Scribes: A Multisite Study — JAMA, 2026",
+  "url": "https://jamanetwork.com/journals/jama/article-abstract/2847319"
+ },
+ {
+  "value": "0.49",
+  "claim": "additional visits per week",
+  "source": "Changes in Clinician Time Expenditure and Visit Quantity With Adoption of AI-Powered Scribes: A Multisite Study — JAMA, 2026",
+  "url": "https://jamanetwork.com/journals/jama/article-abstract/2847319"
+ },
+ {
+  "value": "238",
+  "claim": "physicians, 14 specialties, 3 arms",
+  "source": "Ambient AI Scribes in Clinical Practice: A Randomized Trial — NEJM AI, 2025",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41497288/"
+ },
+ {
+  "value": "9.5%",
+  "claim": "reduction in time-in-note vs control, Nabla (significant)",
+  "source": "Ambient AI Scribes in Clinical Practice: A Randomized Trial — NEJM AI, 2025",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41497288/"
+ },
+ {
+  "value": "1.7%",
+  "claim": "reduction in time-in-note, DAX (not significant)",
+  "source": "Ambient AI Scribes in Clinical Practice: A Randomized Trial — NEJM AI, 2025",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41497288/"
+ },
+ {
+  "value": "33.5%",
+  "claim": "share of visits DAX was used in",
+  "source": "Ambient AI Scribes in Clinical Practice: A Randomized Trial — NEJM AI, 2025",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41497288/"
+ },
+ {
+  "value": "29.5%",
+  "claim": "share of visits Nabla was used in",
+  "source": "Ambient AI Scribes in Clinical Practice: A Randomized Trial — NEJM AI, 2025",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41497288/"
+ },
+ {
+  "value": "10%",
+  "claim": "fewer than 10% of patients declined the tool",
+  "source": "UCLA study finds AI scribes may reduce documentation time — UCLA Health, 2025",
+  "url": "https://www.uclahealth.org/news/release/ucla-study-finds-ai-scribes-may-reduce-documentation-time"
+ },
+ {
+  "value": "18 seconds",
+  "claim": "control group note time fell from 4:22 to 4:04",
+  "source": "UCLA study finds AI scribes may reduce documentation time — UCLA Health, 2025",
+  "url": "https://www.uclahealth.org/news/release/ucla-study-finds-ai-scribes-may-reduce-documentation-time"
+ },
+ {
+  "value": "66",
+  "claim": "practitioners in 24-week stepped-wedge trial",
+  "source": "A Pragmatic Randomized Controlled Trial of Ambient AI to Improve Health Practitioner Well-Being — NEJM AI, 2025",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12858090"
+ },
+ {
+  "value": "0.36 hours",
+  "claim": "less time on notes per day",
+  "source": "A Pragmatic Randomized Controlled Trial of Ambient AI to Improve Health Practitioner Well-Being — NEJM AI, 2025",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12858090"
+ },
+ {
+  "value": "6.87",
+  "claim": "ICD-10 compliance score out of 10, AI notes",
+  "source": "A Pragmatic Randomized Controlled Trial of Ambient AI to Improve Health Practitioner Well-Being — NEJM AI, 2025",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12858090"
+ },
+ {
+  "value": "5.94",
+  "claim": "ICD-10 compliance score out of 10, human notes",
+  "source": "A Pragmatic Randomized Controlled Trial of Ambient AI to Improve Health Practitioner Well-Being — NEJM AI, 2025",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12858090"
+ },
+ {
+  "value": "7%",
+  "claim": "note-writing time reduction on day 0",
+  "source": "Longitudinal effects of ambient AI scribe use on documentation burden and financial productivity — medRxiv preprint, 2026",
+  "url": "https://www.medrxiv.org/content/10.64898/2026.01.12.26343538.full.pdf"
+ },
+ {
+  "value": "16%",
+  "claim": "note-writing time reduction by day 150",
+  "source": "Longitudinal effects of ambient AI scribe use on documentation burden and financial productivity — medRxiv preprint, 2026",
+  "url": "https://www.medrxiv.org/content/10.64898/2026.01.12.26343538.full.pdf"
+ },
+ {
+  "value": "32 minutes",
+  "claim": "saved per week at day 0",
+  "source": "Longitudinal effects of ambient AI scribe use on documentation burden and financial productivity — medRxiv preprint, 2026",
+  "url": "https://www.medrxiv.org/content/10.64898/2026.01.12.26343538.full.pdf"
+ },
+ {
+  "value": "70 minutes",
+  "claim": "saved per week at day 150",
+  "source": "Longitudinal effects of ambient AI scribe use on documentation burden and financial productivity — medRxiv preprint, 2026",
+  "url": "https://www.medrxiv.org/content/10.64898/2026.01.12.26343538.full.pdf"
+ },
+ {
+  "value": "19%",
+  "claim": "reduction in pajama time by day 150",
+  "source": "Longitudinal effects of ambient AI scribe use on documentation burden and financial productivity — medRxiv preprint, 2026",
+  "url": "https://www.medrxiv.org/content/10.64898/2026.01.12.26343538.full.pdf"
+ },
+ {
+  "value": "220",
+  "claim": "clinicians; 314,845 encounters; 36 clinics",
+  "source": "Longitudinal effects of ambient AI scribe use on documentation burden and financial productivity — medRxiv preprint, 2026",
+  "url": "https://www.medrxiv.org/content/10.64898/2026.01.12.26343538.full.pdf"
+ },
+ {
+  "value": "51.9%",
+  "claim": "burnout before",
+  "source": "Use of Ambient AI Scribes to Reduce Administrative Burden and Professional Burnout — JAMA Network Open, 2025",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12492056/"
+ },
+ {
+  "value": "38.8%",
+  "claim": "burnout after 30 days, 263 clinicians, 6 systems, no control group",
+  "source": "Use of Ambient AI Scribes to Reduce Administrative Burden and Professional Burnout — JAMA Network Open, 2025",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12492056/"
+ },
+ {
+  "value": "1.47%",
+  "claim": "hallucination rate, 191 of 12,999 note sentences",
+  "source": "A framework to assess clinical safety and hallucination rates of LLMs for medical text summarisation — npj Digital Medicine, 2025",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12075489/"
+ },
+ {
+  "value": "3.45%",
+  "claim": "omission rate, 1,712 of 49,590 transcript sentences",
+  "source": "A framework to assess clinical safety and hallucination rates of LLMs for medical text summarisation — npj Digital Medicine, 2025",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12075489/"
+ },
+ {
+  "value": "44%",
+  "claim": "share of hallucinations rated major",
+  "source": "A framework to assess clinical safety and hallucination rates of LLMs for medical text summarisation — npj Digital Medicine, 2025",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12075489/"
+ },
+ {
+  "value": "16.7%",
+  "claim": "share of omissions rated major",
+  "source": "A framework to assess clinical safety and hallucination rates of LLMs for medical text summarisation — npj Digital Medicine, 2025",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12075489/"
+ },
+ {
+  "value": "14.15%",
+  "claim": "WER Gemini 2.5 Pro English",
+  "source": "ASR Under the Stethoscope: Evaluating Biases in Clinical Speech Recognition across Indian Languages — arXiv, 2025",
+  "url": "https://arxiv.org/html/2512.10967v1"
+ },
+ {
+  "value": "18.52%",
+  "claim": "WER Gemini 2.5 Pro Hindi",
+  "source": "ASR Under the Stethoscope: Evaluating Biases in Clinical Speech Recognition across Indian Languages — arXiv, 2025",
+  "url": "https://arxiv.org/html/2512.10967v1"
+ },
+ {
+  "value": "35.01%",
+  "claim": "WER Gemini 2.5 Pro Kannada",
+  "source": "ASR Under the Stethoscope: Evaluating Biases in Clinical Speech Recognition across Indian Languages — arXiv, 2025",
+  "url": "https://arxiv.org/html/2512.10967v1"
+ },
+ {
+  "value": "46.76%",
+  "claim": "WER Whisper English",
+  "source": "ASR Under the Stethoscope: Evaluating Biases in Clinical Speech Recognition across Indian Languages — arXiv, 2025",
+  "url": "https://arxiv.org/html/2512.10967v1"
+ },
+ {
+  "value": "71.68%",
+  "claim": "WER Whisper Hindi",
+  "source": "ASR Under the Stethoscope: Evaluating Biases in Clinical Speech Recognition across Indian Languages — arXiv, 2025",
+  "url": "https://arxiv.org/html/2512.10967v1"
+ },
+ {
+  "value": "98.55%",
+  "claim": "WER Whisper Kannada",
+  "source": "ASR Under the Stethoscope: Evaluating Biases in Clinical Speech Recognition across Indian Languages — arXiv, 2025",
+  "url": "https://arxiv.org/html/2512.10967v1"
+ },
+ {
+  "value": "34.33%",
+  "claim": "WER Sarvam English",
+  "source": "ASR Under the Stethoscope: Evaluating Biases in Clinical Speech Recognition across Indian Languages — arXiv, 2025",
+  "url": "https://arxiv.org/html/2512.10967v1"
+ },
+ {
+  "value": "39.03%",
+  "claim": "WER Sarvam Hindi",
+  "source": "ASR Under the Stethoscope: Evaluating Biases in Clinical Speech Recognition across Indian Languages — arXiv, 2025",
+  "url": "https://arxiv.org/html/2512.10967v1"
+ },
+ {
+  "value": "54.37%",
+  "claim": "WER Sarvam Kannada",
+  "source": "ASR Under the Stethoscope: Evaluating Biases in Clinical Speech Recognition across Indian Languages — arXiv, 2025",
+  "url": "https://arxiv.org/html/2512.10967v1"
+ },
+ {
+  "value": "56.20%",
+  "claim": "WER Sarvam, Hindi patients",
+  "source": "ASR Under the Stethoscope: Evaluating Biases in Clinical Speech Recognition across Indian Languages — arXiv, 2025",
+  "url": "https://arxiv.org/html/2512.10967v1"
+ },
+ {
+  "value": "45.38%",
+  "claim": "WER Sarvam, Hindi doctors",
+  "source": "ASR Under the Stethoscope: Evaluating Biases in Clinical Speech Recognition across Indian Languages — arXiv, 2025",
+  "url": "https://arxiv.org/html/2512.10967v1"
+ },
+ {
+  "value": "162",
+  "claim": "recordings from 117 speakers",
+  "source": "ASR Under the Stethoscope: Evaluating Biases in Clinical Speech Recognition across Indian Languages — arXiv, 2025",
+  "url": "https://arxiv.org/html/2512.10967v1"
+ },
+ {
+  "value": "25.56%",
+  "claim": "WER zero-shot IndicConformer",
+  "source": "DISPLACE-M Challenge: Hindi health conversations benchmark — arXiv, 2026",
+  "url": "https://arxiv.org/html/2603.02813v3"
+ },
+ {
+  "value": "19.01%",
+  "claim": "WER fine-tuned IndicConformer",
+  "source": "DISPLACE-M Challenge: Hindi health conversations benchmark — arXiv, 2026",
+  "url": "https://arxiv.org/html/2603.02813v3"
+ },
+ {
+  "value": "18.15%",
+  "claim": "WER best challenge team",
+  "source": "DISPLACE-M Challenge: Hindi health conversations benchmark — arXiv, 2026",
+  "url": "https://arxiv.org/html/2603.02813v3"
+ },
+ {
+  "value": "200",
+  "claim": "government OPD clinicians often see more than 200 patients a day",
+  "source": "Evaluating Ambient Clinical Scribes in India: The Need for Multilingual Real-World Clinical Conversation Data — arXiv, 2026",
+  "url": "https://arxiv.org/pdf/2609.17355"
+ },
+ {
+  "value": "no benchmark",
+  "claim": "no large-scale, public, real-world Indian ambient clinical scribe benchmark exists",
+  "source": "Evaluating Ambient Clinical Scribes in India: The Need for Multilingual Real-World Clinical Conversation Data — arXiv, 2026",
+  "url": "https://arxiv.org/pdf/2609.17355"
+ },
+ {
+  "value": "2 minutes",
+  "claim": "average consultation in India, 2015",
+  "source": "Doctors in India see patients for just two minutes: BMJ Open study — Medical Dialogues, 2017",
+  "url": "https://medicaldialogues.in/doctors-in-india-see-patients-for-just-two-minutes-study"
+ },
+ {
+  "value": "22.5 minutes",
+  "claim": "Sweden",
+  "source": "Doctors in India see patients for just two minutes: BMJ Open study — Medical Dialogues, 2017",
+  "url": "https://medicaldialogues.in/doctors-in-india-see-patients-for-just-two-minutes-study"
+ },
+ {
+  "value": "10 minutes",
+  "claim": "UK",
+  "source": "Doctors in India see patients for just two minutes: BMJ Open study — Medical Dialogues, 2017",
+  "url": "https://medicaldialogues.in/doctors-in-india-see-patients-for-just-two-minutes-study"
+ },
+ {
+  "value": "28.5 million",
+  "claim": "consultations across 67 countries, 178 studies",
+  "source": "Doctors in India see patients for just two minutes: BMJ Open study — Medical Dialogues, 2017",
+  "url": "https://medicaldialogues.in/doctors-in-india-see-patients-for-just-two-minutes-study"
+ },
+ {
+  "value": "2.8 minutes",
+  "claim": "average consultation time, patient-reported, 2016",
+  "source": "A prescription audit in a rural hospital of Delhi — Journal of Education and Health Promotion, 2019",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6432812"
+ },
+ {
+  "value": "64.2%",
+  "claim": "prescriptions with a diagnosis recorded",
+  "source": "A prescription audit in a rural hospital of Delhi — Journal of Education and Health Promotion, 2019",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6432812"
+ },
+ {
+  "value": "3.3%",
+  "claim": "prescriptions with doctor registration number",
+  "source": "A prescription audit in a rural hospital of Delhi — Journal of Education and Health Promotion, 2019",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6432812"
+ },
+ {
+  "value": "120",
+  "claim": "prescriptions sampled",
+  "source": "A prescription audit in a rural hospital of Delhi — Journal of Education and Health Promotion, 2019",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6432812"
+ },
+ {
+  "value": "₹250 crore",
+  "claim": "maximum penalty for failing to maintain reasonable security safeguards",
+  "source": "Digital Personal Data Protection Rules, 2025 backgrounder — Press Information Bureau, 2025",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190655"
+ },
+ {
+  "value": "18 months",
+  "claim": "phased compliance from 14 November 2025",
+  "source": "Digital Personal Data Protection Rules, 2025 backgrounder — Press Information Bureau, 2025",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190655"
+ },
+ {
+  "value": "₹200 crore",
+  "claim": "max penalty for failing to notify a breach",
+  "source": "Digital Personal Data Protection Rules, 2025 backgrounder — Press Information Bureau, 2025",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190655"
+ },
+ {
+  "value": "104 crore",
+  "claim": "health records linked",
+  "source": "Ayushman Bharat Digital Mission: India's Digital Health Backbone — Press Information Bureau, 2026",
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202676912801.pdf"
+ },
+ {
+  "value": "93 crore",
+  "claim": "ABHA accounts",
+  "source": "Ayushman Bharat Digital Mission: India's Digital Health Backbone — Press Information Bureau, 2026",
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202676912801.pdf"
+ },
+ {
+  "value": "₹107 crore",
+  "claim": "DHIS payments to hospitals as of 18 June 2026 (107+)",
+  "source": "Ayushman Bharat Digital Mission: India's Digital Health Backbone — Press Information Bureau, 2026",
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202676912801.pdf"
+ },
+ {
+  "value": "6,550",
+  "claim": "real Indian consultations in public test, five languages, company claim",
+  "source": "NHA AI Voice Scribe: EkaCare Selected — Elets CIO, 2026",
+  "url": "https://cio.eletsonline.com/artificial-intelligence/ekacare-nha-voice-scribe/76850/"
+ },
+ {
+  "value": "2 September 2026",
+  "claim": "NHA EOI for open-source ambient AI voice-to-text",
+  "source": "NHA AI Voice Scribe: EkaCare Selected — Elets CIO, 2026",
+  "url": "https://cio.eletsonline.com/artificial-intelligence/ekacare-nha-voice-scribe/76850/"
+ },
+ {
+  "value": "11 November 2026",
+  "claim": "EkaCare announced its selection",
+  "source": "NHA AI Voice Scribe: EkaCare Selected — Elets CIO, 2026",
+  "url": "https://cio.eletsonline.com/artificial-intelligence/ekacare-nha-voice-scribe/76850/"
+ }
+]

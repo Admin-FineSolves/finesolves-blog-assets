@@ -1,0 +1,14 @@
+{
+ "eyebrow": "HEALTHCARE OPERATIONS",
+ "title": "16 minutes a day: what AI medical scribes really save",
+ "highlight": "16 minutes",
+ "takeaways_title": "AI scribes in 5 numbers",
+ "takeaways": [
+  "16 minutes less documentation a day across five US academic centres",
+  "Only 32% of adopters used the scribe in over half their visits",
+  "1.47% of AI note sentences were hallucinated; 44% of those were major",
+  "Best word error rate: 14.15% in English, 35.01% in Kannada",
+  "Just 64.2% of audited Delhi OPD prescriptions recorded a diagnosis"
+ ],
+ "source_note": "Sources: JAMA 2026; npj Digit Med 2025; arXiv 2025; JEHP 2019"
+}
