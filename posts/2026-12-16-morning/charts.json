@@ -1,0 +1,80 @@
+[
+ {
+  "type": "column",
+  "title": "Goods deficit nearly doubled in a year",
+  "subtitle": "India merchandise trade deficit, US$ billion",
+  "unit": "",
+  "data": [
+   [
+    "Nov 2025",
+    25.12
+   ],
+   [
+    "Oct 2026",
+    39.88
+   ],
+   [
+    "Nov 2026",
+    49.63
+   ]
+  ],
+  "highlight": "Nov 2026",
+  "source": "Source: Commerce Ministry data via Maritime Gateway, 15 Dec 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Metals and oil led, electronics followed",
+  "subtitle": "Growth in import value, November 2026 vs November 2025",
+  "unit": "%",
+  "data": [
+   [
+    "Silver",
+    163.41
+   ],
+   [
+    "Gold",
+    140.77
+   ],
+   [
+    "Petroleum and crude",
+    90.14
+   ],
+   [
+    "Electronic goods",
+    47.17
+   ],
+   [
+    "Excl. oil, gems, jewellery",
+    22
+   ]
+  ],
+  "highlight": "Excl. oil, gems, jewellery",
+  "source": "Source: Commerce Ministry data via ChartForest, Deccan Herald, Business Standard, Dec 2026"
+ },
+ {
+  "type": "bar",
+  "title": "AEO cargo clears about 36 hours faster",
+  "subtitle": "Average import release time at JNCH, decimal hours, TRS 2025 and 2026",
+  "unit": " h",
+  "data": [
+   [
+    "AEO consignments, 2026",
+    40.7
+   ],
+   [
+    "All imports, 2026",
+    65.9
+   ],
+   [
+    "All imports, 2025",
+    72.9
+   ],
+   [
+    "Non-AEO consignments, 2026",
+    77.0
+   ]
+  ],
+  "highlight": "AEO consignments, 2026",
+  "source": "Source: JNCH Time Release Study 2026 via JurisHour, 30 Aug 2026"
+ }
+]
