@@ -1,0 +1,14 @@
+{
+ "eyebrow": "BUILD VS BUY",
+ "title": "94% of audited spreadsheets had errors. Which to replace?",
+ "highlight": "94%",
+ "takeaways_title": "Spreadsheet risk in 5 numbers",
+ "takeaways": [
+  "94% of 85 audited operational spreadsheets contained errors",
+  "One reviewer catches 63% of errors; a team of three, 83%",
+  "47 of 117 errors in one audit had zero impact",
+  "Best AI model in a 2026 test solved 12% of debugging tasks",
+  "61% of Indian ERP projects ran over budget, per a vendor survey"
+ ],
+ "source_note": "Sources: Panko 2016; Powell et al.; SpreadsheetBench 2; B-Square 2026"
+}

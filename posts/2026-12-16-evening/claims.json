@@ -1,0 +1,302 @@
+[
+ {
+  "value": "94%",
+  "claim": "of 85 operational spreadsheets in six audit studies (1995–2001) had errors; weighted average",
+  "source": "What We Don't Know About Spreadsheet Errors Today — Raymond Panko, arXiv, 2016",
+  "url": "https://arxiv.org/pdf/1602.02601"
+ },
+ {
+  "value": "85",
+  "claim": "spreadsheets audited across the six studies",
+  "source": "What We Don't Know About Spreadsheet Errors Today — Raymond Panko, arXiv, 2016",
+  "url": "https://arxiv.org/pdf/1602.02601"
+ },
+ {
+  "value": "94%",
+  "claim": "of spreadsheets used in business decision-making contain errors, per 2024 literature review",
+  "source": "Study finds 94% of business spreadsheets have critical errors — Phys.org, on Poon et al., Frontiers of Computer Science, 2024",
+  "url": "https://phys.org/news/2024-08-business-spreadsheets-critical-errors.html"
+ },
+ {
+  "value": "91%",
+  "claim": "Coopers & Lybrand audit, 23 spreadsheets with errors",
+  "source": "What We Don't Know About Spreadsheet Errors Today — Raymond Panko, arXiv, 2016",
+  "url": "https://arxiv.org/pdf/1602.02601"
+ },
+ {
+  "value": "91%",
+  "claim": "KPMG audit, 22 spreadsheets with errors",
+  "source": "What We Don't Know About Spreadsheet Errors Today — Raymond Panko, arXiv, 2016",
+  "url": "https://arxiv.org/pdf/1602.02601"
+ },
+ {
+  "value": "86%",
+  "claim": "Butler audit of UK tax spreadsheets, 7 spreadsheets",
+  "source": "What We Don't Know About Spreadsheet Errors Today — Raymond Panko, arXiv, 2016",
+  "url": "https://arxiv.org/pdf/1602.02601"
+ },
+ {
+  "value": "100%",
+  "claim": "Lawrence and Lee audit, 30 spreadsheets",
+  "source": "What We Don't Know About Spreadsheet Errors Today — Raymond Panko, arXiv, 2016",
+  "url": "https://arxiv.org/pdf/1602.02601"
+ },
+ {
+  "value": "3.9%",
+  "claim": "average cell error rate across 14 lab studies, 967 participants",
+  "source": "What We Don't Know About Spreadsheet Errors Today — Raymond Panko, arXiv, 2016",
+  "url": "https://arxiv.org/pdf/1602.02601"
+ },
+ {
+  "value": "0.9%",
+  "claim": "cell error rate found by Powell, Baker and Lawson 2008",
+  "source": "What We Don't Know About Spreadsheet Errors Today — Raymond Panko, arXiv, 2016",
+  "url": "https://arxiv.org/pdf/1602.02601"
+ },
+ {
+  "value": "63%",
+  "claim": "of errors caught by individual inspectors",
+  "source": "What We Don't Know About Spreadsheet Errors Today — Raymond Panko, arXiv, 2016",
+  "url": "https://arxiv.org/pdf/1602.02601"
+ },
+ {
+  "value": "83%",
+  "claim": "of errors caught by teams of three",
+  "source": "What We Don't Know About Spreadsheet Errors Today — Raymond Panko, arXiv, 2016",
+  "url": "https://arxiv.org/pdf/1602.02601"
+ },
+ {
+  "value": "20%",
+  "claim": "lower bound of recommended testing share of development resources",
+  "source": "What We Don't Know About Spreadsheet Errors Today — Raymond Panko, arXiv, 2016",
+  "url": "https://arxiv.org/pdf/1602.02601"
+ },
+ {
+  "value": "40%",
+  "claim": "upper bound of recommended testing share",
+  "source": "What We Don't Know About Spreadsheet Errors Today — Raymond Panko, arXiv, 2016",
+  "url": "https://arxiv.org/pdf/1602.02601"
+ },
+ {
+  "value": "117",
+  "claim": "errors in 25 spreadsheets from five organisations",
+  "source": "Impact of Errors in Operational Spreadsheets — Powell, Lawson and Baker, arXiv",
+  "url": "https://arxiv.org/pdf/0801.0715"
+ },
+ {
+  "value": "47",
+  "claim": "errors with zero impact",
+  "source": "Impact of Errors in Operational Spreadsheets — Powell, Lawson and Baker, arXiv",
+  "url": "https://arxiv.org/pdf/0801.0715"
+ },
+ {
+  "value": "$100 million",
+  "claim": "largest single absolute error exceeded this",
+  "source": "Impact of Errors in Operational Spreadsheets — Powell, Lawson and Baker, arXiv",
+  "url": "https://arxiv.org/pdf/0801.0715"
+ },
+ {
+  "value": "73%",
+  "claim": "of 30 supply-chain leaders relied on spreadsheets, May–June 2021",
+  "source": "To improve your supply chain, modernize your supply-chain IT — McKinsey, survey of May–June 2021",
+  "url": "https://www.exceleratedgroup.com/wp-content/uploads/2022/07/McKinsey-to-improve-your-supply-chain-modernize-your-supply-chain-it-v2-1.pdf"
+ },
+ {
+  "value": "60%",
+  "claim": "of supply-chain planning IT implementations take more time or money than expected",
+  "source": "To improve your supply chain, modernize your supply-chain IT — McKinsey, survey of May–June 2021",
+  "url": "https://www.exceleratedgroup.com/wp-content/uploads/2022/07/McKinsey-to-improve-your-supply-chain-modernize-your-supply-chain-it-v2-1.pdf"
+ },
+ {
+  "value": "9%",
+  "claim": "of 500 Indian SME manufacturers on Excel, manual methods or no system",
+  "source": "Indian Manufacturing ERP Adoption Report — B-Square Solutions, 2026",
+  "url": "https://www.bsquare.in/images/BSquare_ERP_Adoption_Report_2026_FINAL_updated%20.pdf"
+ },
+ {
+  "value": "15%",
+  "claim": "only Tally or accounting software",
+  "source": "Indian Manufacturing ERP Adoption Report — B-Square Solutions, 2026",
+  "url": "https://www.bsquare.in/images/BSquare_ERP_Adoption_Report_2026_FINAL_updated%20.pdf"
+ },
+ {
+  "value": "71%",
+  "claim": "pain point: inventory inaccuracy",
+  "source": "Indian Manufacturing ERP Adoption Report — B-Square Solutions, 2026",
+  "url": "https://www.bsquare.in/images/BSquare_ERP_Adoption_Report_2026_FINAL_updated%20.pdf"
+ },
+ {
+  "value": "63%",
+  "claim": "pain point: no real-time production visibility",
+  "source": "Indian Manufacturing ERP Adoption Report — B-Square Solutions, 2026",
+  "url": "https://www.bsquare.in/images/BSquare_ERP_Adoption_Report_2026_FINAL_updated%20.pdf"
+ },
+ {
+  "value": "58%",
+  "claim": "pain point: slow monthly close",
+  "source": "Indian Manufacturing ERP Adoption Report — B-Square Solutions, 2026",
+  "url": "https://www.bsquare.in/images/BSquare_ERP_Adoption_Report_2026_FINAL_updated%20.pdf"
+ },
+ {
+  "value": "39%",
+  "claim": "pain point: sales and production using different data",
+  "source": "Indian Manufacturing ERP Adoption Report — B-Square Solutions, 2026",
+  "url": "https://www.bsquare.in/images/BSquare_ERP_Adoption_Report_2026_FINAL_updated%20.pdf"
+ },
+ {
+  "value": "36%",
+  "claim": "pain point: duplicate data entry",
+  "source": "Indian Manufacturing ERP Adoption Report — B-Square Solutions, 2026",
+  "url": "https://www.bsquare.in/images/BSquare_ERP_Adoption_Report_2026_FINAL_updated%20.pdf"
+ },
+ {
+  "value": "61%",
+  "claim": "of 312 implementations ran over budget",
+  "source": "Indian Manufacturing ERP Adoption Report — B-Square Solutions, 2026",
+  "url": "https://www.bsquare.in/images/BSquare_ERP_Adoption_Report_2026_FINAL_updated%20.pdf"
+ },
+ {
+  "value": "34%",
+  "claim": "average cost overrun vs original quote",
+  "source": "Indian Manufacturing ERP Adoption Report — B-Square Solutions, 2026",
+  "url": "https://www.bsquare.in/images/BSquare_ERP_Adoption_Report_2026_FINAL_updated%20.pdf"
+ },
+ {
+  "value": "22 months",
+  "claim": "median payback, ERP adopters",
+  "source": "Indian Manufacturing ERP Adoption Report — B-Square Solutions, 2026",
+  "url": "https://www.bsquare.in/images/BSquare_ERP_Adoption_Report_2026_FINAL_updated%20.pdf"
+ },
+ {
+  "value": "4.7 months",
+  "claim": "average successful implementation",
+  "source": "Indian Manufacturing ERP Adoption Report — B-Square Solutions, 2026",
+  "url": "https://www.bsquare.in/images/BSquare_ERP_Adoption_Report_2026_FINAL_updated%20.pdf"
+ },
+ {
+  "value": "9.4 months",
+  "claim": "average failed implementation",
+  "source": "Indian Manufacturing ERP Adoption Report — B-Square Solutions, 2026",
+  "url": "https://www.bsquare.in/images/BSquare_ERP_Adoption_Report_2026_FINAL_updated%20.pdf"
+ },
+ {
+  "value": "15,841",
+  "claim": "positive Covid cases delayed",
+  "source": "NHS Test and Trace works, but the data glitch caused additional infections — CAGE, University of Warwick, 2020",
+  "url": "https://warwick.ac.uk/fac/soc/economics/research/centres/cage/news/23-11-20-nhs_test_and_trace_works_new_research_finds_but_the_data_glitch_which_led_to_over_15000_late_referrals_caused_more_than_125000_additional_covid_19_infections/"
+ },
+ {
+  "value": "125,000",
+  "claim": "additional infections estimated",
+  "source": "NHS Test and Trace works, but the data glitch caused additional infections — CAGE, University of Warwick, 2020",
+  "url": "https://warwick.ac.uk/fac/soc/economics/research/centres/cage/news/23-11-20-nhs_test_and_trace_works_new_research_finds_but_the_data_glitch_which_led_to_over_15000_late_referrals_caused_more_than_125000_additional_covid_19_infections/"
+ },
+ {
+  "value": "65,536",
+  "claim": "row limit of XLS format",
+  "source": "Economics working paper 1314 on the contact-tracing data error — University of Warwick, 2020",
+  "url": "https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2020/twerp_1314_-_fetzer.pdf"
+ },
+ {
+  "value": "$1.5 billion",
+  "claim": "five-year gas revenue overestimate, British Columbia (Canadian dollars)",
+  "source": "B.C. officials trace $1.5 billion gas revenue overcount to four spreadsheet errors — Business Examiner, 2026",
+  "url": "https://businessexaminer.ca/be-magazine/item/b-c-officials-trace-1-5-billion-gas-revenue-overcount-to-four-spreadsheet-errors/"
+ },
+ {
+  "value": "$292 million",
+  "claim": "average annual overestimate (Canadian dollars)",
+  "source": "B.C. officials trace $1.5 billion gas revenue overcount to four spreadsheet errors — Business Examiner, 2026",
+  "url": "https://businessexaminer.ca/be-magazine/item/b-c-officials-trace-1-5-billion-gas-revenue-overcount-to-four-spreadsheet-errors/"
+ },
+ {
+  "value": "980 million",
+  "claim": "Norwegian kroner lost, 2023",
+  "source": "Comment une simple erreur humaine a fait perdre 86 millions d'euros — La Libre, 2024",
+  "url": "https://www.lalibre.be/economie/2024/02/14/voici-comment-une-simple-erreur-humaine-a-fait-perdre-86-millions-deuros-au-plus-gros-fonds-souverain-du-monde-ZL55VNHHSFAUJDKAWS2JF2DH6A/"
+ },
+ {
+  "value": "86 million",
+  "claim": "euros equivalent",
+  "source": "Comment une simple erreur humaine a fait perdre 86 millions d'euros — La Libre, 2024",
+  "url": "https://www.lalibre.be/economie/2024/02/14/voici-comment-une-simple-erreur-humaine-a-fait-perdre-86-millions-deuros-au-plus-gros-fonds-souverain-du-monde-ZL55VNHHSFAUJDKAWS2JF2DH6A/"
+ },
+ {
+  "value": "$24 million",
+  "claim": "TransAlta loss (US dollars)",
+  "source": "Excel snafu costs firm $24 million — The Register, 2003",
+  "url": "https://www.theregister.com/2003/06/19/excel_snafu_costs_firm_24m/"
+ },
+ {
+  "value": "52.58%",
+  "claim": "Claude Opus 4.6 template generation accuracy",
+  "source": "SpreadsheetBench 2: Evaluating Agents on End-to-End Business Spreadsheet Workflows — arXiv, 2026",
+  "url": "https://arxiv.org/pdf/2606.29955"
+ },
+ {
+  "value": "35.05%",
+  "claim": "GPT-5.2 template accuracy",
+  "source": "SpreadsheetBench 2: Evaluating Agents on End-to-End Business Spreadsheet Workflows — arXiv, 2026",
+  "url": "https://arxiv.org/pdf/2606.29955"
+ },
+ {
+  "value": "28.87%",
+  "claim": "Gemini 3.1 Pro template accuracy",
+  "source": "SpreadsheetBench 2: Evaluating Agents on End-to-End Business Spreadsheet Workflows — arXiv, 2026",
+  "url": "https://arxiv.org/pdf/2606.29955"
+ },
+ {
+  "value": "12%",
+  "claim": "Claude Opus 4.6 debugging accuracy (12.00)",
+  "source": "SpreadsheetBench 2: Evaluating Agents on End-to-End Business Spreadsheet Workflows — arXiv, 2026",
+  "url": "https://arxiv.org/pdf/2606.29955"
+ },
+ {
+  "value": "8%",
+  "claim": "GPT-5.2 debugging accuracy (8.00)",
+  "source": "SpreadsheetBench 2: Evaluating Agents on End-to-End Business Spreadsheet Workflows — arXiv, 2026",
+  "url": "https://arxiv.org/pdf/2606.29955"
+ },
+ {
+  "value": "7%",
+  "claim": "Gemini 3.1 Pro debugging accuracy (7.00)",
+  "source": "SpreadsheetBench 2: Evaluating Agents on End-to-End Business Spreadsheet Workflows — arXiv, 2026",
+  "url": "https://arxiv.org/pdf/2606.29955"
+ },
+ {
+  "value": "34.89%",
+  "claim": "best model overall accuracy, 321 tasks",
+  "source": "SpreadsheetBench 2: Evaluating Agents on End-to-End Business Spreadsheet Workflows — arXiv, 2026",
+  "url": "https://arxiv.org/pdf/2606.29955"
+ },
+ {
+  "value": "59%",
+  "claim": "55 of 93 large NSE companies had modified audit-trail reporting, FY25",
+  "source": "Trends in audit trail reporting — KPMG in India, 2025",
+  "url": "https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2025/09/chapter-2-trends-in-audit-trail-reporting.pdf.coredownload.pdf"
+ },
+ {
+  "value": "8 years",
+  "claim": "minimum audit trail retention",
+  "source": "Trends in audit trail reporting — KPMG in India, 2025",
+  "url": "https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2025/09/chapter-2-trends-in-audit-trail-reporting.pdf.coredownload.pdf"
+ },
+ {
+  "value": "no audit trail",
+  "claim": "a spreadsheet holding the ledger is in substance the accounting software, without the log",
+  "source": "Audit trail compliance: Rule 3(1) and Rule 11 practitioner's guide — TaxGuru",
+  "url": "https://taxguru.in/company-law/audit-trail-compliance-rule-3-1-rule-11-practitioners-guide.html"
+ },
+ {
+  "value": "10.1%",
+  "claim": "of 1,597 respondents' organisations had written spreadsheet standards, 2005–06",
+  "source": "Spreadsheet Engineering Research Project survey results — Tuck School of Business, 2006",
+  "url": "https://faculty.tuck.dartmouth.edu/images/uploads/faculty/serp/serp_results.pdf"
+ },
+ {
+  "value": "1,048,576",
+  "claim": "rows per worksheet",
+  "source": "Excel specifications and limits — Microsoft Support",
+  "url": "https://support.microsoft.com/en-us/Excel/excel-specifications-and-limits"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "type": "bar",
+  "title": "Most audited spreadsheets had errors",
+  "subtitle": "Share of operational spreadsheets with errors, by audit, 1997–2001",
+  "unit": "%",
+  "data": [
+   [
+    "Lawrence & Lee (30 files)",
+    100
+   ],
+   [
+    "Average, six studies (85)",
+    94
+   ],
+   [
+    "Coopers & Lybrand (23)",
+    91
+   ],
+   [
+    "KPMG (22)",
+    91
+   ],
+   [
+    "Butler (7)",
+    86
+   ]
+  ],
+  "highlight": "Average, six studies (85)",
+  "source": "Source: Panko, arXiv, 2016. Average includes two smaller 1995–98 studies"
+ },
+ {
+  "type": "column",
+  "title": "AI debugs far worse than it builds",
+  "subtitle": "Task accuracy on SpreadsheetBench 2, top three models, 2026",
+  "unit": "%",
+  "series": [
+   "Building templates",
+   "Debugging"
+  ],
+  "data": [
+   [
+    "Claude Opus 4.6",
+    52.58,
+    12
+   ],
+   [
+    "GPT-5.2",
+    35.05,
+    8
+   ],
+   [
+    "Gemini 3.1 Pro",
+    28.87,
+    7
+   ]
+  ],
+  "source": "Source: SpreadsheetBench 2, arXiv, 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Inventory is the top pre-ERP complaint",
+  "subtitle": "Pain points before ERP, 500 Indian SME manufacturers, 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Inventory inaccuracy",
+    71
+   ],
+   [
+    "No live production view",
+    63
+   ],
+   [
+    "Slow monthly close",
+    58
+   ],
+   [
+    "Teams on different data",
+    39
+   ],
+   [
+    "Duplicate data entry",
+    36
+   ]
+  ],
+  "highlight": "Inventory inaccuracy",
+  "source": "Source: B-Square Solutions (an ERP vendor), 2026"
+ }
+]

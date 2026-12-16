@@ -1,0 +1,105 @@
+<p><img src="{{HERO_URL}}" alt="Spreadsheet errors in operations: 94% of audited files had them, and when to replace Excel – Fine Solves" width="1200" height="630" style="width:100%;height:auto" /></p>
+<p><strong>Spreadsheet errors are close to universal: across six audit studies covering 85 operational files, 94% contained at least one, according to a research review by Raymond Panko. Many do no damage. The practical answer is not to ban Excel. Keep it for analysis, put controls on files that matter, and replace only those that several people use to run daily operations.</strong></p>
+<p>Why this matters now: AI assistants can produce a convincing workbook in minutes, so companies should expect more spreadsheets, not fewer. Meanwhile, dispatch plans, reorder points and production schedules often live in a file that one person understands. This guide covers what the evidence says, and how to sort your files into keep, control and replace.</p>
+<h2>TL;DR</h2>
+<ul>
+<li>Audits found errors in 94% of 85 operational spreadsheets, but that evidence dates from 1995 to 2001.</li>
+<li>Impact is lopsided. In one audit of 25 workbooks, 47 of 117 errors changed nothing, while one exceeded $100 million.</li>
+<li>One reviewer catches about 63% of errors. A team of three catches 83%.</li>
+<li>AI is not the checker yet: the best model on a 2026 benchmark completed 12% of spreadsheet debugging tasks.</li>
+<li>Replacement has its own risk. A 2026 vendor survey of Indian manufacturers found 61% of ERP implementations ran over budget.</li>
+</ul>
+<h2>How common are spreadsheet errors?</h2>
+<p>Very common: nearly every operational spreadsheet that researchers and audit firms have inspected closely contained at least one error. The rate per cell is low, but a big workbook has thousands of cells.</p>
+<p><a href="https://arxiv.org/pdf/1602.02601">Panko’s review</a> pooled six inspection studies and got a weighted average of 94%. The four larger audits ranged from 86% of 7 files to 100% of 30, with Coopers & Lybrand and KPMG both at 91%. A separate 2024 literature review <a href="https://phys.org/news/2024-08-business-spreadsheets-critical-errors.html">reported the same figure</a> for spreadsheets used in business decisions. Treat the number with some care. The audits in Panko’s table are more than 20 years old, the samples are small, and the table does not say how serious an “error” had to be.</p>
+<p><img src="{{CHART_1_URL}}" alt="Chart: share of audited operational spreadsheets with errors – 100%, 94% average, 91%, 91% and 86%" width="1200" height="750" style="width:100%;height:auto" /></p>
+<p>The mechanism has not aged, though. People slip in a small share of cells: 3.9% on average across 14 lab studies, and 0.9% in one study of working files. Chain a few hundred formulas together and a clean result becomes unlikely. Excel does arithmetic very well. It is the typing that lets us down.</p>
+<h2>What do spreadsheet errors actually cost?</h2>
+<p>Often nothing, and occasionally a fortune. Researchers who <a href="https://arxiv.org/pdf/0801.0715">audited 25 workbooks</a> from five organisations found 117 errors. Of those, 47 had zero impact, while the largest was worth over $100 million.</p>
+<p>The authors suggested that devastating errors are rare. That is what makes them hard to manage: a file that has behaved for three years earns trust nobody has tested. The public failures below were simple slips, not exotic modelling faults.</p>
+<table style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">Case</th><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">What went wrong</th><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">Reported effect</th></tr></thead><tbody>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">British Columbia budget, 2026</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Formula dragged across the wrong cells, converting figures already in Canadian dollars; old cost inputs; a unit slip</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Gas revenue overstated by nearly C$1.5 billion over five years, about C$292 million a year</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Norway’s sovereign fund, 2023</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Wrong date, 1 December instead of 1 November</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Loss of 980 million kroner, about €86 million</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Public Health England, 2020</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Old XLS format ran out of rows at 65,536</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">15,841 Covid cases referred late; researchers linked it to over 125,000 extra infections</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">TransAlta, 2003</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Cut-and-paste slip in a bid sheet</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Loss of US$24 million</td></tr>
+</tbody></table>
+<p><em>Source: <a href="https://businessexaminer.ca/be-magazine/item/b-c-officials-trace-1-5-billion-gas-revenue-overcount-to-four-spreadsheet-errors/">Business Examiner</a>, 2026; <a href="https://www.lalibre.be/economie/2024/02/14/voici-comment-une-simple-erreur-humaine-a-fait-perdre-86-millions-deuros-au-plus-gros-fonds-souverain-du-monde-ZL55VNHHSFAUJDKAWS2JF2DH6A/">La Libre</a>, 2024; University of Warwick (<a href="https://warwick.ac.uk/fac/soc/economics/research/centres/cage/news/23-11-20-nhs_test_and_trace_works_new_research_finds_but_the_data_glitch_which_led_to_over_15000_late_referrals_caused_more_than_125000_additional_covid_19_infections/">summary</a> and <a href="https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2020/twerp_1314_-_fetzer.pdf">working paper</a>), 2020; <a href="https://www.theregister.com/2003/06/19/excel_snafu_costs_firm_24m/">The Register</a>, 2003.</em></p>
+<p>Basic checks on units, dates and row counts are aimed at exactly these slips. None of them needs AI.</p>
+<p><img src="{{INFO_URL}}" alt="Infographic: spreadsheet risk in five numbers – error prevalence, review detection rates, zero-impact errors, AI debugging accuracy and ERP overruns" width="1080" height="1350" style="width:100%;max-width:720px;height:auto;display:block;margin:0 auto" /></p>
+<h2>Why do supply chain teams still run on Excel?</h2>
+<p>Because it is flexible, already paid for and quicker to change than the official system. In a 2021 McKinsey survey, 73% of supply-chain leaders reported relying on spreadsheets.</p>
+<p>That <a href="https://www.exceleratedgroup.com/wp-content/uploads/2022/07/McKinsey-to-improve-your-supply-chain-modernize-your-supply-chain-it-v2-1.pdf">McKinsey survey</a> had only 30 respondents, so read it as direction rather than measurement. More than half also named a dedicated SAP planning tool. For some of them, then, Excel was sitting beside the expensive software rather than waiting to be replaced by it.</p>
+<p>Indian data adds detail, with a caveat. <a href="https://www.bsquare.in/images/BSquare_ERP_Adoption_Report_2026_FINAL_updated%20.pdf">B-Square Solutions’ 2026 survey</a> of 500 small and mid-sized manufacturers found 9% on Excel, manual methods or no system, and another 15% on Tally or accounting software alone. B-Square sells ERP, so discount accordingly. Asked about problems before ERP, 71% named inventory inaccuracy, 63% a lack of live production visibility and 58% a slow monthly close. Another 39% had sales and production working from different data, and 36% reported duplicate data entry.</p>
+<p><img src="{{CHART_3_URL}}" alt="Chart: pain points before ERP among 500 Indian SME manufacturers – inventory inaccuracy 71%, production visibility 63%, slow close 58%, different data 39%, duplicate entry 36%" width="1200" height="750" style="width:100%;height:auto" /></p>
+<p>Look at that list again. None of these is a formula error. They are what you get when separate files are asked to behave like one shared database.</p>
+<h2>Can AI find and fix spreadsheet errors?</h2>
+<p>Not reliably. On <a href="https://arxiv.org/pdf/2606.29955">SpreadsheetBench 2</a>, a 2026 test of 321 business spreadsheet tasks, the best of eight models reached 34.89% accuracy overall and only 12% on debugging.</p>
+<p>The gap between building and checking matters most. Models did far better at filling in templates than at finding and fixing faults. The researchers blamed failures mainly on poor inspection of the workbook and edits aimed at the wrong cells. Human reviewers have been accused of both.</p>
+<p><img src="{{CHART_2_URL}}" alt="Chart: AI accuracy on spreadsheet tasks – building templates 52.58%, 35.05%, 28.87% versus debugging 12%, 8%, 7%" width="1200" height="750" style="width:100%;height:auto" /></p>
+<table style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">Model</th><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">Building templates</th><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">Debugging</th></tr></thead><tbody>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Claude Opus 4.6</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">52.58%</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">12%</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">GPT-5.2</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">35.05%</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">8%</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Gemini 3.1 Pro</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">28.87%</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">7%</td></tr>
+</tbody></table>
+<p><em>Source: SpreadsheetBench 2, arXiv, 2026. Share of tasks completed correctly. Newer models may score higher.</em></p>
+<p>Use AI to explain a formula, draft test cases or list hard-coded numbers. Do not let it sign off the reorder file.</p>
+<h2>When should you replace Excel with custom software?</h2>
+<p>Replace Excel when a file has become a system: several people edit it, it triggers money or material movement, and nobody could rebuild it if its owner left. Otherwise, keep it or control it.</p>
+<p>This is the sorting rule we suggest. It is a working framework, not a published benchmark.</p>
+<table style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">Decision</th><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">Signs</th><th style="text-align:left;border-bottom:2px solid #092040;padding:8px">What to do</th></tr></thead><tbody>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Keep</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">One user, short life, easy to recheck: ad hoc analysis, what-if models</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Leave it alone</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Control</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Few users, periodic, feeds a decision: monthly budgets, vendor comparisons</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Name an owner, lock formulas, keep versions, get a second review</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Buy</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Many users, standard process: stock ledger, purchase orders, accounts</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Use the ERP, WMS or accounting package, and configure before customising</td></tr>
+<tr><td style="border-bottom:1px solid #E1E4E8;padding:8px">Build</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Many users, and the logic is specific to you: allocation rules, job pricing, dispatch planning</td><td style="border-bottom:1px solid #E1E4E8;padding:8px">Build a small application with validation and logs, connected to the ERP</td></tr>
+</tbody></table>
+<p><em>Source: Fine Solves decision framework, 2026.</em></p>
+<p>Size is a separate trigger. A modern worksheet stops at <a href="https://support.microsoft.com/en-us/Excel/excel-specifications-and-limits">1,048,576 rows</a>, and scan-level warehouse data can get there. You will feel the pain well before the limit.</p>
+<h2>Is an Excel ledger a compliance problem in India?</h2>
+<p>It can be. Since 1 April 2023, companies that keep books in accounting software must use software with an audit trail, and retain those records for at least 8 years.</p>
+<p>A spreadsheet that holds the actual ledger is a weak place to stand. <a href="https://taxguru.in/company-law/audit-trail-compliance-rule-3-1-rule-11-practitioners-guide.html">One practitioner guide</a> argues that such a file is, in substance, accounting software without the required log. Even large companies struggle: <a href="https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2025/09/chapter-2-trends-in-audit-trail-reporting.pdf.coredownload.pdf">KPMG in India</a> reports that 55 of 93 top listed companies, or 59%, had modified audit-trail reporting in FY25. Operational planning files are a different matter, but anything feeding the books deserves a look. Ask your auditor; this is not legal advice.</p>
+<h2>How to cut spreadsheet risk: a 7-step plan</h2>
+<p>Start with an inventory of files, fix the cheap problems first, and spend on software only where the evidence points.</p>
+<ol>
+<li><strong>List the files that run the business.</strong> Ask each team which file would stop work if it vanished on Monday.</li>
+<li><strong>Score each one.</strong> Count users, money or material affected, frequency, and whether anyone else understands it.</li>
+<li><strong>Write a one-page standard.</strong> In a <a href="https://faculty.tuck.dartmouth.edu/images/uploads/faculty/serp/serp_results.pdf">2005–06 survey of 1,597 users</a>, only 10.1% said their organisation had written spreadsheet standards. Cover owners, versions, inputs and review.</li>
+<li><strong>Review in threes.</strong> Panko’s review shows individuals catching 63% of errors and teams of three 83%. Save this for the top few files.</li>
+<li><strong>Add tripwires.</strong> Check row counts, units, dates, currency and totals against the ERP on every refresh.</li>
+<li><strong>Replace one file first.</strong> Pick the highest score, run old and new side by side for a full cycle, and investigate every mismatch. Some may be old errors in the spreadsheet.</li>
+<li><strong>Budget for testing.</strong> Panko suggests 20% to 40% of development effort. Custom software can carry bugs too; it just hides them more neatly.</li>
+</ol>
+<h2>What this means for Indian businesses</h2>
+<p>Do not swap spreadsheet risk for project risk. In the B-Square survey, 61% of 312 implementations ran over budget, and the average overrun against the original quote was 34%. Successful projects averaged 4.7 months; failed ones dragged to 9.4 months. McKinsey likewise found 60% of supply-chain planning IT projects take more time or money than expected.</p>
+<p>There is an upside: ERP adopters in the same vendor survey reported a median payback of 22 months. So go file by file. Move the standard work into the package you already own, then build only what makes your operation different.</p>
+<p>From the way we build, the old spreadsheet is often the best specification available. It records years of exceptions nobody wrote down. If one file is quietly running your dispatch or purchasing, <a href="https://finesolves.com">Talk to Fine Solves</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>What percentage of spreadsheets contain errors?</h3>
+<p>About 94% of operational spreadsheets in published audits contained errors, based on six studies covering 85 files, according to Raymond Panko’s review. The audits date from 1995 to 2001 and the samples are small. The figure shows how common errors are, not how costly: many have no effect on the result.</p>
+<h3>Should a company stop using Excel?</h3>
+<p>No. Excel is a good tool for analysis, quick models and one-off questions. The risk appears when a file becomes a shared system for stock, orders or planning. Keep personal analysis in Excel, add controls to files that feed decisions, and move multi-user operational files into proper software.</p>
+<h3>How do you reduce spreadsheet errors quickly?</h3>
+<p>Assign an owner to each critical file, lock its formulas, separate inputs from calculations, and add automatic checks on totals, units, dates and row counts. Then have a team of three inspect it. Research puts detection at about 83% for teams of three, against 63% for one person.</p>
+<h3>Can Copilot or other AI tools check my spreadsheets?</h3>
+<p>They can help, but should not be the only check. On the 2026 SpreadsheetBench 2 benchmark, the best of the eight AI models tested completed just 12% of debugging tasks correctly. Use AI to explain formulas and suggest tests, and keep a named person responsible for approval.</p>
+<h3>Is it better to buy an ERP or build custom software to replace Excel?</h3>
+<p>Buy for standard processes such as accounts, stock ledgers and purchase orders. Build for rules that are specific to your business, such as allocation, job pricing or dispatch planning, and connect that application to the ERP. Start with one high-risk file and run both versions in parallel before switching.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://arxiv.org/pdf/1602.02601">What We Don't Know About Spreadsheet Errors Today — Raymond Panko, arXiv, 2016</a></li>
+<li><a href="https://phys.org/news/2024-08-business-spreadsheets-critical-errors.html">Study finds 94% of business spreadsheets have critical errors — Phys.org, on Poon et al., Frontiers of Computer Science, 2024</a></li>
+<li><a href="https://arxiv.org/pdf/0801.0715">Impact of Errors in Operational Spreadsheets — Powell, Lawson and Baker, arXiv</a></li>
+<li><a href="https://www.exceleratedgroup.com/wp-content/uploads/2022/07/McKinsey-to-improve-your-supply-chain-modernize-your-supply-chain-it-v2-1.pdf">To improve your supply chain, modernize your supply-chain IT — McKinsey, survey of May–June 2021</a></li>
+<li><a href="https://www.bsquare.in/images/BSquare_ERP_Adoption_Report_2026_FINAL_updated%20.pdf">Indian Manufacturing ERP Adoption Report — B-Square Solutions, 2026</a></li>
+<li><a href="https://warwick.ac.uk/fac/soc/economics/research/centres/cage/news/23-11-20-nhs_test_and_trace_works_new_research_finds_but_the_data_glitch_which_led_to_over_15000_late_referrals_caused_more_than_125000_additional_covid_19_infections/">NHS Test and Trace works, but the data glitch caused additional infections — CAGE, University of Warwick, 2020</a></li>
+<li><a href="https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2020/twerp_1314_-_fetzer.pdf">Economics working paper 1314 on the contact-tracing data error — University of Warwick, 2020</a></li>
+<li><a href="https://businessexaminer.ca/be-magazine/item/b-c-officials-trace-1-5-billion-gas-revenue-overcount-to-four-spreadsheet-errors/">B.C. officials trace $1.5 billion gas revenue overcount to four spreadsheet errors — Business Examiner, 2026</a></li>
+<li><a href="https://www.lalibre.be/economie/2024/02/14/voici-comment-une-simple-erreur-humaine-a-fait-perdre-86-millions-deuros-au-plus-gros-fonds-souverain-du-monde-ZL55VNHHSFAUJDKAWS2JF2DH6A/">Comment une simple erreur humaine a fait perdre 86 millions d'euros — La Libre, 2024</a></li>
+<li><a href="https://www.theregister.com/2003/06/19/excel_snafu_costs_firm_24m/">Excel snafu costs firm $24 million — The Register, 2003</a></li>
+<li><a href="https://arxiv.org/pdf/2606.29955">SpreadsheetBench 2: Evaluating Agents on End-to-End Business Spreadsheet Workflows — arXiv, 2026</a></li>
+<li><a href="https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2025/09/chapter-2-trends-in-audit-trail-reporting.pdf.coredownload.pdf">Trends in audit trail reporting — KPMG in India, 2025</a></li>
+<li><a href="https://taxguru.in/company-law/audit-trail-compliance-rule-3-1-rule-11-practitioners-guide.html">Audit trail compliance: Rule 3(1) and Rule 11 practitioner's guide — TaxGuru</a></li>
+<li><a href="https://faculty.tuck.dartmouth.edu/images/uploads/faculty/serp/serp_results.pdf">Spreadsheet Engineering Research Project survey results — Tuck School of Business, 2006</a></li>
+<li><a href="https://support.microsoft.com/en-us/Excel/excel-specifications-and-limits">Excel specifications and limits — Microsoft Support</a></li>
+</ul>
+<p><em>Last updated: 16 December 2026. Published by Fine Solves — an AI software development company in Ahmedabad building custom software and AI systems for Indian businesses. <a href="https://finesolves.com">finesolves.com</a></em></p>
+#end
