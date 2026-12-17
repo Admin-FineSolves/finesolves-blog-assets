@@ -1,0 +1,102 @@
+[
+ {
+  "type": "bar",
+  "title": "Phones and laptops rose most in India",
+  "subtitle": "Average price change, October 2025 to October 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Smartphones",
+    16.6
+   ],
+   [
+    "Laptops",
+    13.5
+   ],
+   [
+    "Tablets",
+    13.3
+   ],
+   [
+    "Smart TVs",
+    6.7
+   ],
+   [
+    "Security cameras",
+    5.6
+   ],
+   [
+    "Routers",
+    3.9
+   ]
+  ],
+  "highlight": "Laptops",
+  "source": "Source: Techarc study of 1,097 products, via Deccan Herald, 29 Nov 2026"
+ },
+ {
+  "type": "column",
+  "title": "Every PC segment shrinks in 2027",
+  "subtitle": "India PC shipments forecast, thousand units, excluding tablets",
+  "unit": "",
+  "series": [
+   "2026",
+   "2027"
+  ],
+  "data": [
+   [
+    "Commercial",
+    7846,
+    6905
+   ],
+   [
+    "Consumer",
+    7063,
+    5451
+   ],
+   [
+    "Education",
+    1026,
+    618
+   ],
+   [
+    "Government",
+    262,
+    233
+   ]
+  ],
+  "source": "Source: Omdia, 15 Dec 2026"
+ },
+ {
+  "type": "column",
+  "title": "DRAM price rises are slowing",
+  "subtitle": "Forecast quarterly rise in DRAM contract prices (Q2 2026 not shown)",
+  "unit": "%",
+  "series": [
+   "Low end",
+   "High end"
+  ],
+  "data": [
+   [
+    "Q1 2026",
+    90,
+    95
+   ],
+   [
+    "Q3 2026",
+    13,
+    18
+   ],
+   [
+    "Q4 2026",
+    10,
+    15
+   ],
+   [
+    "Q1 2027",
+    3,
+    8
+   ]
+  ],
+  "source": "Source: TrendForce, Feb–Nov 2026, via BW Businessworld and KitGuru"
+ }
+]
