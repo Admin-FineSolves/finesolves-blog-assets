@@ -1,0 +1,74 @@
+[
+ {
+  "type": "bar",
+  "title": "A TMS cuts freight spend 5–11%",
+  "subtitle": "Average freight savings reported after TMS deployment, by study",
+  "unit": "%",
+  "data": [
+   [
+    "Nucleus Research (2023)",
+    11
+   ],
+   [
+    "ARC Advisory Group",
+    8
+   ],
+   [
+    "Forrester composite (2025)",
+    5
+   ]
+  ],
+  "highlight": "Nucleus Research (2023)",
+  "source": "Source: Nucleus Research; ARC via Logistics Management; Forrester TEI for Alpega, Aug 2025"
+ },
+ {
+  "type": "bar",
+  "title": "Small firms pay double for logistics",
+  "subtitle": "Logistics cost as share of output value, India, 2023-24",
+  "unit": "%",
+  "data": [
+   [
+    "Turnover below ₹5 crore",
+    17
+   ],
+   [
+    "All non-services output",
+    9.09
+   ],
+   [
+    "Largest firms",
+    7.6
+   ]
+  ],
+  "highlight": "Turnover below ₹5 crore",
+  "source": "Source: DPIIT–NCAER logistics cost study, via Outlook Business, Sep 2025 (small firms: 'nearly 17%')"
+ },
+ {
+  "type": "column",
+  "title": "Data quality blocks AI at scale",
+  "subtitle": "Barriers cited vs share using AI at scale, 2026",
+  "unit": "%",
+  "series": [
+   "Shippers",
+   "Logistics providers"
+  ],
+  "data": [
+   [
+    "Data quality",
+    33,
+    45
+   ],
+   [
+    "Integration complexity",
+    39,
+    38
+   ],
+   [
+    "Using AI at scale",
+    19,
+    15
+   ]
+  ],
+  "source": "Source: Descartes 10th Annual Global TM Benchmark Survey (n=600), via AJOT, Sep 2026"
+ }
+]

@@ -1,0 +1,290 @@
+[
+ {
+  "value": "11%",
+  "claim": "average decrease in transportation spending after TMS deployment",
+  "source": "TMS platforms cut transportation costs by 11 percent — Nucleus Research, 2023",
+  "url": "https://nucleusresearch.com/research/single/tms-platforms-cut-transportation-costs-by-11-percent/"
+ },
+ {
+  "value": "8%",
+  "claim": "ARC: companies average approximately 8% savings with a TMS",
+  "source": "State of TMS: interest continues to rise — Logistics Management (ARC Advisory Group, Gartner)",
+  "url": "https://www.logisticsmgmt.com/article/state_of_transportation_management_systems_tms_interest_continues_to_rise"
+ },
+ {
+  "value": "60%",
+  "claim": "nearly 60% of users said less than 10% of net savings went to the TMS",
+  "source": "State of TMS: interest continues to rise — Logistics Management (ARC Advisory Group, Gartner)",
+  "url": "https://www.logisticsmgmt.com/article/state_of_transportation_management_systems_tms_interest_continues_to_rise"
+ },
+ {
+  "value": "10%",
+  "claim": "less than 10% of net savings went to paying for the TMS",
+  "source": "State of TMS: interest continues to rise — Logistics Management (ARC Advisory Group, Gartner)",
+  "url": "https://www.logisticsmgmt.com/article/state_of_transportation_management_systems_tms_interest_continues_to_rise"
+ },
+ {
+  "value": "$20 million",
+  "claim": "historically a company needed about $20 million freight spend to consider a TMS (ARC, Cunnane)",
+  "source": "State of TMS: interest continues to rise — Logistics Management (ARC Advisory Group, Gartner)",
+  "url": "https://www.logisticsmgmt.com/article/state_of_transportation_management_systems_tms_interest_continues_to_rise"
+ },
+ {
+  "value": "$100 million",
+  "claim": "TMS adoption strongest for shippers spending more than $100 million a year on freight (De Muynck, Gartner)",
+  "source": "State of TMS: interest continues to rise — Logistics Management (ARC Advisory Group, Gartner)",
+  "url": "https://www.logisticsmgmt.com/article/state_of_transportation_management_systems_tms_interest_continues_to_rise"
+ },
+ {
+  "value": "5%",
+  "claim": "freight cost savings attributed to TMS in Forrester composite",
+  "source": "The Total Economic Impact of Alpega TMS — Forrester Consulting, August 2025",
+  "url": "https://tei.forrester.com/go/alpega/tms/"
+ },
+ {
+  "value": "80%",
+  "claim": "time saved in freight management",
+  "source": "The Total Economic Impact of Alpega TMS — Forrester Consulting, August 2025",
+  "url": "https://tei.forrester.com/go/alpega/tms/"
+ },
+ {
+  "value": "150%",
+  "claim": "three-year ROI for composite organisation",
+  "source": "The Total Economic Impact of Alpega TMS — Forrester Consulting, August 2025",
+  "url": "https://tei.forrester.com/go/alpega/tms/"
+ },
+ {
+  "value": "7.97%",
+  "claim": "India logistics cost as share of GDP, 2023-24",
+  "source": "India's logistics cost pegged at 7.97% of GDP (DPIIT–NCAER) — Outlook Business, 25 Sep 2025",
+  "url": "https://www.outlookbusiness.com/economy-and-policy/indias-logistics-cost-pegged-at-797-pc-of-gdp-in-first-systematic-study"
+ },
+ {
+  "value": "₹24.01 lakh crore",
+  "claim": "India logistics cost 2023-24 at current prices",
+  "source": "India's logistics cost pegged at 7.97% of GDP (DPIIT–NCAER) — Outlook Business, 25 Sep 2025",
+  "url": "https://www.outlookbusiness.com/economy-and-policy/indias-logistics-cost-pegged-at-797-pc-of-gdp-in-first-systematic-study"
+ },
+ {
+  "value": "9.09%",
+  "claim": "logistics cost as share of non-services output",
+  "source": "India's logistics cost pegged at 7.97% of GDP (DPIIT–NCAER) — Outlook Business, 25 Sep 2025",
+  "url": "https://www.outlookbusiness.com/economy-and-policy/indias-logistics-cost-pegged-at-797-pc-of-gdp-in-first-systematic-study"
+ },
+ {
+  "value": "17%",
+  "claim": "firms with turnover below ₹5 crore spend nearly 17% of output value on logistics",
+  "source": "India's logistics cost pegged at 7.97% of GDP (DPIIT–NCAER) — Outlook Business, 25 Sep 2025",
+  "url": "https://www.outlookbusiness.com/economy-and-policy/indias-logistics-cost-pegged-at-797-pc-of-gdp-in-first-systematic-study"
+ },
+ {
+  "value": "₹5 crore",
+  "claim": "turnover threshold for small firms in DPIIT-NCAER study",
+  "source": "India's logistics cost pegged at 7.97% of GDP (DPIIT–NCAER) — Outlook Business, 25 Sep 2025",
+  "url": "https://www.outlookbusiness.com/economy-and-policy/indias-logistics-cost-pegged-at-797-pc-of-gdp-in-first-systematic-study"
+ },
+ {
+  "value": "7.6%",
+  "claim": "large firms spend closer to 7.6% of output value on logistics",
+  "source": "India's logistics cost pegged at 7.97% of GDP (DPIIT–NCAER) — Outlook Business, 25 Sep 2025",
+  "url": "https://www.outlookbusiness.com/economy-and-policy/indias-logistics-cost-pegged-at-797-pc-of-gdp-in-first-systematic-study"
+ },
+ {
+  "value": "₹1.96",
+  "claim": "rail freight cost per tonne-km",
+  "source": "India's logistics cost pegged at 7.97% of GDP (DPIIT–NCAER) — Outlook Business, 25 Sep 2025",
+  "url": "https://www.outlookbusiness.com/economy-and-policy/indias-logistics-cost-pegged-at-797-pc-of-gdp-in-first-systematic-study"
+ },
+ {
+  "value": "₹72",
+  "claim": "air freight cost per tonne-km",
+  "source": "India's logistics cost pegged at 7.97% of GDP (DPIIT–NCAER) — Outlook Business, 25 Sep 2025",
+  "url": "https://www.outlookbusiness.com/economy-and-policy/indias-logistics-cost-pegged-at-797-pc-of-gdp-in-first-systematic-study"
+ },
+ {
+  "value": "42.1%",
+  "claim": "fuel share of road freight expenses",
+  "source": "India's logistics cost pegged at 7.97% of GDP (DPIIT–NCAER) — Outlook Business, 25 Sep 2025",
+  "url": "https://www.outlookbusiness.com/economy-and-policy/indias-logistics-cost-pegged-at-797-pc-of-gdp-in-first-systematic-study"
+ },
+ {
+  "value": "14%",
+  "claim": "previously cited 13–14% of GDP logistics cost estimate",
+  "source": "Logistics cost assessment report launch — PIB, 20 Sep 2025",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168995"
+ },
+ {
+  "value": "30%",
+  "claim": "25–30% of truck return trips run empty",
+  "source": "Logistics costs to GDP: Can Budget 2026 finally move the needle? — KPMG in India, Jan 2026",
+  "url": "https://kpmg.com/in/en/blogs/2026/01/logistics-costs-to-gdp-can-budget-2026-finally-move-the-needle.html"
+ },
+ {
+  "value": "7%",
+  "claim": "each 10% rise in utilisation cuts long-haul freight rates 6–7%; digitisation saves 5–7% of logistics value",
+  "source": "Logistics costs to GDP: Can Budget 2026 finally move the needle? — KPMG in India, Jan 2026",
+  "url": "https://kpmg.com/in/en/blogs/2026/01/logistics-costs-to-gdp-can-budget-2026-finally-move-the-needle.html"
+ },
+ {
+  "value": "20%",
+  "claim": "integrated freight data could cut corridor travel times 15–20%",
+  "source": "Logistics costs to GDP: Can Budget 2026 finally move the needle? — KPMG in India, Jan 2026",
+  "url": "https://kpmg.com/in/en/blogs/2026/01/logistics-costs-to-gdp-can-budget-2026-finally-move-the-needle.html"
+ },
+ {
+  "value": "10 million",
+  "claim": "India has over 10 million trucks",
+  "source": "Logistics costs to GDP: Can Budget 2026 finally move the needle? — KPMG in India, Jan 2026",
+  "url": "https://kpmg.com/in/en/blogs/2026/01/logistics-costs-to-gdp-can-budget-2026-finally-move-the-needle.html"
+ },
+ {
+  "value": "30%",
+  "claim": "CEEW LSP survey: empty trips about 30% of all trips",
+  "source": "Can Indian Highways Support Zero-Emission Trucking? — CEEW, Oct 2025",
+  "url": "https://www.ceew.in/node/4713"
+ },
+ {
+  "value": "80%",
+  "claim": "operators with 1–5 trucks are ~80% of the sector (CEEW citing OECD-ITF 2024)",
+  "source": "Can Indian Highways Support Zero-Emission Trucking? — CEEW, Oct 2025",
+  "url": "https://www.ceew.in/node/4713"
+ },
+ {
+  "value": "71%",
+  "claim": "share of Indian freight moving by road",
+  "source": "Opportunities for cleaner, more efficient freight transport in India — RMI/NITI Aayog, 2021",
+  "url": "https://rmi.org/resources/opportunities-for-cleaner-more-efficient-freight-transport-in-india/"
+ },
+ {
+  "value": "19%",
+  "claim": "share of Indian freight moving by rail",
+  "source": "Opportunities for cleaner, more efficient freight transport in India — RMI/NITI Aayog, 2021",
+  "url": "https://rmi.org/resources/opportunities-for-cleaner-more-efficient-freight-transport-in-india/"
+ },
+ {
+  "value": "19%",
+  "claim": "shippers using AI at scale in transportation",
+  "source": "Descartes 10th annual Global TM Benchmark Survey — AJOT, 17 Sep 2026",
+  "url": "https://www.ajot.com/news/descartes-10th-annual-study-finds-transportation-technology-investment-has-increased-nearly-50-over-the-past-decade"
+ },
+ {
+  "value": "15%",
+  "claim": "LSPs using AI at scale",
+  "source": "Descartes 10th annual Global TM Benchmark Survey — AJOT, 17 Sep 2026",
+  "url": "https://www.ajot.com/news/descartes-10th-annual-study-finds-transportation-technology-investment-has-increased-nearly-50-over-the-past-decade"
+ },
+ {
+  "value": "33%",
+  "claim": "shippers citing data quality as leading barrier to scaling AI",
+  "source": "Descartes 10th annual Global TM Benchmark Survey — AJOT, 17 Sep 2026",
+  "url": "https://www.ajot.com/news/descartes-10th-annual-study-finds-transportation-technology-investment-has-increased-nearly-50-over-the-past-decade"
+ },
+ {
+  "value": "45%",
+  "claim": "LSPs citing data quality as leading barrier",
+  "source": "Descartes 10th annual Global TM Benchmark Survey — AJOT, 17 Sep 2026",
+  "url": "https://www.ajot.com/news/descartes-10th-annual-study-finds-transportation-technology-investment-has-increased-nearly-50-over-the-past-decade"
+ },
+ {
+  "value": "39%",
+  "claim": "shippers citing integration complexity as barrier",
+  "source": "Descartes 10th annual Global TM Benchmark Survey — AJOT, 17 Sep 2026",
+  "url": "https://www.ajot.com/news/descartes-10th-annual-study-finds-transportation-technology-investment-has-increased-nearly-50-over-the-past-decade"
+ },
+ {
+  "value": "38%",
+  "claim": "LSPs citing integration complexity",
+  "source": "Descartes 10th annual Global TM Benchmark Survey — AJOT, 17 Sep 2026",
+  "url": "https://www.ajot.com/news/descartes-10th-annual-study-finds-transportation-technology-investment-has-increased-nearly-50-over-the-past-decade"
+ },
+ {
+  "value": "35%",
+  "claim": "shippers naming freight cost management as largest challenge",
+  "source": "Descartes 10th annual Global TM Benchmark Survey — AJOT, 17 Sep 2026",
+  "url": "https://www.ajot.com/news/descartes-10th-annual-study-finds-transportation-technology-investment-has-increased-nearly-50-over-the-past-decade"
+ },
+ {
+  "value": "25%",
+  "claim": "LSPs naming freight cost management as largest challenge",
+  "source": "Descartes 10th annual Global TM Benchmark Survey — AJOT, 17 Sep 2026",
+  "url": "https://www.ajot.com/news/descartes-10th-annual-study-finds-transportation-technology-investment-has-increased-nearly-50-over-the-past-decade"
+ },
+ {
+  "value": "55%",
+  "claim": "shippers realising reduced administrative and labour costs from AI",
+  "source": "Descartes 10th annual Global TM Benchmark Survey — AJOT, 17 Sep 2026",
+  "url": "https://www.ajot.com/news/descartes-10th-annual-study-finds-transportation-technology-investment-has-increased-nearly-50-over-the-past-decade"
+ },
+ {
+  "value": "46%",
+  "claim": "LSPs realising freight cost reduction from AI",
+  "source": "Descartes 10th annual Global TM Benchmark Survey — AJOT, 17 Sep 2026",
+  "url": "https://www.ajot.com/news/descartes-10th-annual-study-finds-transportation-technology-investment-has-increased-nearly-50-over-the-past-decade"
+ },
+ {
+  "value": "58%",
+  "claim": "AI adoption as next-two-year priority",
+  "source": "Descartes 10th annual Global TM Benchmark Survey — AJOT, 17 Sep 2026",
+  "url": "https://www.ajot.com/news/descartes-10th-annual-study-finds-transportation-technology-investment-has-increased-nearly-50-over-the-past-decade"
+ },
+ {
+  "value": "57%",
+  "claim": "reducing freight costs as next-two-year priority",
+  "source": "Descartes 10th annual Global TM Benchmark Survey — AJOT, 17 Sep 2026",
+  "url": "https://www.ajot.com/news/descartes-10th-annual-study-finds-transportation-technology-investment-has-increased-nearly-50-over-the-past-decade"
+ },
+ {
+  "value": "85%",
+  "claim": "view transportation as competitive weapon or differentiator (vs 65% in 2017)",
+  "source": "Descartes 10th annual Global TM Benchmark Survey — AJOT, 17 Sep 2026",
+  "url": "https://www.ajot.com/news/descartes-10th-annual-study-finds-transportation-technology-investment-has-increased-nearly-50-over-the-past-decade"
+ },
+ {
+  "value": "65%",
+  "claim": "2017 share viewing transportation as competitive weapon or differentiator",
+  "source": "Descartes 10th annual Global TM Benchmark Survey — AJOT, 17 Sep 2026",
+  "url": "https://www.ajot.com/news/descartes-10th-annual-study-finds-transportation-technology-investment-has-increased-nearly-50-over-the-past-decade"
+ },
+ {
+  "value": "3%",
+  "claim": "respondents using no AI",
+  "source": "2025 European Transport Management Benchmark Survey — Descartes",
+  "url": "https://www.descartes.com/sites/default/files/media/documents/2025-12/Whitepaper_TM_Benchmark_Survey.pdf"
+ },
+ {
+  "value": "41%",
+  "claim": "use AI for data-entry automation",
+  "source": "2025 European Transport Management Benchmark Survey — Descartes",
+  "url": "https://www.descartes.com/sites/default/files/media/documents/2025-12/Whitepaper_TM_Benchmark_Survey.pdf"
+ },
+ {
+  "value": "37%",
+  "claim": "use AI for route/load optimisation",
+  "source": "2025 European Transport Management Benchmark Survey — Descartes",
+  "url": "https://www.descartes.com/sites/default/files/media/documents/2025-12/Whitepaper_TM_Benchmark_Survey.pdf"
+ },
+ {
+  "value": "29%",
+  "claim": "use AI for freight forecasting",
+  "source": "2025 European Transport Management Benchmark Survey — Descartes",
+  "url": "https://www.descartes.com/sites/default/files/media/documents/2025-12/Whitepaper_TM_Benchmark_Survey.pdf"
+ },
+ {
+  "value": "$21.8 billion",
+  "claim": "global TMS market 2026",
+  "source": "Transportation Management Systems Market — Grand View Research",
+  "url": "https://grandviewresearch.com/industry-analysis/transportation-management-systems-market"
+ },
+ {
+  "value": "$68.4 billion",
+  "claim": "global TMS market projected by 2033",
+  "source": "Transportation Management Systems Market — Grand View Research",
+  "url": "https://grandviewresearch.com/industry-analysis/transportation-management-systems-market"
+ },
+ {
+  "value": "160 crore",
+  "claim": "ULIP digital transactions",
+  "source": "ULIP crosses 160 crore transactions — IANS, 16 Sep 2025",
+  "url": "https://ianslive.in/unified-logistics-interface-platform-crosses-160-crore-transactions-under-national-logistics-policy--20250916184906"
+ }
+]
