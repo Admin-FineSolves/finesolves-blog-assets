@@ -1,0 +1,86 @@
+[
+ {
+  "type": "bar",
+  "title": "US lanes still cost the most per box",
+  "subtitle": "Drewry WCI spot rate, US$ per 40ft container, 10 December 2026",
+  "unit": "",
+  "data": [
+   [
+    "Shanghai–New York",
+    7386
+   ],
+   [
+    "Shanghai–Los Angeles",
+    6523
+   ],
+   [
+    "Shanghai–Genoa",
+    5793
+   ],
+   [
+    "Shanghai–Rotterdam",
+    4244
+   ]
+  ],
+  "highlight": "Shanghai–Genoa",
+  "source": "Source: Drewry World Container Index, via ShipUniverse, 10 Dec 2026"
+ },
+ {
+  "type": "line",
+  "title": "Container rates turned back up in December",
+  "subtitle": "Drewry WCI composite, US$ per 40ft container, weekly",
+  "unit": "",
+  "series": [
+   "WCI"
+  ],
+  "data": [
+   [
+    "19 Nov",
+    4176
+   ],
+   [
+    "26 Nov",
+    4032
+   ],
+   [
+    "3 Dec",
+    4308
+   ],
+   [
+    "10 Dec",
+    4358
+   ]
+  ],
+  "source": "Source: Drewry World Container Index, via ShipUniverse, 10 Dec 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Ships still arrive late on most voyages",
+  "subtitle": "Share of vessels arriving on time, by trade lane and period, 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Asia–N America, Mar",
+    52.7
+   ],
+   [
+    "Asia–N Europe, Jun",
+    38.2
+   ],
+   [
+    "Asia–N America, Dec*",
+    19.6
+   ],
+   [
+    "Asia–N Europe, Dec*",
+    6.4
+   ],
+   [
+    "Asia–N Europe, Nov",
+    3.6
+   ]
+  ],
+  "highlight": "Asia–N Europe, Dec*",
+  "source": "Source: Xeneta via AJOT, 11 Dec 2026. *December to date"
+ }
+]
