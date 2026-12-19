@@ -1,0 +1,296 @@
+[
+ {
+  "value": "22%",
+  "claim": "organisations that have piloted or implemented AI agents in supply chains",
+  "source": "Resilient by design: Reinventing supply chains with human-agent operations — Capgemini Research Institute, 2026",
+  "url": "https://capgemini.com/insights/research-library/reinventing-supply-chains/"
+ },
+ {
+  "value": "16%",
+  "claim": "share piloted/implemented AI agents in 2025",
+  "source": "Resilient by design: Reinventing supply chains with human-agent operations — Capgemini Research Institute, 2026",
+  "url": "https://capgemini.com/insights/research-library/reinventing-supply-chains/"
+ },
+ {
+  "value": "65%",
+  "claim": "organisations that have allocated funding to AI agents in supply chains",
+  "source": "Resilient by design: Reinventing supply chains with human-agent operations — Capgemini Research Institute, 2026",
+  "url": "https://capgemini.com/insights/research-library/reinventing-supply-chains/"
+ },
+ {
+  "value": "32%",
+  "claim": "share with no plans to explore AI agents in 2025 (fell to 21%)",
+  "source": "Resilient by design: Reinventing supply chains with human-agent operations — Capgemini Research Institute, 2026",
+  "url": "https://capgemini.com/insights/research-library/reinventing-supply-chains/"
+ },
+ {
+  "value": "21%",
+  "claim": "share with no plans to explore AI agents in 2026",
+  "source": "Resilient by design: Reinventing supply chains with human-agent operations — Capgemini Research Institute, 2026",
+  "url": "https://capgemini.com/insights/research-library/reinventing-supply-chains/"
+ },
+ {
+  "value": "25%",
+  "claim": "expect fully automated supply chains within three to five years",
+  "source": "Resilient by design: Reinventing supply chains with human-agent operations — Capgemini Research Institute, 2026",
+  "url": "https://capgemini.com/insights/research-library/reinventing-supply-chains/"
+ },
+ {
+  "value": "37%",
+  "claim": "expected fully automated supply chains in 2025",
+  "source": "Resilient by design: Reinventing supply chains with human-agent operations — Capgemini Research Institute, 2026",
+  "url": "https://capgemini.com/insights/research-library/reinventing-supply-chains/"
+ },
+ {
+  "value": "84%",
+  "claim": "say people must retain authority to validate AI-generated decisions",
+  "source": "Resilient by design: Reinventing supply chains with human-agent operations — Capgemini Research Institute, 2026",
+  "url": "https://capgemini.com/insights/research-library/reinventing-supply-chains/"
+ },
+ {
+  "value": "10%",
+  "claim": "average resilience improvement of roughly 10% over three years expected by agent adopters",
+  "source": "Resilient by design: Reinventing supply chains with human-agent operations — Capgemini Research Institute, 2026",
+  "url": "https://capgemini.com/insights/research-library/reinventing-supply-chains/"
+ },
+ {
+  "value": "$53 billion",
+  "claim": "SCM software with agentic AI spend by 2030",
+  "source": "Gartner forecasts SCM software with agentic AI will grow to $53 billion by 2030 — Gartner, Apr 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-04-07-gartner-forecasts-supply-chain-management-software-with-agentic-ai-will-grow-to-53-billion-in-spend-by-2030"
+ },
+ {
+  "value": "$2 billion",
+  "claim": "SCM software with agentic AI spend under $2 billion in 2025",
+  "source": "Gartner forecasts SCM software with agentic AI will grow to $53 billion by 2030 — Gartner, Apr 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-04-07-gartner-forecasts-supply-chain-management-software-with-agentic-ai-will-grow-to-53-billion-in-spend-by-2030"
+ },
+ {
+  "value": "5%",
+  "claim": "enterprises using SCM software that had adopted agentic AI features in 2025",
+  "source": "Gartner forecasts SCM software with agentic AI will grow to $53 billion by 2030 — Gartner, Apr 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-04-07-gartner-forecasts-supply-chain-management-software-with-agentic-ai-will-grow-to-53-billion-in-spend-by-2030"
+ },
+ {
+  "value": "60%",
+  "claim": "enterprises using SCM software expected to adopt agentic AI features by 2030",
+  "source": "Gartner forecasts SCM software with agentic AI will grow to $53 billion by 2030 — Gartner, Apr 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-04-07-gartner-forecasts-supply-chain-management-software-with-agentic-ai-will-grow-to-53-billion-in-spend-by-2030"
+ },
+ {
+  "value": "5%",
+  "claim": "only 5% of organizations will make at least 10% of planning decisions autonomously by 2030",
+  "source": "Gartner predicts only 5% will make 10% of planning decisions autonomously by 2030 — Gartner, Sep 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030"
+ },
+ {
+  "value": "10%",
+  "claim": "at least 10% of planning decisions made autonomously",
+  "source": "Gartner predicts only 5% will make 10% of planning decisions autonomously by 2030 — Gartner, Sep 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030"
+ },
+ {
+  "value": "83%",
+  "claim": "spent at least $3 million on automating supply chain planning",
+  "source": "Gartner predicts only 5% will make 10% of planning decisions autonomously by 2030 — Gartner, Sep 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030"
+ },
+ {
+  "value": "$3 million",
+  "claim": "minimum spend on automating supply chain planning (83% of respondents)",
+  "source": "Gartner predicts only 5% will make 10% of planning decisions autonomously by 2030 — Gartner, Sep 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030"
+ },
+ {
+  "value": "51%",
+  "claim": "spent between $3 million and $10 million",
+  "source": "Gartner predicts only 5% will make 10% of planning decisions autonomously by 2030 — Gartner, Sep 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030"
+ },
+ {
+  "value": "$10 million",
+  "claim": "upper bound of 51% spend band",
+  "source": "Gartner predicts only 5% will make 10% of planning decisions autonomously by 2030 — Gartner, Sep 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-predicts-only-5-percent-of-organizations-will-make-at-least-10-percent-of-supply-chain-planning-decisions-autonomously-by-2030"
+ },
+ {
+  "value": "60%",
+  "claim": "by 2031, 60% of supply chain disruptions resolved without human intervention",
+  "source": "Gartner predicts 60% of disruptions resolved without humans by 2031 — Gartner, Mar 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-03-18-gartner-predicts-60-percent-of-supply-chain-disruptions-will-be-resolved-without-human-intervention-by-2031"
+ },
+ {
+  "value": "55%",
+  "claim": "supply chain leaders expecting agentic AI to reduce entry-level hiring needs",
+  "source": "Gartner survey on agentic AI and entry-level hiring — Gartner, Feb 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-02-25-gartner-survey-shows-55-percent-of-supply-chain-leaders-expect-agentic-ai-to-reduce-entry-level-hiring-needs"
+ },
+ {
+  "value": "86%",
+  "claim": "agree agentic AI will require new processes for developing talent pipelines",
+  "source": "Gartner survey on agentic AI and entry-level hiring — Gartner, Feb 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-02-25-gartner-survey-shows-55-percent-of-supply-chain-leaders-expect-agentic-ai-to-reduce-entry-level-hiring-needs"
+ },
+ {
+  "value": "40%",
+  "claim": "over 40% of agentic AI projects will be canceled by end of 2027",
+  "source": "Gartner predicts over 40% of agentic AI projects will be canceled by end of 2027 — Gartner, Jun 2025",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+ },
+ {
+  "value": "33%",
+  "claim": "enterprise software applications including agentic AI by 2028",
+  "source": "Gartner predicts over 40% of agentic AI projects will be canceled by end of 2027 — Gartner, Jun 2025",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+ },
+ {
+  "value": "37%",
+  "claim": "comfortable assigning AI agents to run full end-to-end operational processes",
+  "source": "2026 Digital Trends in Operations Survey — PwC, Apr 2026",
+  "url": "https://www.pwc.com/us/en/services/consulting/fit-for-growth/digital-supply-chain-survey.html"
+ },
+ {
+  "value": "89%",
+  "claim": "say tech investments haven't fully delivered expected results",
+  "source": "2026 Digital Trends in Operations Survey — PwC, Apr 2026",
+  "url": "https://www.pwc.com/us/en/services/consulting/fit-for-growth/digital-supply-chain-survey.html"
+ },
+ {
+  "value": "89%",
+  "claim": "say actionable data matters more than comprehensive data",
+  "source": "2026 Digital Trends in Operations Survey — PwC, Apr 2026",
+  "url": "https://www.pwc.com/us/en/services/consulting/fit-for-growth/digital-supply-chain-survey.html"
+ },
+ {
+  "value": "87%",
+  "claim": "say poor data quality has hurt progress on digital value",
+  "source": "2026 Digital Trends in Operations Survey — PwC, Apr 2026",
+  "url": "https://www.pwc.com/us/en/services/consulting/fit-for-growth/digital-supply-chain-survey.html"
+ },
+ {
+  "value": "65%",
+  "claim": "consumer markets companies deploying AI agents in demand planning/forecasting and sourcing/procurement",
+  "source": "2026 Digital Trends in Operations Survey — PwC, Apr 2026",
+  "url": "https://www.pwc.com/us/en/services/consulting/fit-for-growth/digital-supply-chain-survey.html"
+ },
+ {
+  "value": "42%",
+  "claim": "logistics organizations not yet exploring agentic AI",
+  "source": "ORTEC survey of 2,000+ logistics executives — AJOT, Jan 2026",
+  "url": "https://www.ajot.com/news/ortec-survey-finds-42-of-logistics-leaders-still-holding-back-on-agentic-ai-as-2026-becomes-a-pivotal-year?sub4=Fast-Lane"
+ },
+ {
+  "value": "42%",
+  "claim": "redesigning business processes for autonomous decision-making as top structural risk",
+  "source": "ORTEC survey of 2,000+ logistics executives — AJOT, Jan 2026",
+  "url": "https://www.ajot.com/news/ortec-survey-finds-42-of-logistics-leaders-still-holding-back-on-agentic-ai-as-2026-becomes-a-pivotal-year?sub4=Fast-Lane"
+ },
+ {
+  "value": "23%",
+  "claim": "plan to pilot agentic AI within 12 months",
+  "source": "ORTEC survey of 2,000+ logistics executives — AJOT, Jan 2026",
+  "url": "https://www.ajot.com/news/ortec-survey-finds-42-of-logistics-leaders-still-holding-back-on-agentic-ai-as-2026-becomes-a-pivotal-year?sub4=Fast-Lane"
+ },
+ {
+  "value": "32%",
+  "claim": "high integration costs with existing systems as top frustration",
+  "source": "ORTEC survey of 2,000+ logistics executives — AJOT, Jan 2026",
+  "url": "https://www.ajot.com/news/ortec-survey-finds-42-of-logistics-leaders-still-holding-back-on-agentic-ai-as-2026-becomes-a-pivotal-year?sub4=Fast-Lane"
+ },
+ {
+  "value": "26%",
+  "claim": "lack of model explainability",
+  "source": "ORTEC survey of 2,000+ logistics executives — AJOT, Jan 2026",
+  "url": "https://www.ajot.com/news/ortec-survey-finds-42-of-logistics-leaders-still-holding-back-on-agentic-ai-as-2026-becomes-a-pivotal-year?sub4=Fast-Lane"
+ },
+ {
+  "value": "22%",
+  "claim": "poor data quality",
+  "source": "ORTEC survey of 2,000+ logistics executives — AJOT, Jan 2026",
+  "url": "https://www.ajot.com/news/ortec-survey-finds-42-of-logistics-leaders-still-holding-back-on-agentic-ai-as-2026-becomes-a-pivotal-year?sub4=Fast-Lane"
+ },
+ {
+  "value": "35%",
+  "claim": "first- and final-mile route scheduling as top target for agentic AI",
+  "source": "ORTEC survey of 2,000+ logistics executives — AJOT, Jan 2026",
+  "url": "https://www.ajot.com/news/ortec-survey-finds-42-of-logistics-leaders-still-holding-back-on-agentic-ai-as-2026-becomes-a-pivotal-year?sub4=Fast-Lane"
+ },
+ {
+  "value": "20%",
+  "claim": "global supply chain network design as target",
+  "source": "ORTEC survey of 2,000+ logistics executives — AJOT, Jan 2026",
+  "url": "https://www.ajot.com/news/ortec-survey-finds-42-of-logistics-leaders-still-holding-back-on-agentic-ai-as-2026-becomes-a-pivotal-year?sub4=Fast-Lane"
+ },
+ {
+  "value": "40%",
+  "claim": "firms already using AI agents in cross-functional roles (US/Europe, 2025)",
+  "source": "How far will AI agents go? — GEP, 2025",
+  "url": "https://www.gep.com/research-reports/how-far-will-ai-agents-go"
+ },
+ {
+  "value": "20%",
+  "claim": "Indian enterprises prioritising supply chain and operations for agentic AI deployment",
+  "source": "Deloitte–Google Cloud Enterprise Agentic Quotient study — Entrepreneur India, Dec 2026",
+  "url": "https://india.entrepreneur.com/business-news/indian-enterprises-score-62-on-agentic-ai-readines-finds-deloitte-google-cloud-study"
+ },
+ {
+  "value": "56.7%",
+  "claim": "prioritised customer experience, marketing and sales",
+  "source": "Deloitte–Google Cloud Enterprise Agentic Quotient study — Entrepreneur India, Dec 2026",
+  "url": "https://india.entrepreneur.com/business-news/indian-enterprises-score-62-on-agentic-ai-readines-finds-deloitte-google-cloud-study"
+ },
+ {
+  "value": "53.3%",
+  "claim": "preferred a human-in-the-loop approach",
+  "source": "Deloitte–Google Cloud Enterprise Agentic Quotient study — Entrepreneur India, Dec 2026",
+  "url": "https://india.entrepreneur.com/business-news/indian-enterprises-score-62-on-agentic-ai-readines-finds-deloitte-google-cloud-study"
+ },
+ {
+  "value": "59%",
+  "claim": "Indian business leaders using AI agents to automate work",
+  "source": "KPMG–CII report on AI agents — YourStory, Nov 2026",
+  "url": "https://yourstory.com/ai-story/ai-agents-indian-business-leaders-kpmg-cii"
+ },
+ {
+  "value": "46%",
+  "claim": "Indian CEOs saying agentic AI already has significant or transformational impact (KPMG 2026 India CEO Outlook)",
+  "source": "KPMG–CII report on AI agents — YourStory, Nov 2026",
+  "url": "https://yourstory.com/ai-story/ai-agents-indian-business-leaders-kpmg-cii"
+ },
+ {
+  "value": "95%",
+  "claim": "more than 95% of organisations allocate less than 20% of IT budgets to AI",
+  "source": "EY–CII The AIdea of India: Outlook 2026 — BestMediaInfo, Nov 2025",
+  "url": "https://bestmediainfo.com/insights/customer-service-and-marketing-lead-ai-adoption-as-operations-and-supply-chain-catch-up-10780728"
+ },
+ {
+  "value": "20%",
+  "claim": "threshold share of IT budget allocated to AI",
+  "source": "EY–CII The AIdea of India: Outlook 2026 — BestMediaInfo, Nov 2025",
+  "url": "https://bestmediainfo.com/insights/customer-service-and-marketing-lead-ai-adoption-as-operations-and-supply-chain-catch-up-10780728"
+ },
+ {
+  "value": "4%",
+  "claim": "only 4% have crossed the 20% IT budget threshold",
+  "source": "EY–CII The AIdea of India: Outlook 2026 — BestMediaInfo, Nov 2025",
+  "url": "https://bestmediainfo.com/insights/customer-service-and-marketing-lead-ai-adoption-as-operations-and-supply-chain-catch-up-10780728"
+ },
+ {
+  "value": "78%",
+  "claim": "cite connecting AI to core platforms and poor data quality as top challenges",
+  "source": "EY–CII The AIdea of India: Outlook 2026 — BestMediaInfo, Nov 2025",
+  "url": "https://bestmediainfo.com/insights/customer-service-and-marketing-lead-ai-adoption-as-operations-and-supply-chain-catch-up-10780728"
+ },
+ {
+  "value": "47%",
+  "claim": "have multiple use cases live in production",
+  "source": "The AIdea of India: Outlook 2026 survey findings — EY India, 2025",
+  "url": "https://www.ey.com/en_in/insights/ai/agentic-ai-india/aidea-survey-findings"
+ },
+ {
+  "value": "91%",
+  "claim": "rank speed of deployment as top factor in buy-vs-build decisions",
+  "source": "The AIdea of India: Outlook 2026 survey findings — EY India, 2025",
+  "url": "https://www.ey.com/en_in/insights/ai/agentic-ai-india/aidea-survey-findings"
+ }
+]

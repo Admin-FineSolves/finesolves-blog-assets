@@ -1,0 +1,19 @@
+[
+ {"type":"column","title":"Pilots up, autonomy hopes down",
+  "subtitle":"Supply chain AI agents, share of executives, 2025 vs 2026",
+  "unit":"%","series":["2025","2026"],
+  "data":[["Piloted or implemented agents",16,22],["Expect full automation in 3–5 yrs",37,25],["No plans to explore agents",32,21]],
+  "source":"Source: Capgemini Research Institute, Resilient by design (n=1,000), Nov 2026"},
+ {"type":"bar","title":"Most leaders keep humans in charge",
+  "subtitle":"Attitudes to AI agent autonomy in operations, 2026",
+  "unit":"%",
+  "data":[["Humans must validate AI decisions",84],["India: prefer human-in-the-loop",53.3],["OK with agents running end to end",37],["Expect full automation in 3–5 yrs",25]],
+  "highlight":"India: prefer human-in-the-loop",
+  "source":"Source: Capgemini 2026 (global); Deloitte–Google Cloud 2026 (India); PwC 2026 (US, n=767)"},
+ {"type":"bar","title":"Integration cost is the top frustration",
+  "subtitle":"Top frustration with agentic AI, logistics executives, North America",
+  "unit":"%",
+  "data":[["High integration costs",32],["Lack of model explainability",26],["Poor data quality",22]],
+  "highlight":"High integration costs",
+  "source":"Source: ORTEC survey of 2,000+ executives, Nov 2025, via AJOT, Jan 2026"}
+]
