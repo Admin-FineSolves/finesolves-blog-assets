@@ -1,0 +1,101 @@
+[
+ {
+  "type": "bar",
+  "title": "MG leads January hikes at 5%",
+  "subtitle": "Maximum announced price increase from 1 January 2027, by carmaker, India",
+  "unit": "%",
+  "data": [
+   [
+    "JSW MG Motor",
+    5
+   ],
+   [
+    "Mahindra",
+    3.5
+   ],
+   [
+    "Renault",
+    3.5
+   ],
+   [
+    "Citroen",
+    3
+   ],
+   [
+    "BMW Group India",
+    3
+   ],
+   [
+    "Kia",
+    2
+   ],
+   [
+    "Audi",
+    2
+   ],
+   [
+    "Jeep",
+    2
+   ]
+  ],
+  "highlight": "JSW MG Motor",
+  "source": "Source: Cars24 News and Business Today, 11–16 Dec 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Fuel, chemicals and metals drive input inflation",
+  "subtitle": "WPI inflation by group, year on year, India, November 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Fuel and power",
+    31.22
+   ],
+   [
+    "Chemicals",
+    17.02
+   ],
+   [
+    "Basic metals",
+    16.61
+   ],
+   [
+    "Rubber and plastic",
+    14.23
+   ],
+   [
+    "Headline WPI",
+    11.92
+   ],
+   [
+    "Manufactured products",
+    9.05
+   ]
+  ],
+  "highlight": "Basic metals",
+  "source": "Source: Ministry of Commerce and Industry WPI data, via Business Today, 14 Dec 2026"
+ },
+ {
+  "type": "column",
+  "title": "Flat steel rose ₹6,000–8,500 a tonne",
+  "subtitle": "Indian flat steel price, ₹ per tonne, start of August vs September 2026",
+  "unit": "",
+  "series": [
+   "Start of August",
+   "September"
+  ],
+  "data": [
+   [
+    "Hot-rolled coil (HRC)",
+    58000,
+    64000
+   ],
+   [
+    "Cold-rolled coil (CRC)",
+    66500,
+    75000
+   ]
+  ],
+  "source": "Source: BigMint, via The Pioneer, 22 Sep 2026"
+ }
+]
