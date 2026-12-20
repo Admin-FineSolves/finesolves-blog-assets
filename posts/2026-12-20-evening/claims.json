@@ -1,0 +1,278 @@
+[
+ {
+  "value": "50-60%",
+  "claim": "diesel share of overall transporter costs",
+  "source": "CRISIL via Angel One — CRISIL warns diesel price hike could hit India's trucking sector (May 2026)",
+  "url": "https://www.angelone.in/news/market-updates/crisil-warns-diesel-price-hike-could-hit-india-s-trucking-sector-push-freight-rates-higher"
+ },
+ {
+  "value": "60%",
+  "claim": "upper end of diesel share of transporter costs (50-60%)",
+  "source": "CRISIL via Angel One — CRISIL warns diesel price hike could hit India's trucking sector (May 2026)",
+  "url": "https://www.angelone.in/news/market-updates/crisil-warns-diesel-price-hike-could-hit-india-s-trucking-sector-push-freight-rates-higher"
+ },
+ {
+  "value": "80%",
+  "claim": "share of fuel cost increases operators cannot recover on contracted freight (nearly 80%)",
+  "source": "CRISIL via Angel One — CRISIL warns diesel price hike could hit India's trucking sector (May 2026)",
+  "url": "https://www.angelone.in/news/market-updates/crisil-warns-diesel-price-hike-could-hit-india-s-trucking-sector-push-freight-rates-higher"
+ },
+ {
+  "value": "24.2%",
+  "claim": "LifeLabs reduction in miles travelled",
+  "source": "Descartes — Reducing fleet fuel costs: real-world examples",
+  "url": "https://www.descartes.com/resources/knowledge-center/reducing-fleet-fuel-costs-real-world-examples-distribution-leaders"
+ },
+ {
+  "value": "23.7%",
+  "claim": "LifeLabs reduction in on-road time",
+  "source": "Descartes — Reducing fleet fuel costs: real-world examples",
+  "url": "https://www.descartes.com/resources/knowledge-center/reducing-fleet-fuel-costs-real-world-examples-distribution-leaders"
+ },
+ {
+  "value": "8%",
+  "claim": "Coppel pilot fuel efficiency improvement (about 8%); lower bound of measured range",
+  "source": "Supply Chain Management Review — An alternative route to a fuel-efficient last mile (2019)",
+  "url": "https://www.scmr.com/article/an_alternative_route_to_a_fuel_efficient_last_mile"
+ },
+ {
+  "value": "20%",
+  "claim": "some Coppel pilot cases saved as much as 20%",
+  "source": "Supply Chain Management Review — An alternative route to a fuel-efficient last mile (2019)",
+  "url": "https://www.scmr.com/article/an_alternative_route_to_a_fuel_efficient_last_mile"
+ },
+ {
+  "value": "10%",
+  "claim": "reduction in share of failed delivery attempts in randomised field trial",
+  "source": "Lim, Wang & Webster — Production and Operations Management 32(4), 2023",
+  "url": "https://ideas.repec.org/a/bla/popmgt/v32y2023i4p1262-1284.html"
+ },
+ {
+  "value": "$13",
+  "claim": "reduction in total delivery cost per route in field trial",
+  "source": "Lim, Wang & Webster — Production and Operations Management 32(4), 2023",
+  "url": "https://ideas.repec.org/a/bla/popmgt/v32y2023i4p1262-1284.html"
+ },
+ {
+  "value": "100 million",
+  "claim": "miles saved per year by UPS ORION",
+  "source": "UPS — UPS to enhance ORION with continuous delivery route optimisation",
+  "url": "https://about.ups.com/gb/en/newsroom/press-releases/innovation-driven/ups-to-enhance-orion-with-continuous-delivery-route-optimization.html"
+ },
+ {
+  "value": "10 million",
+  "claim": "gallons of fuel saved per year by UPS ORION",
+  "source": "UPS — UPS to enhance ORION with continuous delivery route optimisation",
+  "url": "https://about.ups.com/gb/en/newsroom/press-releases/innovation-driven/ups-to-enhance-orion-with-continuous-delivery-route-optimization.html"
+ },
+ {
+  "value": "$250 million",
+  "claim": "estimated cost of ORION at full deployment",
+  "source": "INFORMS — UPS ORION project",
+  "url": "https://www.informs.org/Impact/O.R.-Analytics-Success-Stories/Optimizing-Delivery-Routes"
+ },
+ {
+  "value": "$300",
+  "claim": "lower bound of expected annual ORION savings ($300–$400 million)",
+  "source": "INFORMS — UPS ORION project",
+  "url": "https://www.informs.org/Impact/O.R.-Analytics-Success-Stories/Optimizing-Delivery-Routes"
+ },
+ {
+  "value": "$400 million",
+  "claim": "upper bound of expected annual ORION savings",
+  "source": "INFORMS — UPS ORION project",
+  "url": "https://www.informs.org/Impact/O.R.-Analytics-Success-Stories/Optimizing-Delivery-Routes"
+ },
+ {
+  "value": "6.60%",
+  "claim": "D2C RTO rate in metros, Oct–Nov 2025",
+  "source": "ClickPost — NDR and failed delivery statistics India (2026)",
+  "url": "https://www.clickpost.ai/blog/ndr-failed-delivery-statistics-india"
+ },
+ {
+  "value": "8.10%",
+  "claim": "D2C RTO rate in Tier 1, Oct–Nov 2025",
+  "source": "ClickPost — NDR and failed delivery statistics India (2026)",
+  "url": "https://www.clickpost.ai/blog/ndr-failed-delivery-statistics-india"
+ },
+ {
+  "value": "11.50%",
+  "claim": "D2C RTO rate in Tier 2, Oct–Nov 2025",
+  "source": "ClickPost — NDR and failed delivery statistics India (2026)",
+  "url": "https://www.clickpost.ai/blog/ndr-failed-delivery-statistics-india"
+ },
+ {
+  "value": "12.00%",
+  "claim": "D2C RTO rate in Tier 3 and beyond, Oct–Nov 2025",
+  "source": "ClickPost — NDR and failed delivery statistics India (2026)",
+  "url": "https://www.clickpost.ai/blog/ndr-failed-delivery-statistics-india"
+ },
+ {
+  "value": "₹350",
+  "claim": "typical loaded cost per RTO on a ₹1,200 order",
+  "source": "ClickPost — NDR and failed delivery statistics India (2026)",
+  "url": "https://www.clickpost.ai/blog/ndr-failed-delivery-statistics-india"
+ },
+ {
+  "value": "₹1,200",
+  "claim": "order value used in ClickPost RTO cost model",
+  "source": "ClickPost — NDR and failed delivery statistics India (2026)",
+  "url": "https://www.clickpost.ai/blog/ndr-failed-delivery-statistics-india"
+ },
+ {
+  "value": "97%",
+  "claim": "share of RTOs that begin as an NDR",
+  "source": "ClickPost — NDR and failed delivery statistics India (2026)",
+  "url": "https://www.clickpost.ai/blog/ndr-failed-delivery-statistics-india"
+ },
+ {
+  "value": "26%",
+  "claim": "upper end of share of RTO failures caused by address quality (18–26%)",
+  "source": "ClickPost — NDR and failed delivery statistics India (2026)",
+  "url": "https://www.clickpost.ai/blog/ndr-failed-delivery-statistics-india"
+ },
+ {
+  "value": "18–26%",
+  "claim": "share of RTO failures caused by address quality",
+  "source": "ClickPost — NDR and failed delivery statistics India (2026)",
+  "url": "https://www.clickpost.ai/blog/ndr-failed-delivery-statistics-india"
+ },
+ {
+  "value": "35.8 million",
+  "claim": "orders analysed by ClickPost, Oct–Nov 2025",
+  "source": "ClickPost — NDR and failed delivery statistics India (2026)",
+  "url": "https://www.clickpost.ai/blog/ndr-failed-delivery-statistics-india"
+ },
+ {
+  "value": "30%",
+  "claim": "upper end of incorrect written pin codes (20–30%), MIT Media Lab & Delhivery 2018, via ClickPost",
+  "source": "ClickPost — NDR and failed delivery statistics India (2026)",
+  "url": "https://www.clickpost.ai/blog/ndr-failed-delivery-statistics-india"
+ },
+ {
+  "value": "20–30%",
+  "claim": "share of written pin codes in India that are incorrect",
+  "source": "ClickPost — NDR and failed delivery statistics India (2026)",
+  "url": "https://www.clickpost.ai/blog/ndr-failed-delivery-statistics-india"
+ },
+ {
+  "value": "25–30%",
+  "claim": "share of truck trips that are empty returns in India",
+  "source": "KPMG India — Logistics costs to GDP: can Budget 2026 finally move the needle? (Jan 2026)",
+  "url": "https://kpmg.com/in/en/blogs/2026/01/logistics-costs-to-gdp-can-budget-2026-finally-move-the-needle.html"
+ },
+ {
+  "value": "15%",
+  "claim": "empty-running threshold below which fleets could eliminate ₹1.5–2 lakh crore in waste",
+  "source": "KPMG India — Logistics costs to GDP: can Budget 2026 finally move the needle? (Jan 2026)",
+  "url": "https://kpmg.com/in/en/blogs/2026/01/logistics-costs-to-gdp-can-budget-2026-finally-move-the-needle.html"
+ },
+ {
+  "value": "₹1.5",
+  "claim": "lower bound of wasted cost removable (₹1.5–2 lakh crore)",
+  "source": "KPMG India — Logistics costs to GDP: can Budget 2026 finally move the needle? (Jan 2026)",
+  "url": "https://kpmg.com/in/en/blogs/2026/01/logistics-costs-to-gdp-can-budget-2026-finally-move-the-needle.html"
+ },
+ {
+  "value": "2 lakh crore",
+  "claim": "upper bound of wasted cost removable",
+  "source": "KPMG India — Logistics costs to GDP: can Budget 2026 finally move the needle? (Jan 2026)",
+  "url": "https://kpmg.com/in/en/blogs/2026/01/logistics-costs-to-gdp-can-budget-2026-finally-move-the-needle.html"
+ },
+ {
+  "value": "7%",
+  "claim": "upper end of long-haul freight rate cut per 10% utilisation gain (6–7%)",
+  "source": "KPMG India — Logistics costs to GDP: can Budget 2026 finally move the needle? (Jan 2026)",
+  "url": "https://kpmg.com/in/en/blogs/2026/01/logistics-costs-to-gdp-can-budget-2026-finally-move-the-needle.html"
+ },
+ {
+  "value": "65%",
+  "claim": "upper end of trucks' share of India freight (60–65%)",
+  "source": "KPMG India — Logistics costs to GDP: can Budget 2026 finally move the needle? (Jan 2026)",
+  "url": "https://kpmg.com/in/en/blogs/2026/01/logistics-costs-to-gdp-can-budget-2026-finally-move-the-needle.html"
+ },
+ {
+  "value": "₹2.5",
+  "claim": "lower end of road cost per tonne-km (₹2.5–3.0)",
+  "source": "KPMG India — Logistics costs to GDP: can Budget 2026 finally move the needle? (Jan 2026)",
+  "url": "https://kpmg.com/in/en/blogs/2026/01/logistics-costs-to-gdp-can-budget-2026-finally-move-the-needle.html"
+ },
+ {
+  "value": "₹1.5",
+  "claim": "lower end of rail cost per tonne-km (₹1.5–1.8)",
+  "source": "KPMG India — Logistics costs to GDP: can Budget 2026 finally move the needle? (Jan 2026)",
+  "url": "https://kpmg.com/in/en/blogs/2026/01/logistics-costs-to-gdp-can-budget-2026-finally-move-the-needle.html"
+ },
+ {
+  "value": "42%",
+  "claim": "freight share of India's transport-related CO2 emissions",
+  "source": "RMI — Opportunities for cleaner, more efficient freight transport in India",
+  "url": "https://rmi.org/resources/opportunities-for-cleaner-more-efficient-freight-transport-in-india/"
+ },
+ {
+  "value": "50%",
+  "claim": "lower end of last-mile share of total parcel cost (50% to 60%)",
+  "source": "BCG — How cost intelligence is reshaping parcel logistics (2026)",
+  "url": "https://www.bcg.com/publications/2026/how-cost-intelligence-is-reshaping-parcel-logistics"
+ },
+ {
+  "value": "40%",
+  "claim": "upper end of variation in time per stop, load factors and route deviations across comparable districts (30% to 40%)",
+  "source": "BCG — How cost intelligence is reshaping parcel logistics (2026)",
+  "url": "https://www.bcg.com/publications/2026/how-cost-intelligence-is-reshaping-parcel-logistics"
+ },
+ {
+  "value": "1 billion",
+  "claim": "parcels per month by 2030",
+  "source": "Redseer via PR Newswire — India's 3PL market on the road to a billion parcels (Sep 2025)",
+  "url": "https://www.prnewswire.com/in/news-releases/logistics-at-scale-indias-3pl-market-rewrites-the-leaderboard-on-the-road-to-a-billion-parcels---says-redseer-302567971.html"
+ },
+ {
+  "value": "$21.46 billion",
+  "claim": "route optimization software market size by 2030",
+  "source": "Grand View Research — Route optimization software market (2024)",
+  "url": "https://www.grandviewresearch.com/press-release/global-route-optimization-software-market"
+ },
+ {
+  "value": "14.4%",
+  "claim": "route optimization software market CAGR 2024–2030",
+  "source": "Grand View Research — Route optimization software market (2024)",
+  "url": "https://www.grandviewresearch.com/press-release/global-route-optimization-software-market"
+ },
+ {
+  "value": "15.0%",
+  "claim": "Asia Pacific CAGR 2024–2030",
+  "source": "Grand View Research — Route optimization software market (2024)",
+  "url": "https://www.grandviewresearch.com/press-release/global-route-optimization-software-market"
+ },
+ {
+  "value": "90%",
+  "claim": "shippers that adopted at least one transportation AI use case (nearly 90 percent)",
+  "source": "McKinsey — Creating value from AI and digital capabilities in logistics operations (Sep 2026)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/creating-value-from-ai-and-digital-capabilities-in-logistics-operations"
+ },
+ {
+  "value": "88%",
+  "claim": "say transportation AI use cases met or exceeded expectations",
+  "source": "McKinsey — Creating value from AI and digital capabilities in logistics operations (Sep 2026)",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/creating-value-from-ai-and-digital-capabilities-in-logistics-operations"
+ },
+ {
+  "value": "160 crore",
+  "claim": "ULIP digital transactions",
+  "source": "IANS — ULIP crosses 160 crore transactions (Sep 2025)",
+  "url": "https://ianslive.in/unified-logistics-interface-platform-crosses-160-crore-transactions-under-national-logistics-policy--20250916184906"
+ },
+ {
+  "value": "350+",
+  "claim": "Locus deployments across 30+ countries",
+  "source": "IKEA India newsroom — Ingka Group acquires Locus (Oct 2025)",
+  "url": "https://www.ikea.com/in/en/newsroom/corporate-news/ingka-group-acquires-locus-an-ai-powered-logistics-software-company-to-transform-the-ikea-home-delivery-experience-pub3d38b980"
+ },
+ {
+  "value": "2,000",
+  "claim": "participants in the MIT–Amazon Last Mile Routing Research Challenge (more than 2,000); 229 teams",
+  "source": "MIT News — Last Mile Routing Research Challenge winners (2021)",
+  "url": "https://news.mit.edu/2021/last-mile-routing-research-challenge-three-winning-teams-0824"
+ }
+]

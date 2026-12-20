@@ -1,0 +1,20 @@
+[
+ {"type":"bar","title":"Indian trucks cover far less distance daily",
+  "subtitle":"Distance per truck per day, upper end of reported range, km (China: more than 500)",
+  "unit":" km",
+  "data":[["United States",800],["China",500],["India",300]],
+  "highlight":"India",
+  "source":"Source: KPMG India, Logistics costs to GDP, January 2026"},
+ {"type":"bar","title":"Measured routing gains: 8% to 24.2%",
+  "subtitle":"Published route optimization results, % improvement",
+  "unit":"%",
+  "data":[["LifeLabs: fewer miles",24.2],["LifeLabs: less on-road time",23.7],["Singapore trial: fewer failed attempts",10],["Silver Eagle: planned miles",8],["Coppel pilot: fuel efficiency",8]],
+  "highlight":"LifeLabs: fewer miles",
+  "source":"Source: Descartes; Lim, Wang & Webster (POM, 2023); MIT CTL via SCMR (2019)"},
+ {"type":"column","title":"RTO nearly doubles outside the metros",
+  "subtitle":"D2C return-to-origin rate by city tier, Oct–Nov 2025 (35.8 million orders)",
+  "unit":"%",
+  "data":[["Metro",6.6],["Tier 1",8.1],["Tier 2",11.5],["Tier 3+",12.0]],
+  "highlight":"Tier 3+",
+  "source":"Source: ClickPost peak-season analysis, Oct–Nov 2025"}
+]
