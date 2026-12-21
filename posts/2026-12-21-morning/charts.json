@@ -1,0 +1,83 @@
+[
+ {
+  "type": "bar",
+  "title": "51,264 IndiGo passengers hit in one day",
+  "subtitle": "IndiGo passengers affected by the Azure outage, 14 December 2026",
+  "unit": "",
+  "data": [
+   [
+    "Passengers affected",
+    51264
+   ],
+   [
+    "Rebooked",
+    31134
+   ],
+   [
+    "Asked for refunds",
+    3497
+   ]
+  ],
+  "highlight": "Passengers affected",
+  "source": "Source: Ministry of Civil Aviation figures, via Travel Market News, 15 Dec 2026"
+ },
+ {
+  "type": "bar",
+  "title": "Only 38% consistently find root cause",
+  "subtitle": "Share of Global 2000 executives, by statement on downtime, 2026",
+  "unit": "%",
+  "data": [
+   [
+    "Tech leaders: lost customers",
+    81
+   ],
+   [
+    "Security: frequent 3rd-party downtime",
+    56
+   ],
+   [
+    "Customers spot it first",
+    47
+   ],
+   [
+    "Tech execs: find root cause",
+    38
+   ]
+  ],
+  "highlight": "Tech execs: find root cause",
+  "source": "Source: Cisco/Splunk with Oxford Economics, The Hidden Costs of Downtime 2026 (n=2,000)"
+ },
+ {
+  "type": "column",
+  "title": "Cloud infrastructure spend grows fastest in India",
+  "subtitle": "India public cloud spend by segment, US$ million, 2025 vs 2026",
+  "unit": "",
+  "series": [
+   "2025",
+   "2026"
+  ],
+  "data": [
+   [
+    "IaaS",
+    4470,
+    6259
+   ],
+   [
+    "PaaS",
+    5114,
+    6414
+   ],
+   [
+    "SaaS",
+    3901,
+    4637
+   ],
+   [
+    "DaaS",
+    171,
+    176
+   ]
+  ],
+  "source": "Source: Gartner, June 2026"
+ }
+]

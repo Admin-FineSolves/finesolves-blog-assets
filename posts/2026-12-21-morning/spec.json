@@ -1,0 +1,14 @@
+{
+ "eyebrow": "AI NEWS · AVIATION & IT",
+ "title": "Cloud outage: 287 IndiGo flights, one software bug",
+ "highlight": "287 IndiGo flights",
+ "takeaways_title": "5 lessons from the outage",
+ "takeaways": [
+  "Geo-redundancy in one cloud failed: one bug hit several regions",
+  "List revenue-critical flows and every provider underneath them",
+  "Write and test a manual mode for each critical flow",
+  "Report outages on 2-hour, 24-hour and 7-day clocks",
+  "Add a second cloud only where downtime costs more"
+ ],
+ "source_note": "Sources: Microsoft PIR, MoCA, DGCA, Gartner, Uptime, Splunk, 2026"
+}
